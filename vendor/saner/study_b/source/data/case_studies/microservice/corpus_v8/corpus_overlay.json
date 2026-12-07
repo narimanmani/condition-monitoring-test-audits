@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../corpus_v1",
+  "version_label": "microservice_corpus_v8",
+  "description": "Cycle 8 changes payment review timeout and order compensation behavior.",
+  "remove_documents": []
+}
+
+

@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../corpus_v1",
+  "version_label": "microservice_corpus_v7",
+  "description": "Cycle 7 changes user privacy fields and notification consent propagation.",
+  "remove_documents": []
+}
+
+

@@ -1,0 +1,7 @@
+﻿Payments Service owns payment authorization, capture, refund, and fraud-screening decisions. Checkout requests create an authorization hold before an order can move to PaymentAuthorized. Capture occurs only after inventory reservation succeeds.
+
+The baseline authorization hold expires after twenty-four hours. The service returns decline codes for insufficient funds, expired cards, fraud review, and processor timeout. Orders Service must treat processor timeout as retryable and fraud review as a pending manual decision.
+
+Payment events include PaymentAuthorized, PaymentCaptured, PaymentDeclined, and RefundIssued. Notification Service sends customer receipts only after PaymentCaptured.
+
+

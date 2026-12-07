@@ -1,0 +1,10 @@
+{
+  "hashes": {
+    "freeze.json": "3e6e2eed644780e4340325c0819a11657e5199a216d3681bf20ed3494ce8ed5c",
+    "history_totals.jsonl": "1181dc67cc407326207242ff71e0f250f9ef68b94c63e9cf8b0ea27f7dcba517",
+    "main_decisions.jsonl": "c8ede43b4fa750054f8831fdb5aef5364a5768a08e3e91e6d081fcd41770a872",
+    "oracles.jsonl": "449ae9c073c43dc104862f838dc9de7f47a45f56fd79e7d06522d402038e829c"
+  },
+  "history_records": 7680,
+  "reference_cases_in_cache": 1174
+}

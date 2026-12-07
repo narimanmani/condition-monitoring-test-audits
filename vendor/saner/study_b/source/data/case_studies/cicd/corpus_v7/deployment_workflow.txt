@@ -1,0 +1,5 @@
+﻿Deployment Workflow now uses staged canary analysis with baseline, five-percent, and twenty-five-percent traffic gates. Promotion requires stable latency, error rate, rollback count, and trace coverage.
+
+Tests covering canary threshold changes, rollback sequencing, and promotion gates should be selected when deployment policy changes.
+
+

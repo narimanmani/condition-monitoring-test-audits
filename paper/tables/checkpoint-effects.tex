@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\caption{Paired differences in distinct defects per history at audit-free checkpoints, with 95\% block-bootstrap intervals. The audited histories were acquired using a scheduler that returned unused audit time. The comparison runs themselves use the full deadline for primary testing. The fixed-cost rows use the default model setting.}
+\label{tab:checkpoint-effects}
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Experiment & Earlier feedback & Alarm replay & Document queries\\
+\midrule
+Timed & Focused audit vs. primary-only & $0.125$\,[$-0.028$, $0.292$] & $-0.062$\,[$-0.417$, $0.292$]\\
+ & Uniform audit vs. primary-only & $0.056$\,[$-0.139$, $0.236$] & $-0.083$\,[$-0.312$, $0.146$]\\
+ & Focused vs. uniform & $0.069$\,[$-0.111$, $0.25$] & $0.021$\,[$-0.25$, $0.312$]\\
+Fixed cost & Focused audit vs. primary-only & $-0.056$\,[$-0.167$, $0$] & $0.25$\,[$-0.167$, $0.667$]\\
+ & Uniform audit vs. primary-only & $-0.056$\,[$-0.167$, $0$] & $0.208$\,[$-0.25$, $0.667$]\\
+ & Focused vs. uniform & $0$\,[$0$, $0$] & $0.042$\,[$-0.25$, $0.333$]\\
+\bottomrule
+\end{tabular}
+\end{table}

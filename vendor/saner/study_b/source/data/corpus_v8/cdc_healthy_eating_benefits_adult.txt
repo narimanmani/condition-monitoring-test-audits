@@ -1,0 +1,8 @@
+﻿Title: CDC Healthy Eating Benefits for Adults
+Source: ICSE synthetic overlay from public healthy-eating guidance themes.
+
+Healthy eating supports immune function, bone health, digestive health, healthy weight management, and lower risk of chronic disease. The updated snapshot adds behavior-change language around practical substitutions, affordability, and incremental habit formation.
+
+Change scenario: tests about adult healthy eating, chronic-disease prevention, food substitutions, and behavior-change advice should be selected because the answer should move from facts alone to practical guidance.
+
+

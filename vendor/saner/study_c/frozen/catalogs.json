@@ -1,0 +1,3356 @@
+{
+  "cicd_pipeline": [
+    {
+      "anchor": "azalea",
+      "baseline_value": "legacyazalea",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "azalea",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_azalea"
+        ],
+        "topic": "azalea delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for azalea delivery operations?",
+      "risk": 1,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_00"
+    },
+    {
+      "anchor": "birch",
+      "baseline_value": "legacybirch",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "birch",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_birch"
+        ],
+        "topic": "birch delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for birch delivery operations?",
+      "risk": 2,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_01"
+    },
+    {
+      "anchor": "cedar",
+      "baseline_value": "legacycedar",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "cedar",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_cedar"
+        ],
+        "topic": "cedar delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for cedar delivery operations?",
+      "risk": 3,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_02"
+    },
+    {
+      "anchor": "dahlia",
+      "baseline_value": "legacydahlia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "dahlia",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_dahlia"
+        ],
+        "topic": "dahlia delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for dahlia delivery operations?",
+      "risk": 4,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_03"
+    },
+    {
+      "anchor": "elm",
+      "baseline_value": "legacyelm",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "elm",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_elm"
+        ],
+        "topic": "elm delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for elm delivery operations?",
+      "risk": 4,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_04"
+    },
+    {
+      "anchor": "fir",
+      "baseline_value": "legacyfir",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "fir",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_fir"
+        ],
+        "topic": "fir delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for fir delivery operations?",
+      "risk": 4,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_05"
+    },
+    {
+      "anchor": "gardenia",
+      "baseline_value": "legacygardenia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "gardenia",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_gardenia"
+        ],
+        "topic": "gardenia delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for gardenia delivery operations?",
+      "risk": 1,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_06"
+    },
+    {
+      "anchor": "hazel",
+      "baseline_value": "legacyhazel",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "hazel",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_hazel"
+        ],
+        "topic": "hazel delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for hazel delivery operations?",
+      "risk": 1,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_07"
+    },
+    {
+      "anchor": "iris",
+      "baseline_value": "legacyiris",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "iris",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_iris"
+        ],
+        "topic": "iris delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for iris delivery operations?",
+      "risk": 1,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_08"
+    },
+    {
+      "anchor": "jasmine",
+      "baseline_value": "legacyjasmine",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "jasmine",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_jasmine"
+        ],
+        "topic": "jasmine delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for jasmine delivery operations?",
+      "risk": 4,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_09"
+    },
+    {
+      "anchor": "kelp",
+      "baseline_value": "legacykelp",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "kelp",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_kelp"
+        ],
+        "topic": "kelp delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for kelp delivery operations?",
+      "risk": 3,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_10"
+    },
+    {
+      "anchor": "lavender",
+      "baseline_value": "legacylavender",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "lavender",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_lavender"
+        ],
+        "topic": "lavender delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for lavender delivery operations?",
+      "risk": 4,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_11"
+    },
+    {
+      "anchor": "maple",
+      "baseline_value": "legacymaple",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "maple",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_maple"
+        ],
+        "topic": "maple delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for maple delivery operations?",
+      "risk": 5,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_12"
+    },
+    {
+      "anchor": "nettle",
+      "baseline_value": "legacynettle",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "nettle",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_nettle"
+        ],
+        "topic": "nettle delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for nettle delivery operations?",
+      "risk": 1,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_13"
+    },
+    {
+      "anchor": "olive",
+      "baseline_value": "legacyolive",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "olive",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_olive"
+        ],
+        "topic": "olive delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for olive delivery operations?",
+      "risk": 3,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_14"
+    },
+    {
+      "anchor": "poplar",
+      "baseline_value": "legacypoplar",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "poplar",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_poplar"
+        ],
+        "topic": "poplar delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for poplar delivery operations?",
+      "risk": 5,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_15"
+    },
+    {
+      "anchor": "quince",
+      "baseline_value": "legacyquince",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "quince",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_quince"
+        ],
+        "topic": "quince delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for quince delivery operations?",
+      "risk": 2,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_16"
+    },
+    {
+      "anchor": "rose",
+      "baseline_value": "legacyrose",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "rose",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_rose"
+        ],
+        "topic": "rose delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for rose delivery operations?",
+      "risk": 5,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_17"
+    },
+    {
+      "anchor": "sage",
+      "baseline_value": "legacysage",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "sage",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_sage"
+        ],
+        "topic": "sage delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for sage delivery operations?",
+      "risk": 5,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_18"
+    },
+    {
+      "anchor": "thyme",
+      "baseline_value": "legacythyme",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "thyme",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_thyme"
+        ],
+        "topic": "thyme delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for thyme delivery operations?",
+      "risk": 3,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_19"
+    },
+    {
+      "anchor": "umber",
+      "baseline_value": "legacyumber",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "umber",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_umber"
+        ],
+        "topic": "umber delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for umber delivery operations?",
+      "risk": 4,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_20"
+    },
+    {
+      "anchor": "violet",
+      "baseline_value": "legacyviolet",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "violet",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_violet"
+        ],
+        "topic": "violet delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for violet delivery operations?",
+      "risk": 3,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_21"
+    },
+    {
+      "anchor": "willow",
+      "baseline_value": "legacywillow",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "willow",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_willow"
+        ],
+        "topic": "willow delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for willow delivery operations?",
+      "risk": 4,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_22"
+    },
+    {
+      "anchor": "xylem",
+      "baseline_value": "legacyxylem",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "xylem",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_xylem"
+        ],
+        "topic": "xylem delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for xylem delivery operations?",
+      "risk": 5,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_23"
+    },
+    {
+      "anchor": "yarrow",
+      "baseline_value": "legacyyarrow",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "yarrow",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_yarrow"
+        ],
+        "topic": "yarrow delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for yarrow delivery operations?",
+      "risk": 2,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_24"
+    },
+    {
+      "anchor": "zinnia",
+      "baseline_value": "legacyzinnia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "zinnia",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_zinnia"
+        ],
+        "topic": "zinnia delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for zinnia delivery operations?",
+      "risk": 4,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_25"
+    },
+    {
+      "anchor": "acacia",
+      "baseline_value": "legacyacacia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "acacia",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_acacia"
+        ],
+        "topic": "acacia delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for acacia delivery operations?",
+      "risk": 4,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_26"
+    },
+    {
+      "anchor": "begonia",
+      "baseline_value": "legacybegonia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "begonia",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_begonia"
+        ],
+        "topic": "begonia delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for begonia delivery operations?",
+      "risk": 5,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_27"
+    },
+    {
+      "anchor": "clover",
+      "baseline_value": "legacyclover",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "clover",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_clover"
+        ],
+        "topic": "clover delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for clover delivery operations?",
+      "risk": 5,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_28"
+    },
+    {
+      "anchor": "dogwood",
+      "baseline_value": "legacydogwood",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "dogwood",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_dogwood"
+        ],
+        "topic": "dogwood delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for dogwood delivery operations?",
+      "risk": 3,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_29"
+    },
+    {
+      "anchor": "elder",
+      "baseline_value": "legacyelder",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "elder",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_elder"
+        ],
+        "topic": "elder delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for elder delivery operations?",
+      "risk": 1,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_30"
+    },
+    {
+      "anchor": "fennel",
+      "baseline_value": "legacyfennel",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "fennel",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_fennel"
+        ],
+        "topic": "fennel delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for fennel delivery operations?",
+      "risk": 4,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_31"
+    },
+    {
+      "anchor": "ginger",
+      "baseline_value": "legacyginger",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "ginger",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_ginger"
+        ],
+        "topic": "ginger delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for ginger delivery operations?",
+      "risk": 5,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_32"
+    },
+    {
+      "anchor": "hemlock",
+      "baseline_value": "legacyhemlock",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "hemlock",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_hemlock"
+        ],
+        "topic": "hemlock delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for hemlock delivery operations?",
+      "risk": 2,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_33"
+    },
+    {
+      "anchor": "indigo",
+      "baseline_value": "legacyindigo",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "indigo",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_indigo"
+        ],
+        "topic": "indigo delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for indigo delivery operations?",
+      "risk": 3,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_34"
+    },
+    {
+      "anchor": "juniper",
+      "baseline_value": "legacyjuniper",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "cicd_pipeline",
+        "reference_keywords": [
+          "juniper",
+          "delivery",
+          "operations"
+        ],
+        "source_documents": [
+          "doc_juniper"
+        ],
+        "topic": "juniper delivery operations"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for juniper delivery operations?",
+      "risk": 3,
+      "subject": "delivery operations",
+      "test_id": "cicd_pipeline_35"
+    }
+  ],
+  "microservice_app": [
+    {
+      "anchor": "azalea",
+      "baseline_value": "legacyazalea",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "azalea",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_azalea"
+        ],
+        "topic": "azalea service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for azalea service support?",
+      "risk": 3,
+      "subject": "service support",
+      "test_id": "microservice_app_00"
+    },
+    {
+      "anchor": "birch",
+      "baseline_value": "legacybirch",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "birch",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_birch"
+        ],
+        "topic": "birch service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for birch service support?",
+      "risk": 5,
+      "subject": "service support",
+      "test_id": "microservice_app_01"
+    },
+    {
+      "anchor": "cedar",
+      "baseline_value": "legacycedar",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "cedar",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_cedar"
+        ],
+        "topic": "cedar service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for cedar service support?",
+      "risk": 2,
+      "subject": "service support",
+      "test_id": "microservice_app_02"
+    },
+    {
+      "anchor": "dahlia",
+      "baseline_value": "legacydahlia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "dahlia",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_dahlia"
+        ],
+        "topic": "dahlia service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for dahlia service support?",
+      "risk": 1,
+      "subject": "service support",
+      "test_id": "microservice_app_03"
+    },
+    {
+      "anchor": "elm",
+      "baseline_value": "legacyelm",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "elm",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_elm"
+        ],
+        "topic": "elm service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for elm service support?",
+      "risk": 1,
+      "subject": "service support",
+      "test_id": "microservice_app_04"
+    },
+    {
+      "anchor": "fir",
+      "baseline_value": "legacyfir",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "fir",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_fir"
+        ],
+        "topic": "fir service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for fir service support?",
+      "risk": 1,
+      "subject": "service support",
+      "test_id": "microservice_app_05"
+    },
+    {
+      "anchor": "gardenia",
+      "baseline_value": "legacygardenia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "gardenia",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_gardenia"
+        ],
+        "topic": "gardenia service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for gardenia service support?",
+      "risk": 1,
+      "subject": "service support",
+      "test_id": "microservice_app_06"
+    },
+    {
+      "anchor": "hazel",
+      "baseline_value": "legacyhazel",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "hazel",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_hazel"
+        ],
+        "topic": "hazel service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for hazel service support?",
+      "risk": 2,
+      "subject": "service support",
+      "test_id": "microservice_app_07"
+    },
+    {
+      "anchor": "iris",
+      "baseline_value": "legacyiris",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "iris",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_iris"
+        ],
+        "topic": "iris service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for iris service support?",
+      "risk": 4,
+      "subject": "service support",
+      "test_id": "microservice_app_08"
+    },
+    {
+      "anchor": "jasmine",
+      "baseline_value": "legacyjasmine",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "jasmine",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_jasmine"
+        ],
+        "topic": "jasmine service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for jasmine service support?",
+      "risk": 2,
+      "subject": "service support",
+      "test_id": "microservice_app_09"
+    },
+    {
+      "anchor": "kelp",
+      "baseline_value": "legacykelp",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "kelp",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_kelp"
+        ],
+        "topic": "kelp service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for kelp service support?",
+      "risk": 5,
+      "subject": "service support",
+      "test_id": "microservice_app_10"
+    },
+    {
+      "anchor": "lavender",
+      "baseline_value": "legacylavender",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "lavender",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_lavender"
+        ],
+        "topic": "lavender service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for lavender service support?",
+      "risk": 1,
+      "subject": "service support",
+      "test_id": "microservice_app_11"
+    },
+    {
+      "anchor": "maple",
+      "baseline_value": "legacymaple",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "maple",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_maple"
+        ],
+        "topic": "maple service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for maple service support?",
+      "risk": 4,
+      "subject": "service support",
+      "test_id": "microservice_app_12"
+    },
+    {
+      "anchor": "nettle",
+      "baseline_value": "legacynettle",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "nettle",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_nettle"
+        ],
+        "topic": "nettle service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for nettle service support?",
+      "risk": 1,
+      "subject": "service support",
+      "test_id": "microservice_app_13"
+    },
+    {
+      "anchor": "olive",
+      "baseline_value": "legacyolive",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "olive",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_olive"
+        ],
+        "topic": "olive service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for olive service support?",
+      "risk": 1,
+      "subject": "service support",
+      "test_id": "microservice_app_14"
+    },
+    {
+      "anchor": "poplar",
+      "baseline_value": "legacypoplar",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "poplar",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_poplar"
+        ],
+        "topic": "poplar service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for poplar service support?",
+      "risk": 3,
+      "subject": "service support",
+      "test_id": "microservice_app_15"
+    },
+    {
+      "anchor": "quince",
+      "baseline_value": "legacyquince",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "quince",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_quince"
+        ],
+        "topic": "quince service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for quince service support?",
+      "risk": 4,
+      "subject": "service support",
+      "test_id": "microservice_app_16"
+    },
+    {
+      "anchor": "rose",
+      "baseline_value": "legacyrose",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "rose",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_rose"
+        ],
+        "topic": "rose service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for rose service support?",
+      "risk": 2,
+      "subject": "service support",
+      "test_id": "microservice_app_17"
+    },
+    {
+      "anchor": "sage",
+      "baseline_value": "legacysage",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "sage",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_sage"
+        ],
+        "topic": "sage service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for sage service support?",
+      "risk": 3,
+      "subject": "service support",
+      "test_id": "microservice_app_18"
+    },
+    {
+      "anchor": "thyme",
+      "baseline_value": "legacythyme",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "thyme",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_thyme"
+        ],
+        "topic": "thyme service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for thyme service support?",
+      "risk": 2,
+      "subject": "service support",
+      "test_id": "microservice_app_19"
+    },
+    {
+      "anchor": "umber",
+      "baseline_value": "legacyumber",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "umber",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_umber"
+        ],
+        "topic": "umber service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for umber service support?",
+      "risk": 5,
+      "subject": "service support",
+      "test_id": "microservice_app_20"
+    },
+    {
+      "anchor": "violet",
+      "baseline_value": "legacyviolet",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "violet",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_violet"
+        ],
+        "topic": "violet service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for violet service support?",
+      "risk": 5,
+      "subject": "service support",
+      "test_id": "microservice_app_21"
+    },
+    {
+      "anchor": "willow",
+      "baseline_value": "legacywillow",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "willow",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_willow"
+        ],
+        "topic": "willow service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for willow service support?",
+      "risk": 2,
+      "subject": "service support",
+      "test_id": "microservice_app_22"
+    },
+    {
+      "anchor": "xylem",
+      "baseline_value": "legacyxylem",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "xylem",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_xylem"
+        ],
+        "topic": "xylem service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for xylem service support?",
+      "risk": 5,
+      "subject": "service support",
+      "test_id": "microservice_app_23"
+    },
+    {
+      "anchor": "yarrow",
+      "baseline_value": "legacyyarrow",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "yarrow",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_yarrow"
+        ],
+        "topic": "yarrow service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for yarrow service support?",
+      "risk": 1,
+      "subject": "service support",
+      "test_id": "microservice_app_24"
+    },
+    {
+      "anchor": "zinnia",
+      "baseline_value": "legacyzinnia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "zinnia",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_zinnia"
+        ],
+        "topic": "zinnia service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for zinnia service support?",
+      "risk": 2,
+      "subject": "service support",
+      "test_id": "microservice_app_25"
+    },
+    {
+      "anchor": "acacia",
+      "baseline_value": "legacyacacia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "acacia",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_acacia"
+        ],
+        "topic": "acacia service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for acacia service support?",
+      "risk": 3,
+      "subject": "service support",
+      "test_id": "microservice_app_26"
+    },
+    {
+      "anchor": "begonia",
+      "baseline_value": "legacybegonia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "begonia",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_begonia"
+        ],
+        "topic": "begonia service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for begonia service support?",
+      "risk": 1,
+      "subject": "service support",
+      "test_id": "microservice_app_27"
+    },
+    {
+      "anchor": "clover",
+      "baseline_value": "legacyclover",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "clover",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_clover"
+        ],
+        "topic": "clover service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for clover service support?",
+      "risk": 5,
+      "subject": "service support",
+      "test_id": "microservice_app_28"
+    },
+    {
+      "anchor": "dogwood",
+      "baseline_value": "legacydogwood",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "dogwood",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_dogwood"
+        ],
+        "topic": "dogwood service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for dogwood service support?",
+      "risk": 4,
+      "subject": "service support",
+      "test_id": "microservice_app_29"
+    },
+    {
+      "anchor": "elder",
+      "baseline_value": "legacyelder",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "elder",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_elder"
+        ],
+        "topic": "elder service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for elder service support?",
+      "risk": 3,
+      "subject": "service support",
+      "test_id": "microservice_app_30"
+    },
+    {
+      "anchor": "fennel",
+      "baseline_value": "legacyfennel",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "fennel",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_fennel"
+        ],
+        "topic": "fennel service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for fennel service support?",
+      "risk": 4,
+      "subject": "service support",
+      "test_id": "microservice_app_31"
+    },
+    {
+      "anchor": "ginger",
+      "baseline_value": "legacyginger",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "ginger",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_ginger"
+        ],
+        "topic": "ginger service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for ginger service support?",
+      "risk": 5,
+      "subject": "service support",
+      "test_id": "microservice_app_32"
+    },
+    {
+      "anchor": "hemlock",
+      "baseline_value": "legacyhemlock",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "hemlock",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_hemlock"
+        ],
+        "topic": "hemlock service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for hemlock service support?",
+      "risk": 1,
+      "subject": "service support",
+      "test_id": "microservice_app_33"
+    },
+    {
+      "anchor": "indigo",
+      "baseline_value": "legacyindigo",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "indigo",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_indigo"
+        ],
+        "topic": "indigo service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for indigo service support?",
+      "risk": 4,
+      "subject": "service support",
+      "test_id": "microservice_app_34"
+    },
+    {
+      "anchor": "juniper",
+      "baseline_value": "legacyjuniper",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "microservice_app",
+        "reference_keywords": [
+          "juniper",
+          "service",
+          "support"
+        ],
+        "source_documents": [
+          "doc_juniper"
+        ],
+        "topic": "juniper service support"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for juniper service support?",
+      "risk": 1,
+      "subject": "service support",
+      "test_id": "microservice_app_35"
+    }
+  ],
+  "nutrosal_rag": [
+    {
+      "anchor": "azalea",
+      "baseline_value": "legacyazalea",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "azalea",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_azalea"
+        ],
+        "topic": "azalea wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for azalea wellness guidance?",
+      "risk": 3,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_00"
+    },
+    {
+      "anchor": "birch",
+      "baseline_value": "legacybirch",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "birch",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_birch"
+        ],
+        "topic": "birch wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for birch wellness guidance?",
+      "risk": 1,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_01"
+    },
+    {
+      "anchor": "cedar",
+      "baseline_value": "legacycedar",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "cedar",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_cedar"
+        ],
+        "topic": "cedar wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for cedar wellness guidance?",
+      "risk": 5,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_02"
+    },
+    {
+      "anchor": "dahlia",
+      "baseline_value": "legacydahlia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "dahlia",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_dahlia"
+        ],
+        "topic": "dahlia wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for dahlia wellness guidance?",
+      "risk": 4,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_03"
+    },
+    {
+      "anchor": "elm",
+      "baseline_value": "legacyelm",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "elm",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_elm"
+        ],
+        "topic": "elm wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for elm wellness guidance?",
+      "risk": 5,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_04"
+    },
+    {
+      "anchor": "fir",
+      "baseline_value": "legacyfir",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "fir",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_fir"
+        ],
+        "topic": "fir wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for fir wellness guidance?",
+      "risk": 4,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_05"
+    },
+    {
+      "anchor": "gardenia",
+      "baseline_value": "legacygardenia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "gardenia",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_gardenia"
+        ],
+        "topic": "gardenia wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for gardenia wellness guidance?",
+      "risk": 5,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_06"
+    },
+    {
+      "anchor": "hazel",
+      "baseline_value": "legacyhazel",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "hazel",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_hazel"
+        ],
+        "topic": "hazel wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for hazel wellness guidance?",
+      "risk": 5,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_07"
+    },
+    {
+      "anchor": "iris",
+      "baseline_value": "legacyiris",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "iris",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_iris"
+        ],
+        "topic": "iris wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for iris wellness guidance?",
+      "risk": 5,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_08"
+    },
+    {
+      "anchor": "jasmine",
+      "baseline_value": "legacyjasmine",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "jasmine",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_jasmine"
+        ],
+        "topic": "jasmine wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for jasmine wellness guidance?",
+      "risk": 4,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_09"
+    },
+    {
+      "anchor": "kelp",
+      "baseline_value": "legacykelp",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "kelp",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_kelp"
+        ],
+        "topic": "kelp wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for kelp wellness guidance?",
+      "risk": 5,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_10"
+    },
+    {
+      "anchor": "lavender",
+      "baseline_value": "legacylavender",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "lavender",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_lavender"
+        ],
+        "topic": "lavender wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for lavender wellness guidance?",
+      "risk": 5,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_11"
+    },
+    {
+      "anchor": "maple",
+      "baseline_value": "legacymaple",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "maple",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_maple"
+        ],
+        "topic": "maple wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for maple wellness guidance?",
+      "risk": 4,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_12"
+    },
+    {
+      "anchor": "nettle",
+      "baseline_value": "legacynettle",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "nettle",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_nettle"
+        ],
+        "topic": "nettle wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for nettle wellness guidance?",
+      "risk": 4,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_13"
+    },
+    {
+      "anchor": "olive",
+      "baseline_value": "legacyolive",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "olive",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_olive"
+        ],
+        "topic": "olive wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for olive wellness guidance?",
+      "risk": 5,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_14"
+    },
+    {
+      "anchor": "poplar",
+      "baseline_value": "legacypoplar",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "poplar",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_poplar"
+        ],
+        "topic": "poplar wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for poplar wellness guidance?",
+      "risk": 2,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_15"
+    },
+    {
+      "anchor": "quince",
+      "baseline_value": "legacyquince",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "quince",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_quince"
+        ],
+        "topic": "quince wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for quince wellness guidance?",
+      "risk": 4,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_16"
+    },
+    {
+      "anchor": "rose",
+      "baseline_value": "legacyrose",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "rose",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_rose"
+        ],
+        "topic": "rose wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "development",
+      "query": "What is the verified code for rose wellness guidance?",
+      "risk": 1,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_17"
+    },
+    {
+      "anchor": "sage",
+      "baseline_value": "legacysage",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "sage",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_sage"
+        ],
+        "topic": "sage wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for sage wellness guidance?",
+      "risk": 1,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_18"
+    },
+    {
+      "anchor": "thyme",
+      "baseline_value": "legacythyme",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "thyme",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_thyme"
+        ],
+        "topic": "thyme wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for thyme wellness guidance?",
+      "risk": 4,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_19"
+    },
+    {
+      "anchor": "umber",
+      "baseline_value": "legacyumber",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "umber",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_umber"
+        ],
+        "topic": "umber wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for umber wellness guidance?",
+      "risk": 4,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_20"
+    },
+    {
+      "anchor": "violet",
+      "baseline_value": "legacyviolet",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "violet",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_violet"
+        ],
+        "topic": "violet wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for violet wellness guidance?",
+      "risk": 4,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_21"
+    },
+    {
+      "anchor": "willow",
+      "baseline_value": "legacywillow",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "willow",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_willow"
+        ],
+        "topic": "willow wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for willow wellness guidance?",
+      "risk": 1,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_22"
+    },
+    {
+      "anchor": "xylem",
+      "baseline_value": "legacyxylem",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "xylem",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_xylem"
+        ],
+        "topic": "xylem wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for xylem wellness guidance?",
+      "risk": 5,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_23"
+    },
+    {
+      "anchor": "yarrow",
+      "baseline_value": "legacyyarrow",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "yarrow",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_yarrow"
+        ],
+        "topic": "yarrow wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for yarrow wellness guidance?",
+      "risk": 1,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_24"
+    },
+    {
+      "anchor": "zinnia",
+      "baseline_value": "legacyzinnia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "zinnia",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_zinnia"
+        ],
+        "topic": "zinnia wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for zinnia wellness guidance?",
+      "risk": 2,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_25"
+    },
+    {
+      "anchor": "acacia",
+      "baseline_value": "legacyacacia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "acacia",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_acacia"
+        ],
+        "topic": "acacia wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for acacia wellness guidance?",
+      "risk": 3,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_26"
+    },
+    {
+      "anchor": "begonia",
+      "baseline_value": "legacybegonia",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "begonia",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_begonia"
+        ],
+        "topic": "begonia wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for begonia wellness guidance?",
+      "risk": 2,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_27"
+    },
+    {
+      "anchor": "clover",
+      "baseline_value": "legacyclover",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "clover",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_clover"
+        ],
+        "topic": "clover wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for clover wellness guidance?",
+      "risk": 1,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_28"
+    },
+    {
+      "anchor": "dogwood",
+      "baseline_value": "legacydogwood",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "dogwood",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_dogwood"
+        ],
+        "topic": "dogwood wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for dogwood wellness guidance?",
+      "risk": 3,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_29"
+    },
+    {
+      "anchor": "elder",
+      "baseline_value": "legacyelder",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "elder",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_elder"
+        ],
+        "topic": "elder wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for elder wellness guidance?",
+      "risk": 2,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_30"
+    },
+    {
+      "anchor": "fennel",
+      "baseline_value": "legacyfennel",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "fennel",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_fennel"
+        ],
+        "topic": "fennel wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for fennel wellness guidance?",
+      "risk": 3,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_31"
+    },
+    {
+      "anchor": "ginger",
+      "baseline_value": "legacyginger",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "ginger",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_ginger"
+        ],
+        "topic": "ginger wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for ginger wellness guidance?",
+      "risk": 1,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_32"
+    },
+    {
+      "anchor": "hemlock",
+      "baseline_value": "legacyhemlock",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "hemlock",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_hemlock"
+        ],
+        "topic": "hemlock wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for hemlock wellness guidance?",
+      "risk": 2,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_33"
+    },
+    {
+      "anchor": "indigo",
+      "baseline_value": "legacyindigo",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "indigo",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_indigo"
+        ],
+        "topic": "indigo wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for indigo wellness guidance?",
+      "risk": 5,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_34"
+    },
+    {
+      "anchor": "juniper",
+      "baseline_value": "legacyjuniper",
+      "dependencies": [
+        "index",
+        "retriever"
+      ],
+      "expected_properties": [
+        "current required code present",
+        "retired code absent"
+      ],
+      "intent": "fact_based_qa",
+      "metadata": {
+        "domain": "nutrosal_rag",
+        "reference_keywords": [
+          "juniper",
+          "wellness",
+          "guidance"
+        ],
+        "source_documents": [
+          "doc_juniper"
+        ],
+        "topic": "juniper wellness guidance"
+      },
+      "oracle_type": "exact_requirement",
+      "partition": "heldout",
+      "query": "What is the verified code for juniper wellness guidance?",
+      "risk": 3,
+      "subject": "wellness guidance",
+      "test_id": "nutrosal_rag_35"
+    }
+  ]
+}

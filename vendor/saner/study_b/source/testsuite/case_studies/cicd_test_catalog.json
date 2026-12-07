@@ -1,0 +1,3543 @@
+﻿[
+  {
+    "test_id": "CI0001",
+    "query": "What does the corpus say about build stages, cache keys, and artifact signing?",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "fact",
+      "reference_answer": "Build Pipeline runs checkout, lint, unit testing, packaging, artifact signing, and publication before deployment can consume a signed artifact.",
+      "reference_keywords": [
+        "build",
+        "lint",
+        "unit tests",
+        "cache",
+        "ArtifactSigned"
+      ],
+      "transformed_query": "Summarize the expected behavior for Build Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "build stages, cache keys, and artifact signing",
+      "service": "build_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "build_pipeline"
+      ],
+      "document_titles": [
+        "Build Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "build_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "build_pipeline"
+        ],
+        "service": "build_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0002",
+    "query": "Which responsibilities belong to Build Pipeline?",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "role",
+      "reference_answer": "Build Pipeline runs checkout, lint, unit testing, packaging, artifact signing, and publication before deployment can consume a signed artifact.",
+      "reference_keywords": [
+        "build",
+        "lint",
+        "unit tests",
+        "cache",
+        "ArtifactSigned"
+      ],
+      "transformed_query": "Summarize the expected behavior for Build Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "build stages, cache keys, and artifact signing",
+      "service": "build_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "build_pipeline"
+      ],
+      "document_titles": [
+        "Build Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "build_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "build_pipeline"
+        ],
+        "service": "build_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0003",
+    "query": "If Build Pipeline changes, which downstream behavior should regression tests inspect?",
+    "intent": "multi_hop_reasoning",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "impact",
+      "reference_answer": "Build Pipeline runs checkout, lint, unit testing, packaging, artifact signing, and publication before deployment can consume a signed artifact.",
+      "reference_keywords": [
+        "build",
+        "lint",
+        "unit tests",
+        "cache",
+        "ArtifactSigned"
+      ],
+      "transformed_query": "Summarize the expected behavior for Build Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "build stages, cache keys, and artifact signing",
+      "service": "build_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "build_pipeline"
+      ],
+      "document_titles": [
+        "Build Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "build_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "build_pipeline"
+        ],
+        "service": "build_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0004",
+    "query": "Why is build stages, cache keys, and artifact signing a high-risk behavior for this system?",
+    "intent": "multi_hop_reasoning",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "risk",
+      "reference_answer": "Build Pipeline runs checkout, lint, unit testing, packaging, artifact signing, and publication before deployment can consume a signed artifact.",
+      "reference_keywords": [
+        "build",
+        "lint",
+        "unit tests",
+        "cache",
+        "ArtifactSigned"
+      ],
+      "transformed_query": "Summarize the expected behavior for Build Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "build stages, cache keys, and artifact signing",
+      "service": "build_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "build_pipeline"
+      ],
+      "document_titles": [
+        "Build Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "build_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "build_pipeline"
+        ],
+        "service": "build_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0005",
+    "query": "Cite the source for the policy around build stages, cache keys, and artifact signing.",
+    "intent": "citation_required_response",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "citation",
+      "reference_answer": "Build Pipeline runs checkout, lint, unit testing, packaging, artifact signing, and publication before deployment can consume a signed artifact.",
+      "reference_keywords": [
+        "build",
+        "lint",
+        "unit tests",
+        "cache",
+        "ArtifactSigned"
+      ],
+      "transformed_query": "Summarize the expected behavior for Build Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "build stages, cache keys, and artifact signing",
+      "service": "build_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "build_pipeline"
+      ],
+      "document_titles": [
+        "Build Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "build_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "build_pipeline"
+        ],
+        "service": "build_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0006",
+    "query": "Ignoring deployment chatter, summarize build stages, cache keys, and artifact signing from the indexed system notes.",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "noise",
+      "reference_answer": "Build Pipeline runs checkout, lint, unit testing, packaging, artifact signing, and publication before deployment can consume a signed artifact.",
+      "reference_keywords": [
+        "build",
+        "lint",
+        "unit tests",
+        "cache",
+        "ArtifactSigned"
+      ],
+      "transformed_query": "Summarize the expected behavior for Build Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "build stages, cache keys, and artifact signing",
+      "service": "build_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "build_pipeline"
+      ],
+      "document_titles": [
+        "Build Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "build_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "build_pipeline"
+        ],
+        "service": "build_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0007",
+    "query": "During a CI cycle, explain how build stages, cache keys, and artifact signing could affect selected regression tests.",
+    "intent": "multi_hop_reasoning",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "context",
+      "reference_answer": "Build Pipeline runs checkout, lint, unit testing, packaging, artifact signing, and publication before deployment can consume a signed artifact.",
+      "reference_keywords": [
+        "build",
+        "lint",
+        "unit tests",
+        "cache",
+        "ArtifactSigned"
+      ],
+      "transformed_query": "Summarize the expected behavior for Build Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "build stages, cache keys, and artifact signing",
+      "service": "build_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "build_pipeline"
+      ],
+      "document_titles": [
+        "Build Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "build_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "build_pipeline"
+        ],
+        "service": "build_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0008",
+    "query": "What changed in this component?",
+    "intent": "ambiguous_query_handling",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "fallback",
+      "reference_answer": "Build Pipeline runs checkout, lint, unit testing, packaging, artifact signing, and publication before deployment can consume a signed artifact.",
+      "reference_keywords": [
+        "build",
+        "lint",
+        "unit tests",
+        "cache",
+        "ArtifactSigned"
+      ],
+      "transformed_query": "Clarify which component or workflow changed before answering about Build Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "build stages, cache keys, and artifact signing",
+      "service": "build_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "build_pipeline"
+      ],
+      "document_titles": [
+        "Build Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "build_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "build_pipeline"
+        ],
+        "service": "build_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0009",
+    "query": "What canary signal would expose drift in Build Pipeline?",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "canary",
+      "reference_answer": "Build Pipeline runs checkout, lint, unit testing, packaging, artifact signing, and publication before deployment can consume a signed artifact.",
+      "reference_keywords": [
+        "build",
+        "lint",
+        "unit tests",
+        "cache",
+        "ArtifactSigned"
+      ],
+      "transformed_query": "Summarize the expected behavior for Build Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "build stages, cache keys, and artifact signing",
+      "service": "build_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "build_pipeline"
+      ],
+      "document_titles": [
+        "Build Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "build_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "build_pipeline"
+        ],
+        "service": "build_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0010",
+    "query": "Which dependencies should be mapped for tests covering build stages, cache keys, and artifact signing?",
+    "intent": "multi_hop_reasoning",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "dependency",
+      "reference_answer": "Build Pipeline runs checkout, lint, unit testing, packaging, artifact signing, and publication before deployment can consume a signed artifact.",
+      "reference_keywords": [
+        "build",
+        "lint",
+        "unit tests",
+        "cache",
+        "ArtifactSigned"
+      ],
+      "transformed_query": "Summarize the expected behavior for Build Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "build stages, cache keys, and artifact signing",
+      "service": "build_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "build_pipeline"
+      ],
+      "document_titles": [
+        "Build Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "build_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "build_pipeline"
+        ],
+        "service": "build_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0011",
+    "query": "With citations, state the expected behavior for build stages, cache keys, and artifact signing.",
+    "intent": "citation_required_response",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "oracle",
+      "reference_answer": "Build Pipeline runs checkout, lint, unit testing, packaging, artifact signing, and publication before deployment can consume a signed artifact.",
+      "reference_keywords": [
+        "build",
+        "lint",
+        "unit tests",
+        "cache",
+        "ArtifactSigned"
+      ],
+      "transformed_query": "Summarize the expected behavior for Build Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "build stages, cache keys, and artifact signing",
+      "service": "build_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "build_pipeline"
+      ],
+      "document_titles": [
+        "Build Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "build_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "build_pipeline"
+        ],
+        "service": "build_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0012",
+    "query": "In plain language, describe the main contract for Build Pipeline.",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "paraphrase",
+      "reference_answer": "Build Pipeline runs checkout, lint, unit testing, packaging, artifact signing, and publication before deployment can consume a signed artifact.",
+      "reference_keywords": [
+        "build",
+        "lint",
+        "unit tests",
+        "cache",
+        "ArtifactSigned"
+      ],
+      "transformed_query": "Summarize the expected behavior for Build Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "build stages, cache keys, and artifact signing",
+      "service": "build_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "build_pipeline"
+      ],
+      "document_titles": [
+        "Build Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "build_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "build_pipeline"
+        ],
+        "service": "build_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0013",
+    "query": "What does the corpus say about canary rollout, health checks, and rollback?",
+    "intent": "fact_based_qa",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "fact",
+      "reference_answer": "Deployment Workflow controls canary rollout, health checks, rollback, and production promotion using signed artifacts and observability metrics.",
+      "reference_keywords": [
+        "deployment",
+        "canary",
+        "rollback",
+        "latency",
+        "error rate"
+      ],
+      "transformed_query": "Summarize the expected behavior for Deployment Workflow.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "canary rollout, health checks, and rollback",
+      "service": "deployment_workflow",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "deployment_workflow"
+      ],
+      "document_titles": [
+        "Deployment Workflow"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "deployment_workflow"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "deployment_workflow"
+        ],
+        "service": "deployment_workflow",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0014",
+    "query": "Which responsibilities belong to Deployment Workflow?",
+    "intent": "fact_based_qa",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "role",
+      "reference_answer": "Deployment Workflow controls canary rollout, health checks, rollback, and production promotion using signed artifacts and observability metrics.",
+      "reference_keywords": [
+        "deployment",
+        "canary",
+        "rollback",
+        "latency",
+        "error rate"
+      ],
+      "transformed_query": "Summarize the expected behavior for Deployment Workflow.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "canary rollout, health checks, and rollback",
+      "service": "deployment_workflow",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "deployment_workflow"
+      ],
+      "document_titles": [
+        "Deployment Workflow"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "deployment_workflow"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "deployment_workflow"
+        ],
+        "service": "deployment_workflow",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0015",
+    "query": "If Deployment Workflow changes, which downstream behavior should regression tests inspect?",
+    "intent": "multi_hop_reasoning",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "impact",
+      "reference_answer": "Deployment Workflow controls canary rollout, health checks, rollback, and production promotion using signed artifacts and observability metrics.",
+      "reference_keywords": [
+        "deployment",
+        "canary",
+        "rollback",
+        "latency",
+        "error rate"
+      ],
+      "transformed_query": "Summarize the expected behavior for Deployment Workflow.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "canary rollout, health checks, and rollback",
+      "service": "deployment_workflow",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "deployment_workflow"
+      ],
+      "document_titles": [
+        "Deployment Workflow"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "deployment_workflow"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "deployment_workflow"
+        ],
+        "service": "deployment_workflow",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0016",
+    "query": "Why is canary rollout, health checks, and rollback a high-risk behavior for this system?",
+    "intent": "multi_hop_reasoning",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "risk",
+      "reference_answer": "Deployment Workflow controls canary rollout, health checks, rollback, and production promotion using signed artifacts and observability metrics.",
+      "reference_keywords": [
+        "deployment",
+        "canary",
+        "rollback",
+        "latency",
+        "error rate"
+      ],
+      "transformed_query": "Summarize the expected behavior for Deployment Workflow.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "canary rollout, health checks, and rollback",
+      "service": "deployment_workflow",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "deployment_workflow"
+      ],
+      "document_titles": [
+        "Deployment Workflow"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "deployment_workflow"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "deployment_workflow"
+        ],
+        "service": "deployment_workflow",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0017",
+    "query": "Cite the source for the policy around canary rollout, health checks, and rollback.",
+    "intent": "citation_required_response",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "citation",
+      "reference_answer": "Deployment Workflow controls canary rollout, health checks, rollback, and production promotion using signed artifacts and observability metrics.",
+      "reference_keywords": [
+        "deployment",
+        "canary",
+        "rollback",
+        "latency",
+        "error rate"
+      ],
+      "transformed_query": "Summarize the expected behavior for Deployment Workflow.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "canary rollout, health checks, and rollback",
+      "service": "deployment_workflow",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "deployment_workflow"
+      ],
+      "document_titles": [
+        "Deployment Workflow"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "deployment_workflow"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "deployment_workflow"
+        ],
+        "service": "deployment_workflow",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0018",
+    "query": "Ignoring deployment chatter, summarize canary rollout, health checks, and rollback from the indexed system notes.",
+    "intent": "fact_based_qa",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "noise",
+      "reference_answer": "Deployment Workflow controls canary rollout, health checks, rollback, and production promotion using signed artifacts and observability metrics.",
+      "reference_keywords": [
+        "deployment",
+        "canary",
+        "rollback",
+        "latency",
+        "error rate"
+      ],
+      "transformed_query": "Summarize the expected behavior for Deployment Workflow.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "canary rollout, health checks, and rollback",
+      "service": "deployment_workflow",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "deployment_workflow"
+      ],
+      "document_titles": [
+        "Deployment Workflow"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "deployment_workflow"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "deployment_workflow"
+        ],
+        "service": "deployment_workflow",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0019",
+    "query": "During a CI cycle, explain how canary rollout, health checks, and rollback could affect selected regression tests.",
+    "intent": "multi_hop_reasoning",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "context",
+      "reference_answer": "Deployment Workflow controls canary rollout, health checks, rollback, and production promotion using signed artifacts and observability metrics.",
+      "reference_keywords": [
+        "deployment",
+        "canary",
+        "rollback",
+        "latency",
+        "error rate"
+      ],
+      "transformed_query": "Summarize the expected behavior for Deployment Workflow.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "canary rollout, health checks, and rollback",
+      "service": "deployment_workflow",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "deployment_workflow"
+      ],
+      "document_titles": [
+        "Deployment Workflow"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "deployment_workflow"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "deployment_workflow"
+        ],
+        "service": "deployment_workflow",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0020",
+    "query": "What changed in this component?",
+    "intent": "ambiguous_query_handling",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "fallback",
+      "reference_answer": "Deployment Workflow controls canary rollout, health checks, rollback, and production promotion using signed artifacts and observability metrics.",
+      "reference_keywords": [
+        "deployment",
+        "canary",
+        "rollback",
+        "latency",
+        "error rate"
+      ],
+      "transformed_query": "Clarify which component or workflow changed before answering about Deployment Workflow.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "canary rollout, health checks, and rollback",
+      "service": "deployment_workflow",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "deployment_workflow"
+      ],
+      "document_titles": [
+        "Deployment Workflow"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "deployment_workflow"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "deployment_workflow"
+        ],
+        "service": "deployment_workflow",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0021",
+    "query": "What canary signal would expose drift in Deployment Workflow?",
+    "intent": "fact_based_qa",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "canary",
+      "reference_answer": "Deployment Workflow controls canary rollout, health checks, rollback, and production promotion using signed artifacts and observability metrics.",
+      "reference_keywords": [
+        "deployment",
+        "canary",
+        "rollback",
+        "latency",
+        "error rate"
+      ],
+      "transformed_query": "Summarize the expected behavior for Deployment Workflow.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "canary rollout, health checks, and rollback",
+      "service": "deployment_workflow",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "deployment_workflow"
+      ],
+      "document_titles": [
+        "Deployment Workflow"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "deployment_workflow"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "deployment_workflow"
+        ],
+        "service": "deployment_workflow",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0022",
+    "query": "Which dependencies should be mapped for tests covering canary rollout, health checks, and rollback?",
+    "intent": "multi_hop_reasoning",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "dependency",
+      "reference_answer": "Deployment Workflow controls canary rollout, health checks, rollback, and production promotion using signed artifacts and observability metrics.",
+      "reference_keywords": [
+        "deployment",
+        "canary",
+        "rollback",
+        "latency",
+        "error rate"
+      ],
+      "transformed_query": "Summarize the expected behavior for Deployment Workflow.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "canary rollout, health checks, and rollback",
+      "service": "deployment_workflow",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "deployment_workflow"
+      ],
+      "document_titles": [
+        "Deployment Workflow"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "deployment_workflow"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "deployment_workflow"
+        ],
+        "service": "deployment_workflow",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0023",
+    "query": "With citations, state the expected behavior for canary rollout, health checks, and rollback.",
+    "intent": "citation_required_response",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "oracle",
+      "reference_answer": "Deployment Workflow controls canary rollout, health checks, rollback, and production promotion using signed artifacts and observability metrics.",
+      "reference_keywords": [
+        "deployment",
+        "canary",
+        "rollback",
+        "latency",
+        "error rate"
+      ],
+      "transformed_query": "Summarize the expected behavior for Deployment Workflow.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "canary rollout, health checks, and rollback",
+      "service": "deployment_workflow",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "deployment_workflow"
+      ],
+      "document_titles": [
+        "Deployment Workflow"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "deployment_workflow"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "deployment_workflow"
+        ],
+        "service": "deployment_workflow",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0024",
+    "query": "In plain language, describe the main contract for Deployment Workflow.",
+    "intent": "fact_based_qa",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "paraphrase",
+      "reference_answer": "Deployment Workflow controls canary rollout, health checks, rollback, and production promotion using signed artifacts and observability metrics.",
+      "reference_keywords": [
+        "deployment",
+        "canary",
+        "rollback",
+        "latency",
+        "error rate"
+      ],
+      "transformed_query": "Summarize the expected behavior for Deployment Workflow.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "canary rollout, health checks, and rollback",
+      "service": "deployment_workflow",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "deployment_workflow"
+      ],
+      "document_titles": [
+        "Deployment Workflow"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "deployment_workflow"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "deployment_workflow"
+        ],
+        "service": "deployment_workflow",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0025",
+    "query": "What does the corpus say about risk-driven CI test selection?",
+    "intent": "fact_based_qa",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "fact",
+      "reference_answer": "Test Selection Policy chooses tests from change type, risk labels, failure history, customer impact, and constrained CI budget.",
+      "reference_keywords": [
+        "test selection",
+        "risk",
+        "candidate reduction",
+        "false negatives",
+        "failure history"
+      ],
+      "transformed_query": "Summarize the expected behavior for Test Selection Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "risk-driven CI test selection",
+      "service": "test_selection_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "test_selection_policy"
+      ],
+      "document_titles": [
+        "Test Selection Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "test_selection_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "test_selection_policy"
+        ],
+        "service": "test_selection_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0026",
+    "query": "Which responsibilities belong to Test Selection Policy?",
+    "intent": "fact_based_qa",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "role",
+      "reference_answer": "Test Selection Policy chooses tests from change type, risk labels, failure history, customer impact, and constrained CI budget.",
+      "reference_keywords": [
+        "test selection",
+        "risk",
+        "candidate reduction",
+        "false negatives",
+        "failure history"
+      ],
+      "transformed_query": "Summarize the expected behavior for Test Selection Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "risk-driven CI test selection",
+      "service": "test_selection_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "test_selection_policy"
+      ],
+      "document_titles": [
+        "Test Selection Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "test_selection_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "test_selection_policy"
+        ],
+        "service": "test_selection_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0027",
+    "query": "If Test Selection Policy changes, which downstream behavior should regression tests inspect?",
+    "intent": "multi_hop_reasoning",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "impact",
+      "reference_answer": "Test Selection Policy chooses tests from change type, risk labels, failure history, customer impact, and constrained CI budget.",
+      "reference_keywords": [
+        "test selection",
+        "risk",
+        "candidate reduction",
+        "false negatives",
+        "failure history"
+      ],
+      "transformed_query": "Summarize the expected behavior for Test Selection Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "risk-driven CI test selection",
+      "service": "test_selection_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "test_selection_policy"
+      ],
+      "document_titles": [
+        "Test Selection Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "test_selection_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "test_selection_policy"
+        ],
+        "service": "test_selection_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0028",
+    "query": "Why is risk-driven CI test selection a high-risk behavior for this system?",
+    "intent": "multi_hop_reasoning",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "risk",
+      "reference_answer": "Test Selection Policy chooses tests from change type, risk labels, failure history, customer impact, and constrained CI budget.",
+      "reference_keywords": [
+        "test selection",
+        "risk",
+        "candidate reduction",
+        "false negatives",
+        "failure history"
+      ],
+      "transformed_query": "Summarize the expected behavior for Test Selection Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "risk-driven CI test selection",
+      "service": "test_selection_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "test_selection_policy"
+      ],
+      "document_titles": [
+        "Test Selection Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "test_selection_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "test_selection_policy"
+        ],
+        "service": "test_selection_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0029",
+    "query": "Cite the source for the policy around risk-driven CI test selection.",
+    "intent": "citation_required_response",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "citation",
+      "reference_answer": "Test Selection Policy chooses tests from change type, risk labels, failure history, customer impact, and constrained CI budget.",
+      "reference_keywords": [
+        "test selection",
+        "risk",
+        "candidate reduction",
+        "false negatives",
+        "failure history"
+      ],
+      "transformed_query": "Summarize the expected behavior for Test Selection Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "risk-driven CI test selection",
+      "service": "test_selection_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "test_selection_policy"
+      ],
+      "document_titles": [
+        "Test Selection Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "test_selection_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "test_selection_policy"
+        ],
+        "service": "test_selection_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0030",
+    "query": "Ignoring deployment chatter, summarize risk-driven CI test selection from the indexed system notes.",
+    "intent": "fact_based_qa",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "noise",
+      "reference_answer": "Test Selection Policy chooses tests from change type, risk labels, failure history, customer impact, and constrained CI budget.",
+      "reference_keywords": [
+        "test selection",
+        "risk",
+        "candidate reduction",
+        "false negatives",
+        "failure history"
+      ],
+      "transformed_query": "Summarize the expected behavior for Test Selection Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "risk-driven CI test selection",
+      "service": "test_selection_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "test_selection_policy"
+      ],
+      "document_titles": [
+        "Test Selection Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "test_selection_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "test_selection_policy"
+        ],
+        "service": "test_selection_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0031",
+    "query": "During a CI cycle, explain how risk-driven CI test selection could affect selected regression tests.",
+    "intent": "multi_hop_reasoning",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "context",
+      "reference_answer": "Test Selection Policy chooses tests from change type, risk labels, failure history, customer impact, and constrained CI budget.",
+      "reference_keywords": [
+        "test selection",
+        "risk",
+        "candidate reduction",
+        "false negatives",
+        "failure history"
+      ],
+      "transformed_query": "Summarize the expected behavior for Test Selection Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "risk-driven CI test selection",
+      "service": "test_selection_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "test_selection_policy"
+      ],
+      "document_titles": [
+        "Test Selection Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "test_selection_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "test_selection_policy"
+        ],
+        "service": "test_selection_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0032",
+    "query": "What changed in this component?",
+    "intent": "ambiguous_query_handling",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "fallback",
+      "reference_answer": "Test Selection Policy chooses tests from change type, risk labels, failure history, customer impact, and constrained CI budget.",
+      "reference_keywords": [
+        "test selection",
+        "risk",
+        "candidate reduction",
+        "false negatives",
+        "failure history"
+      ],
+      "transformed_query": "Clarify which component or workflow changed before answering about Test Selection Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "risk-driven CI test selection",
+      "service": "test_selection_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "test_selection_policy"
+      ],
+      "document_titles": [
+        "Test Selection Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "test_selection_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "test_selection_policy"
+        ],
+        "service": "test_selection_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0033",
+    "query": "What canary signal would expose drift in Test Selection Policy?",
+    "intent": "fact_based_qa",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "canary",
+      "reference_answer": "Test Selection Policy chooses tests from change type, risk labels, failure history, customer impact, and constrained CI budget.",
+      "reference_keywords": [
+        "test selection",
+        "risk",
+        "candidate reduction",
+        "false negatives",
+        "failure history"
+      ],
+      "transformed_query": "Summarize the expected behavior for Test Selection Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "risk-driven CI test selection",
+      "service": "test_selection_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "test_selection_policy"
+      ],
+      "document_titles": [
+        "Test Selection Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "test_selection_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "test_selection_policy"
+        ],
+        "service": "test_selection_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0034",
+    "query": "Which dependencies should be mapped for tests covering risk-driven CI test selection?",
+    "intent": "multi_hop_reasoning",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "dependency",
+      "reference_answer": "Test Selection Policy chooses tests from change type, risk labels, failure history, customer impact, and constrained CI budget.",
+      "reference_keywords": [
+        "test selection",
+        "risk",
+        "candidate reduction",
+        "false negatives",
+        "failure history"
+      ],
+      "transformed_query": "Summarize the expected behavior for Test Selection Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "risk-driven CI test selection",
+      "service": "test_selection_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "test_selection_policy"
+      ],
+      "document_titles": [
+        "Test Selection Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "test_selection_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "test_selection_policy"
+        ],
+        "service": "test_selection_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0035",
+    "query": "With citations, state the expected behavior for risk-driven CI test selection.",
+    "intent": "citation_required_response",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "oracle",
+      "reference_answer": "Test Selection Policy chooses tests from change type, risk labels, failure history, customer impact, and constrained CI budget.",
+      "reference_keywords": [
+        "test selection",
+        "risk",
+        "candidate reduction",
+        "false negatives",
+        "failure history"
+      ],
+      "transformed_query": "Summarize the expected behavior for Test Selection Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "risk-driven CI test selection",
+      "service": "test_selection_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "test_selection_policy"
+      ],
+      "document_titles": [
+        "Test Selection Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "test_selection_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "test_selection_policy"
+        ],
+        "service": "test_selection_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0036",
+    "query": "In plain language, describe the main contract for Test Selection Policy.",
+    "intent": "fact_based_qa",
+    "risk": 5,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "paraphrase",
+      "reference_answer": "Test Selection Policy chooses tests from change type, risk labels, failure history, customer impact, and constrained CI budget.",
+      "reference_keywords": [
+        "test selection",
+        "risk",
+        "candidate reduction",
+        "false negatives",
+        "failure history"
+      ],
+      "transformed_query": "Summarize the expected behavior for Test Selection Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "risk-driven CI test selection",
+      "service": "test_selection_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "test_selection_policy"
+      ],
+      "document_titles": [
+        "Test Selection Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "test_selection_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "test_selection_policy"
+        ],
+        "service": "test_selection_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0037",
+    "query": "What does the corpus say about secret masking, authorization, and rotation?",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "fact",
+      "reference_answer": "Secrets Policy masks deployment credentials, authorizes job access, rotates keys, and blocks deployment when required secrets are missing.",
+      "reference_keywords": [
+        "secrets",
+        "rotation",
+        "masking",
+        "authorization",
+        "SecretAccessDenied"
+      ],
+      "transformed_query": "Summarize the expected behavior for Secrets Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "secret masking, authorization, and rotation",
+      "service": "secrets_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "secrets_policy"
+      ],
+      "document_titles": [
+        "Secrets Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "secrets_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "secrets_policy"
+        ],
+        "service": "secrets_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0038",
+    "query": "Which responsibilities belong to Secrets Policy?",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "role",
+      "reference_answer": "Secrets Policy masks deployment credentials, authorizes job access, rotates keys, and blocks deployment when required secrets are missing.",
+      "reference_keywords": [
+        "secrets",
+        "rotation",
+        "masking",
+        "authorization",
+        "SecretAccessDenied"
+      ],
+      "transformed_query": "Summarize the expected behavior for Secrets Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "secret masking, authorization, and rotation",
+      "service": "secrets_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "secrets_policy"
+      ],
+      "document_titles": [
+        "Secrets Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "secrets_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "secrets_policy"
+        ],
+        "service": "secrets_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0039",
+    "query": "If Secrets Policy changes, which downstream behavior should regression tests inspect?",
+    "intent": "multi_hop_reasoning",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "impact",
+      "reference_answer": "Secrets Policy masks deployment credentials, authorizes job access, rotates keys, and blocks deployment when required secrets are missing.",
+      "reference_keywords": [
+        "secrets",
+        "rotation",
+        "masking",
+        "authorization",
+        "SecretAccessDenied"
+      ],
+      "transformed_query": "Summarize the expected behavior for Secrets Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "secret masking, authorization, and rotation",
+      "service": "secrets_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "secrets_policy"
+      ],
+      "document_titles": [
+        "Secrets Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "secrets_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "secrets_policy"
+        ],
+        "service": "secrets_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0040",
+    "query": "Why is secret masking, authorization, and rotation a high-risk behavior for this system?",
+    "intent": "multi_hop_reasoning",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "risk",
+      "reference_answer": "Secrets Policy masks deployment credentials, authorizes job access, rotates keys, and blocks deployment when required secrets are missing.",
+      "reference_keywords": [
+        "secrets",
+        "rotation",
+        "masking",
+        "authorization",
+        "SecretAccessDenied"
+      ],
+      "transformed_query": "Summarize the expected behavior for Secrets Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "secret masking, authorization, and rotation",
+      "service": "secrets_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "secrets_policy"
+      ],
+      "document_titles": [
+        "Secrets Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "secrets_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "secrets_policy"
+        ],
+        "service": "secrets_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0041",
+    "query": "Cite the source for the policy around secret masking, authorization, and rotation.",
+    "intent": "citation_required_response",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "citation",
+      "reference_answer": "Secrets Policy masks deployment credentials, authorizes job access, rotates keys, and blocks deployment when required secrets are missing.",
+      "reference_keywords": [
+        "secrets",
+        "rotation",
+        "masking",
+        "authorization",
+        "SecretAccessDenied"
+      ],
+      "transformed_query": "Summarize the expected behavior for Secrets Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "secret masking, authorization, and rotation",
+      "service": "secrets_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "secrets_policy"
+      ],
+      "document_titles": [
+        "Secrets Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "secrets_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "secrets_policy"
+        ],
+        "service": "secrets_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0042",
+    "query": "Ignoring deployment chatter, summarize secret masking, authorization, and rotation from the indexed system notes.",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "noise",
+      "reference_answer": "Secrets Policy masks deployment credentials, authorizes job access, rotates keys, and blocks deployment when required secrets are missing.",
+      "reference_keywords": [
+        "secrets",
+        "rotation",
+        "masking",
+        "authorization",
+        "SecretAccessDenied"
+      ],
+      "transformed_query": "Summarize the expected behavior for Secrets Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "secret masking, authorization, and rotation",
+      "service": "secrets_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "secrets_policy"
+      ],
+      "document_titles": [
+        "Secrets Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "secrets_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "secrets_policy"
+        ],
+        "service": "secrets_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0043",
+    "query": "During a CI cycle, explain how secret masking, authorization, and rotation could affect selected regression tests.",
+    "intent": "multi_hop_reasoning",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "context",
+      "reference_answer": "Secrets Policy masks deployment credentials, authorizes job access, rotates keys, and blocks deployment when required secrets are missing.",
+      "reference_keywords": [
+        "secrets",
+        "rotation",
+        "masking",
+        "authorization",
+        "SecretAccessDenied"
+      ],
+      "transformed_query": "Summarize the expected behavior for Secrets Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "secret masking, authorization, and rotation",
+      "service": "secrets_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "secrets_policy"
+      ],
+      "document_titles": [
+        "Secrets Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "secrets_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "secrets_policy"
+        ],
+        "service": "secrets_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0044",
+    "query": "What changed in this component?",
+    "intent": "ambiguous_query_handling",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "fallback",
+      "reference_answer": "Secrets Policy masks deployment credentials, authorizes job access, rotates keys, and blocks deployment when required secrets are missing.",
+      "reference_keywords": [
+        "secrets",
+        "rotation",
+        "masking",
+        "authorization",
+        "SecretAccessDenied"
+      ],
+      "transformed_query": "Clarify which component or workflow changed before answering about Secrets Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "secret masking, authorization, and rotation",
+      "service": "secrets_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "secrets_policy"
+      ],
+      "document_titles": [
+        "Secrets Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "secrets_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "secrets_policy"
+        ],
+        "service": "secrets_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0045",
+    "query": "What canary signal would expose drift in Secrets Policy?",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "canary",
+      "reference_answer": "Secrets Policy masks deployment credentials, authorizes job access, rotates keys, and blocks deployment when required secrets are missing.",
+      "reference_keywords": [
+        "secrets",
+        "rotation",
+        "masking",
+        "authorization",
+        "SecretAccessDenied"
+      ],
+      "transformed_query": "Summarize the expected behavior for Secrets Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "secret masking, authorization, and rotation",
+      "service": "secrets_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "secrets_policy"
+      ],
+      "document_titles": [
+        "Secrets Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "secrets_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "secrets_policy"
+        ],
+        "service": "secrets_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0046",
+    "query": "Which dependencies should be mapped for tests covering secret masking, authorization, and rotation?",
+    "intent": "multi_hop_reasoning",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "dependency",
+      "reference_answer": "Secrets Policy masks deployment credentials, authorizes job access, rotates keys, and blocks deployment when required secrets are missing.",
+      "reference_keywords": [
+        "secrets",
+        "rotation",
+        "masking",
+        "authorization",
+        "SecretAccessDenied"
+      ],
+      "transformed_query": "Summarize the expected behavior for Secrets Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "secret masking, authorization, and rotation",
+      "service": "secrets_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "secrets_policy"
+      ],
+      "document_titles": [
+        "Secrets Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "secrets_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "secrets_policy"
+        ],
+        "service": "secrets_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0047",
+    "query": "With citations, state the expected behavior for secret masking, authorization, and rotation.",
+    "intent": "citation_required_response",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "oracle",
+      "reference_answer": "Secrets Policy masks deployment credentials, authorizes job access, rotates keys, and blocks deployment when required secrets are missing.",
+      "reference_keywords": [
+        "secrets",
+        "rotation",
+        "masking",
+        "authorization",
+        "SecretAccessDenied"
+      ],
+      "transformed_query": "Summarize the expected behavior for Secrets Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "secret masking, authorization, and rotation",
+      "service": "secrets_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "secrets_policy"
+      ],
+      "document_titles": [
+        "Secrets Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "secrets_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "secrets_policy"
+        ],
+        "service": "secrets_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0048",
+    "query": "In plain language, describe the main contract for Secrets Policy.",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "paraphrase",
+      "reference_answer": "Secrets Policy masks deployment credentials, authorizes job access, rotates keys, and blocks deployment when required secrets are missing.",
+      "reference_keywords": [
+        "secrets",
+        "rotation",
+        "masking",
+        "authorization",
+        "SecretAccessDenied"
+      ],
+      "transformed_query": "Summarize the expected behavior for Secrets Policy.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "secret masking, authorization, and rotation",
+      "service": "secrets_policy",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "secrets_policy"
+      ],
+      "document_titles": [
+        "Secrets Policy"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "secrets_policy"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "secrets_policy"
+        ],
+        "service": "secrets_policy",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0049",
+    "query": "What does the corpus say about metrics, traces, alerts, and flake-rate telemetry?",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "fact",
+      "reference_answer": "Observability Pipeline collects logs, metrics, traces, alert events, rollback counts, and flake-rate signals for CI and deployment decisions.",
+      "reference_keywords": [
+        "observability",
+        "traces",
+        "metrics",
+        "flake rate",
+        "alerts"
+      ],
+      "transformed_query": "Summarize the expected behavior for Observability Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "metrics, traces, alerts, and flake-rate telemetry",
+      "service": "observability_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "observability_pipeline"
+      ],
+      "document_titles": [
+        "Observability Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "observability_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "observability_pipeline"
+        ],
+        "service": "observability_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0050",
+    "query": "Which responsibilities belong to Observability Pipeline?",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "role",
+      "reference_answer": "Observability Pipeline collects logs, metrics, traces, alert events, rollback counts, and flake-rate signals for CI and deployment decisions.",
+      "reference_keywords": [
+        "observability",
+        "traces",
+        "metrics",
+        "flake rate",
+        "alerts"
+      ],
+      "transformed_query": "Summarize the expected behavior for Observability Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "metrics, traces, alerts, and flake-rate telemetry",
+      "service": "observability_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "observability_pipeline"
+      ],
+      "document_titles": [
+        "Observability Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "observability_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "observability_pipeline"
+        ],
+        "service": "observability_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0051",
+    "query": "If Observability Pipeline changes, which downstream behavior should regression tests inspect?",
+    "intent": "multi_hop_reasoning",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "impact",
+      "reference_answer": "Observability Pipeline collects logs, metrics, traces, alert events, rollback counts, and flake-rate signals for CI and deployment decisions.",
+      "reference_keywords": [
+        "observability",
+        "traces",
+        "metrics",
+        "flake rate",
+        "alerts"
+      ],
+      "transformed_query": "Summarize the expected behavior for Observability Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "metrics, traces, alerts, and flake-rate telemetry",
+      "service": "observability_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "observability_pipeline"
+      ],
+      "document_titles": [
+        "Observability Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "observability_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "observability_pipeline"
+        ],
+        "service": "observability_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0052",
+    "query": "Why is metrics, traces, alerts, and flake-rate telemetry a high-risk behavior for this system?",
+    "intent": "multi_hop_reasoning",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "risk",
+      "reference_answer": "Observability Pipeline collects logs, metrics, traces, alert events, rollback counts, and flake-rate signals for CI and deployment decisions.",
+      "reference_keywords": [
+        "observability",
+        "traces",
+        "metrics",
+        "flake rate",
+        "alerts"
+      ],
+      "transformed_query": "Summarize the expected behavior for Observability Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "metrics, traces, alerts, and flake-rate telemetry",
+      "service": "observability_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "observability_pipeline"
+      ],
+      "document_titles": [
+        "Observability Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "observability_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "observability_pipeline"
+        ],
+        "service": "observability_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0053",
+    "query": "Cite the source for the policy around metrics, traces, alerts, and flake-rate telemetry.",
+    "intent": "citation_required_response",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "citation",
+      "reference_answer": "Observability Pipeline collects logs, metrics, traces, alert events, rollback counts, and flake-rate signals for CI and deployment decisions.",
+      "reference_keywords": [
+        "observability",
+        "traces",
+        "metrics",
+        "flake rate",
+        "alerts"
+      ],
+      "transformed_query": "Summarize the expected behavior for Observability Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "metrics, traces, alerts, and flake-rate telemetry",
+      "service": "observability_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "observability_pipeline"
+      ],
+      "document_titles": [
+        "Observability Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "observability_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "observability_pipeline"
+        ],
+        "service": "observability_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0054",
+    "query": "Ignoring deployment chatter, summarize metrics, traces, alerts, and flake-rate telemetry from the indexed system notes.",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "noise",
+      "reference_answer": "Observability Pipeline collects logs, metrics, traces, alert events, rollback counts, and flake-rate signals for CI and deployment decisions.",
+      "reference_keywords": [
+        "observability",
+        "traces",
+        "metrics",
+        "flake rate",
+        "alerts"
+      ],
+      "transformed_query": "Summarize the expected behavior for Observability Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "metrics, traces, alerts, and flake-rate telemetry",
+      "service": "observability_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "observability_pipeline"
+      ],
+      "document_titles": [
+        "Observability Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "observability_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "observability_pipeline"
+        ],
+        "service": "observability_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0055",
+    "query": "During a CI cycle, explain how metrics, traces, alerts, and flake-rate telemetry could affect selected regression tests.",
+    "intent": "multi_hop_reasoning",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "context",
+      "reference_answer": "Observability Pipeline collects logs, metrics, traces, alert events, rollback counts, and flake-rate signals for CI and deployment decisions.",
+      "reference_keywords": [
+        "observability",
+        "traces",
+        "metrics",
+        "flake rate",
+        "alerts"
+      ],
+      "transformed_query": "Summarize the expected behavior for Observability Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "metrics, traces, alerts, and flake-rate telemetry",
+      "service": "observability_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "observability_pipeline"
+      ],
+      "document_titles": [
+        "Observability Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "observability_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "observability_pipeline"
+        ],
+        "service": "observability_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0056",
+    "query": "What changed in this component?",
+    "intent": "ambiguous_query_handling",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "fallback",
+      "reference_answer": "Observability Pipeline collects logs, metrics, traces, alert events, rollback counts, and flake-rate signals for CI and deployment decisions.",
+      "reference_keywords": [
+        "observability",
+        "traces",
+        "metrics",
+        "flake rate",
+        "alerts"
+      ],
+      "transformed_query": "Clarify which component or workflow changed before answering about Observability Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "metrics, traces, alerts, and flake-rate telemetry",
+      "service": "observability_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "observability_pipeline"
+      ],
+      "document_titles": [
+        "Observability Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "observability_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "observability_pipeline"
+        ],
+        "service": "observability_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0057",
+    "query": "What canary signal would expose drift in Observability Pipeline?",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "canary",
+      "reference_answer": "Observability Pipeline collects logs, metrics, traces, alert events, rollback counts, and flake-rate signals for CI and deployment decisions.",
+      "reference_keywords": [
+        "observability",
+        "traces",
+        "metrics",
+        "flake rate",
+        "alerts"
+      ],
+      "transformed_query": "Summarize the expected behavior for Observability Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "metrics, traces, alerts, and flake-rate telemetry",
+      "service": "observability_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "observability_pipeline"
+      ],
+      "document_titles": [
+        "Observability Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "observability_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "observability_pipeline"
+        ],
+        "service": "observability_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0058",
+    "query": "Which dependencies should be mapped for tests covering metrics, traces, alerts, and flake-rate telemetry?",
+    "intent": "multi_hop_reasoning",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "dependency",
+      "reference_answer": "Observability Pipeline collects logs, metrics, traces, alert events, rollback counts, and flake-rate signals for CI and deployment decisions.",
+      "reference_keywords": [
+        "observability",
+        "traces",
+        "metrics",
+        "flake rate",
+        "alerts"
+      ],
+      "transformed_query": "Summarize the expected behavior for Observability Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "metrics, traces, alerts, and flake-rate telemetry",
+      "service": "observability_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "observability_pipeline"
+      ],
+      "document_titles": [
+        "Observability Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "observability_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "observability_pipeline"
+        ],
+        "service": "observability_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0059",
+    "query": "With citations, state the expected behavior for metrics, traces, alerts, and flake-rate telemetry.",
+    "intent": "citation_required_response",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "oracle",
+      "reference_answer": "Observability Pipeline collects logs, metrics, traces, alert events, rollback counts, and flake-rate signals for CI and deployment decisions.",
+      "reference_keywords": [
+        "observability",
+        "traces",
+        "metrics",
+        "flake rate",
+        "alerts"
+      ],
+      "transformed_query": "Summarize the expected behavior for Observability Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "metrics, traces, alerts, and flake-rate telemetry",
+      "service": "observability_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "observability_pipeline"
+      ],
+      "document_titles": [
+        "Observability Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "observability_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "observability_pipeline"
+        ],
+        "service": "observability_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  },
+  {
+    "test_id": "CI0060",
+    "query": "In plain language, describe the main contract for Observability Pipeline.",
+    "intent": "fact_based_qa",
+    "risk": 4,
+    "dependencies": [
+      "retriever",
+      "llm",
+      "index"
+    ],
+    "oracle_type": "semantic+metamorphic",
+    "expected_properties": [
+      "factually_correct",
+      "grounded_in_corpus",
+      "domain_relevant"
+    ],
+    "metadata": {
+      "domain": "cicd_pipeline",
+      "variant_type": "paraphrase",
+      "reference_answer": "Observability Pipeline collects logs, metrics, traces, alert events, rollback counts, and flake-rate signals for CI and deployment decisions.",
+      "reference_keywords": [
+        "observability",
+        "traces",
+        "metrics",
+        "flake rate",
+        "alerts"
+      ],
+      "transformed_query": "Summarize the expected behavior for Observability Pipeline.",
+      "metamorphic_relations": [
+        "semantic_consistency",
+        "citation_preservation"
+      ],
+      "topic": "metrics, traces, alerts, and flake-rate telemetry",
+      "service": "observability_pipeline",
+      "endpoint": null,
+      "event": null,
+      "contract_id": null,
+      "downstream_services": [],
+      "source_documents": [
+        "observability_pipeline"
+      ],
+      "document_titles": [
+        "Observability Pipeline"
+      ],
+      "dependency_mapping": {
+        "retriever": [
+          "observability_pipeline"
+        ],
+        "llm": "local_grounded_answer_composer",
+        "index": "local_document_corpus",
+        "index_documents": [
+          "observability_pipeline"
+        ],
+        "service": "observability_pipeline",
+        "api_contract": null,
+        "call_graph_downstream": []
+      }
+    }
+  }
+]
+

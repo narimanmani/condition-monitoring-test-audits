@@ -1,0 +1,7 @@
+﻿User Service owns customer identity, profile attributes, and authentication state for the commerce platform. It validates password resets, session refresh, profile edits, and customer address changes before publishing customer profile events. The service stores personally identifiable information in an encrypted profile store and never exposes full payment details to downstream services.
+
+CustomerProfileUpdated and CustomerAddressChanged now require a monotonic profile_version and an actor_type field. Orders Service rejects address changes with stale profile_version values. Notification Service uses actor_type to suppress customer messages for automated backfill updates.
+
+Operationally, the service has a ninety-nine point nine percent availability objective. Risk is highest when authentication, privacy, address-verification, or profile-version behavior changes because downstream order routing and notification flows depend on those fields.
+
+

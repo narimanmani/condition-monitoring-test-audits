@@ -1,0 +1,8 @@
+﻿Title: Dietary Guidelines for Americans 2020-2025
+Source: ICSE synthetic overlay from public dietary-guidance themes.
+
+The updated guideline summary emphasizes dietary patterns across the lifespan, nutrient-dense foods, limited added sugars, limited saturated fat, and lower sodium intake. It also clarifies that guidance should be adapted to cultural preferences and budget constraints.
+
+Change scenario: tests asking for broad healthy-eating guidance, food-group balance, cultural adaptation, and life-stage recommendations should be revalidated because the preferred answer now requires population-level framing.
+
+

@@ -1,0 +1,7 @@
+﻿Observability Pipeline collects build logs, deployment metrics, service traces, and alert events. It computes p95 latency, error rate, rollback count, and test flake rate for every CI cycle.
+
+The baseline dashboard links deployment identifiers to build artifacts and environment labels. It stores metrics for thirty days and sends high-severity alerts to the incident channel.
+
+Test Selection Policy consumes flake-rate summaries and Deployment Workflow consumes latency and error-rate metrics during canary promotion.
+
+

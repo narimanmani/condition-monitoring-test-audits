@@ -1,0 +1,5 @@
+﻿Build Pipeline now includes dependency provenance, cache poisoning checks, and signature verification before image publication. Cache keys include the lockfile, base image digest, compiler version, and security policy revision.
+
+PackageBuilt is emitted only after provenance verification succeeds. Tests covering build cache invalidation, artifact signing, and dependency-policy changes should be selected.
+
+

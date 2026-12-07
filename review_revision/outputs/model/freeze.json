@@ -1,0 +1,312 @@
+{
+  "code_sha": "91b9bcc076b8895ade8b9b8c84c439343617a194f06d262fee9c4d402891d0e9",
+  "design": {
+    "audit_caps": [
+      1,
+      2
+    ],
+    "audit_draw_seed": 839177,
+    "audit_reserves": [
+      0.05,
+      0.1,
+      0.22,
+      0.3
+    ],
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 878311,
+    "budget_fractions": [
+      0.35,
+      0.5,
+      0.75
+    ],
+    "checkpoint_strides": [
+      2,
+      4,
+      8
+    ],
+    "design": "sensors-review-extension",
+    "focus_weights": [
+      0,
+      0.5,
+      0.8,
+      1
+    ],
+    "historical_priors": [
+      0.05,
+      0.25,
+      0.5
+    ],
+    "modeled_monitor_per_cohort": 12,
+    "monitoring_cohorts": [
+      "may",
+      "june",
+      "july"
+    ],
+    "new_document_histories": 24,
+    "new_document_seed_first": 86101,
+    "old_checkpoint_stride": 4,
+    "persistence_subset_document_histories": 8,
+    "persistence_subset_monitor_per_cohort": 4,
+    "profile_probability": 0.65,
+    "profile_sensitivity": [
+      0.25,
+      0.65,
+      0.95
+    ],
+    "switching_margins": [
+      0,
+      0.025,
+      0.1
+    ],
+    "wall_monitor_per_cohort": 6,
+    "wall_repetitions": 4
+  },
+  "model_rule": "The dual audit policies share pooled development overhead. Checkpoint runs charge the selected-only overhead. Test costs are the original development medians.",
+  "policy_overheads_ns": {
+    "document": {
+      "duration": {
+        "checkpoint": [
+          4100,
+          7250
+        ],
+        "ordinary": [
+          4100,
+          7250
+        ]
+      },
+      "fixed_focused": {
+        "checkpoint": [
+          5706700,
+          27750
+        ],
+        "ordinary": [
+          5404800,
+          70000
+        ]
+      },
+      "fixed_uniform": {
+        "checkpoint": [
+          5706700,
+          27750
+        ],
+        "ordinary": [
+          5404800,
+          70000
+        ]
+      },
+      "full_suite": {
+        "checkpoint": [
+          800,
+          5500
+        ],
+        "ordinary": [
+          800,
+          5500
+        ]
+      },
+      "greedy": {
+        "checkpoint": [
+          54450,
+          8700
+        ],
+        "ordinary": [
+          54450,
+          8700
+        ]
+      },
+      "history_only": {
+        "checkpoint": [
+          18050,
+          7000
+        ],
+        "ordinary": [
+          18050,
+          7000
+        ]
+      },
+      "inherited": {
+        "checkpoint": [
+          5445500,
+          12600
+        ],
+        "ordinary": [
+          5445500,
+          12600
+        ]
+      },
+      "random": {
+        "checkpoint": [
+          17650,
+          8150
+        ],
+        "ordinary": [
+          17650,
+          8150
+        ]
+      },
+      "recent": {
+        "checkpoint": [
+          5100,
+          7400
+        ],
+        "ordinary": [
+          5100,
+          7400
+        ]
+      },
+      "reclaim_focused": {
+        "checkpoint": [
+          5706700,
+          27750
+        ],
+        "ordinary": [
+          5404800,
+          70000
+        ]
+      },
+      "reclaim_uniform": {
+        "checkpoint": [
+          5706700,
+          27750
+        ],
+        "ordinary": [
+          5404800,
+          70000
+        ]
+      },
+      "selected_only": {
+        "checkpoint": [
+          5706700,
+          27750
+        ],
+        "ordinary": [
+          5706700,
+          27750
+        ]
+      }
+    },
+    "monitoring": {
+      "duration": {
+        "checkpoint": [
+          5000,
+          7450
+        ],
+        "ordinary": [
+          5000,
+          7450
+        ]
+      },
+      "fixed_focused": {
+        "checkpoint": [
+          6517800,
+          29150
+        ],
+        "ordinary": [
+          7039800,
+          81150
+        ]
+      },
+      "fixed_uniform": {
+        "checkpoint": [
+          6517800,
+          29150
+        ],
+        "ordinary": [
+          7039800,
+          81150
+        ]
+      },
+      "full_suite": {
+        "checkpoint": [
+          900,
+          5600
+        ],
+        "ordinary": [
+          900,
+          5600
+        ]
+      },
+      "greedy": {
+        "checkpoint": [
+          46150,
+          8400
+        ],
+        "ordinary": [
+          46150,
+          8400
+        ]
+      },
+      "history_only": {
+        "checkpoint": [
+          17400,
+          6800
+        ],
+        "ordinary": [
+          17400,
+          6800
+        ]
+      },
+      "inherited": {
+        "checkpoint": [
+          6736250,
+          13250
+        ],
+        "ordinary": [
+          6736250,
+          13250
+        ]
+      },
+      "random": {
+        "checkpoint": [
+          30650,
+          8550
+        ],
+        "ordinary": [
+          30650,
+          8550
+        ]
+      },
+      "recent": {
+        "checkpoint": [
+          5300,
+          7700
+        ],
+        "ordinary": [
+          5300,
+          7700
+        ]
+      },
+      "reclaim_focused": {
+        "checkpoint": [
+          6517800,
+          29150
+        ],
+        "ordinary": [
+          7039800,
+          81150
+        ]
+      },
+      "reclaim_uniform": {
+        "checkpoint": [
+          6517800,
+          29150
+        ],
+        "ordinary": [
+          7039800,
+          81150
+        ]
+      },
+      "selected_only": {
+        "checkpoint": [
+          6517800,
+          29150
+        ],
+        "ordinary": [
+          6517800,
+          29150
+        ]
+      }
+    }
+  },
+  "wall_run_sha": "11bca2b8e96b188d98aba8c595c360a230e4589c4a69f797bf71a5af0759b891"
+}

@@ -1,0 +1,1014 @@
+{
+  "learners": {
+    "document": {
+      "focused_audit": {
+        "checkpoint": 96,
+        "checkpoint_switches": 82,
+        "choice_changed_without_audit": 3,
+        "completed_audits": 379,
+        "development_positive_fraction": 0.06944444444444445,
+        "eligible_audit": 384,
+        "eligible_disagreement": 377,
+        "failed_audits": 41,
+        "median_disagreement": 10.0,
+        "ordinary": 384,
+        "ordinary_action_changes": 147,
+        "ordinary_adjacent": 360,
+        "ordinary_switches": 247,
+        "paired_checkpoint_yield_spearman": 0.043325068285066215,
+        "pairs_predicted_higher_actual_lower": 33,
+        "predictions": {
+          "all": {
+            "brier": 0.10564245009203939,
+            "development_constant_brier": 0.06312692901234959,
+            "mean_prediction": 0.21181442850801654,
+            "n": 13824,
+            "positive_fraction": 0.06770833333333333
+          },
+          "bins": [
+            {
+              "high": 0.05,
+              "low": 0,
+              "mean_prediction": 0.03248827460892878,
+              "n": 1319,
+              "positive_fraction": 0.06747536012130402
+            },
+            {
+              "high": 0.15,
+              "low": 0.05,
+              "mean_prediction": 0.0937755206175598,
+              "n": 3982,
+              "positive_fraction": 0.06202913108990457
+            },
+            {
+              "high": 0.3,
+              "low": 0.15,
+              "mean_prediction": 0.22091506975903902,
+              "n": 5986,
+              "positive_fraction": 0.0698296024056131
+            },
+            {
+              "high": 0.5,
+              "low": 0.3,
+              "mean_prediction": 0.3670180378244258,
+              "n": 1268,
+              "positive_fraction": 0.06861198738170347
+            },
+            {
+              "high": 1,
+              "low": 0.5,
+              "mean_prediction": 0.5705910345528155,
+              "n": 1269,
+              "positive_fraction": 0.07486209613869188
+            }
+          ],
+          "executed": {
+            "brier": 0.1482975984541292,
+            "development_constant_brier": 0.13474011392319948,
+            "mean_prediction": 0.20053430316852097,
+            "n": 4759,
+            "positive_fraction": 0.1508720319394831
+          },
+          "unobserved": {
+            "brier": 0.08324908538656063,
+            "development_constant_brier": 0.02553099442980789,
+            "mean_prediction": 0.2177363387662223,
+            "n": 9065,
+            "positive_fraction": 0.02404853833425262
+          }
+        },
+        "prior_audit_in_disagreement": 85,
+        "unique_audit_defects": 41
+      },
+      "selected_only": {
+        "checkpoint": 96,
+        "checkpoint_switches": 73,
+        "choice_changed_without_audit": 0,
+        "completed_audits": 0,
+        "development_positive_fraction": 0.06944444444444445,
+        "eligible_audit": 0,
+        "eligible_disagreement": 0,
+        "failed_audits": 0,
+        "median_disagreement": 14.0,
+        "ordinary": 384,
+        "ordinary_action_changes": 142,
+        "ordinary_adjacent": 360,
+        "ordinary_switches": 259,
+        "paired_checkpoint_yield_spearman": -0.0886008506157013,
+        "pairs_predicted_higher_actual_lower": 31,
+        "predictions": {
+          "all": {
+            "brier": 0.09337126306813742,
+            "development_constant_brier": 0.06312692901234959,
+            "mean_prediction": 0.17742833387517795,
+            "n": 13824,
+            "positive_fraction": 0.06770833333333333
+          },
+          "bins": [
+            {
+              "high": 0.05,
+              "low": 0,
+              "mean_prediction": 0.029729068428380512,
+              "n": 2401,
+              "positive_fraction": 0.06372344856309871
+            },
+            {
+              "high": 0.15,
+              "low": 0.05,
+              "mean_prediction": 0.09031686432290865,
+              "n": 4459,
+              "positive_fraction": 0.05673917918815878
+            },
+            {
+              "high": 0.3,
+              "low": 0.15,
+              "mean_prediction": 0.21906480221164584,
+              "n": 5018,
+              "positive_fraction": 0.07732164208848147
+            },
+            {
+              "high": 0.5,
+              "low": 0.3,
+              "mean_prediction": 0.3685594717169843,
+              "n": 1124,
+              "positive_fraction": 0.07651245551601424
+            },
+            {
+              "high": 1,
+              "low": 0.5,
+              "mean_prediction": 0.5658623752677889,
+              "n": 822,
+              "positive_fraction": 0.0681265206812652
+            }
+          ],
+          "executed": {
+            "brier": 0.11818794028138756,
+            "development_constant_brier": 0.10006290017333799,
+            "mean_prediction": 0.16758385233065837,
+            "n": 6980,
+            "positive_fraction": 0.11060171919770774
+          },
+          "unobserved": {
+            "brier": 0.06806144323346545,
+            "development_constant_brier": 0.025456987647108475,
+            "mean_prediction": 0.18746843924933368,
+            "n": 6844,
+            "positive_fraction": 0.02396259497369959
+          }
+        },
+        "prior_audit_in_disagreement": 0,
+        "unique_audit_defects": 0
+      },
+      "uniform_audit": {
+        "checkpoint": 96,
+        "checkpoint_switches": 80,
+        "choice_changed_without_audit": 4,
+        "completed_audits": 380,
+        "development_positive_fraction": 0.06944444444444445,
+        "eligible_audit": 384,
+        "eligible_disagreement": 381,
+        "failed_audits": 12,
+        "median_disagreement": 11.0,
+        "ordinary": 384,
+        "ordinary_action_changes": 142,
+        "ordinary_adjacent": 360,
+        "ordinary_switches": 253,
+        "paired_checkpoint_yield_spearman": -0.014705143398501113,
+        "pairs_predicted_higher_actual_lower": 30,
+        "predictions": {
+          "all": {
+            "brier": 0.10182092652545169,
+            "development_constant_brier": 0.06312692901234959,
+            "mean_prediction": 0.20340266633014997,
+            "n": 13824,
+            "positive_fraction": 0.06770833333333333
+          },
+          "bins": [
+            {
+              "high": 0.05,
+              "low": 0,
+              "mean_prediction": 0.0329360808544221,
+              "n": 1288,
+              "positive_fraction": 0.06521739130434782
+            },
+            {
+              "high": 0.15,
+              "low": 0.05,
+              "mean_prediction": 0.09343484568220431,
+              "n": 4489,
+              "positive_fraction": 0.06170639340610381
+            },
+            {
+              "high": 0.3,
+              "low": 0.15,
+              "mean_prediction": 0.21932236453477585,
+              "n": 5678,
+              "positive_fraction": 0.07079957731595632
+            },
+            {
+              "high": 0.5,
+              "low": 0.3,
+              "mean_prediction": 0.3661405046043269,
+              "n": 1233,
+              "positive_fraction": 0.0681265206812652
+            },
+            {
+              "high": 1,
+              "low": 0.5,
+              "mean_prediction": 0.5750212473014913,
+              "n": 1136,
+              "positive_fraction": 0.07834507042253522
+            }
+          ],
+          "executed": {
+            "brier": 0.14558606528614235,
+            "development_constant_brier": 0.12882821593858768,
+            "mean_prediction": 0.20133117289260946,
+            "n": 4847,
+            "positive_fraction": 0.14400660202186918
+          },
+          "unobserved": {
+            "brier": 0.07819057924094096,
+            "development_constant_brier": 0.027652479003273073,
+            "mean_prediction": 0.2045211389481462,
+            "n": 8977,
+            "positive_fraction": 0.02651219783892169
+          }
+        },
+        "prior_audit_in_disagreement": 87,
+        "unique_audit_defects": 12
+      }
+    },
+    "monitoring": {
+      "focused_audit": {
+        "checkpoint": 18,
+        "checkpoint_switches": 18,
+        "choice_changed_without_audit": 0,
+        "completed_audits": 72,
+        "development_positive_fraction": 0.1388888888888889,
+        "eligible_audit": 72,
+        "eligible_disagreement": 72,
+        "failed_audits": 14,
+        "median_disagreement": 17.0,
+        "ordinary": 72,
+        "ordinary_action_changes": 6,
+        "ordinary_adjacent": 66,
+        "ordinary_switches": 66,
+        "paired_checkpoint_yield_spearman": -0.5451730205091055,
+        "pairs_predicted_higher_actual_lower": 2,
+        "predictions": {
+          "all": {
+            "brier": 0.15212584502422227,
+            "development_constant_brier": 0.10733882030178118,
+            "mean_prediction": 0.2623086069416115,
+            "n": 2592,
+            "positive_fraction": 0.12191358024691358
+          },
+          "bins": [
+            {
+              "high": 0.05,
+              "low": 0,
+              "mean_prediction": 0.036281064614397944,
+              "n": 36,
+              "positive_fraction": 0.1111111111111111
+            },
+            {
+              "high": 0.15,
+              "low": 0.05,
+              "mean_prediction": 0.09939866489117641,
+              "n": 434,
+              "positive_fraction": 0.1313364055299539
+            },
+            {
+              "high": 0.3,
+              "low": 0.15,
+              "mean_prediction": 0.23229063592185403,
+              "n": 1568,
+              "positive_fraction": 0.13392857142857142
+            },
+            {
+              "high": 0.5,
+              "low": 0.3,
+              "mean_prediction": 0.365530718579961,
+              "n": 198,
+              "positive_fraction": 0.09090909090909091
+            },
+            {
+              "high": 1,
+              "low": 0.5,
+              "mean_prediction": 0.5585729519648059,
+              "n": 356,
+              "positive_fraction": 0.07584269662921349
+            }
+          ],
+          "executed": {
+            "brier": 0.22354197026021438,
+            "development_constant_brier": 0.19984567901234354,
+            "mean_prediction": 0.25052215232145353,
+            "n": 644,
+            "positive_fraction": 0.25
+          },
+          "unobserved": {
+            "brier": 0.12851599664024915,
+            "development_constant_brier": 0.07675647070752895,
+            "mean_prediction": 0.26620515559427294,
+            "n": 1948,
+            "positive_fraction": 0.0795687885010267
+          }
+        },
+        "prior_audit_in_disagreement": 16,
+        "unique_audit_defects": 0
+      },
+      "selected_only": {
+        "checkpoint": 18,
+        "checkpoint_switches": 18,
+        "choice_changed_without_audit": 0,
+        "completed_audits": 0,
+        "development_positive_fraction": 0.1388888888888889,
+        "eligible_audit": 0,
+        "eligible_disagreement": 0,
+        "failed_audits": 0,
+        "median_disagreement": 16.0,
+        "ordinary": 72,
+        "ordinary_action_changes": 8,
+        "ordinary_adjacent": 66,
+        "ordinary_switches": 65,
+        "paired_checkpoint_yield_spearman": -0.47727272727272735,
+        "pairs_predicted_higher_actual_lower": 2,
+        "predictions": {
+          "all": {
+            "brier": 0.14701828347503093,
+            "development_constant_brier": 0.10733882030178118,
+            "mean_prediction": 0.25536995435191717,
+            "n": 2592,
+            "positive_fraction": 0.12191358024691358
+          },
+          "bins": [
+            {
+              "high": 0.05,
+              "low": 0,
+              "mean_prediction": 0.03309270425341854,
+              "n": 112,
+              "positive_fraction": 0.13392857142857142
+            },
+            {
+              "high": 0.15,
+              "low": 0.05,
+              "mean_prediction": 0.10113779523663244,
+              "n": 387,
+              "positive_fraction": 0.10852713178294573
+            },
+            {
+              "high": 0.3,
+              "low": 0.15,
+              "mean_prediction": 0.2348108525721876,
+              "n": 1588,
+              "positive_fraction": 0.1353904282115869
+            },
+            {
+              "high": 0.5,
+              "low": 0.3,
+              "mean_prediction": 0.3642893819143819,
+              "n": 180,
+              "positive_fraction": 0.1
+            },
+            {
+              "high": 1,
+              "low": 0.5,
+              "mean_prediction": 0.5557553520553521,
+              "n": 325,
+              "positive_fraction": 0.08
+            }
+          ],
+          "executed": {
+            "brier": 0.18712568336422686,
+            "development_constant_brier": 0.16519360269360056,
+            "mean_prediction": 0.22737790554236248,
+            "n": 792,
+            "positive_fraction": 0.20202020202020202
+          },
+          "unobserved": {
+            "brier": 0.12937102752378457,
+            "development_constant_brier": 0.08188271604938004,
+            "mean_prediction": 0.267686455828123,
+            "n": 1800,
+            "positive_fraction": 0.08666666666666667
+          }
+        },
+        "prior_audit_in_disagreement": 0,
+        "unique_audit_defects": 0
+      },
+      "uniform_audit": {
+        "checkpoint": 18,
+        "checkpoint_switches": 18,
+        "choice_changed_without_audit": 0,
+        "completed_audits": 72,
+        "development_positive_fraction": 0.1388888888888889,
+        "eligible_audit": 72,
+        "eligible_disagreement": 72,
+        "failed_audits": 9,
+        "median_disagreement": 17.0,
+        "ordinary": 72,
+        "ordinary_action_changes": 6,
+        "ordinary_adjacent": 66,
+        "ordinary_switches": 66,
+        "paired_checkpoint_yield_spearman": -0.04309971159206155,
+        "pairs_predicted_higher_actual_lower": 3,
+        "predictions": {
+          "all": {
+            "brier": 0.14842555231522045,
+            "development_constant_brier": 0.10733882030178118,
+            "mean_prediction": 0.25677306099036346,
+            "n": 2592,
+            "positive_fraction": 0.12191358024691358
+          },
+          "bins": [
+            {
+              "high": 0.05,
+              "low": 0,
+              "mean_prediction": 0.03797538062844185,
+              "n": 49,
+              "positive_fraction": 0.12244897959183673
+            },
+            {
+              "high": 0.15,
+              "low": 0.05,
+              "mean_prediction": 0.10177841802841803,
+              "n": 444,
+              "positive_fraction": 0.12837837837837837
+            },
+            {
+              "high": 0.3,
+              "low": 0.15,
+              "mean_prediction": 0.23193477174897162,
+              "n": 1581,
+              "positive_fraction": 0.13345983554712207
+            },
+            {
+              "high": 0.5,
+              "low": 0.3,
+              "mean_prediction": 0.368813413416494,
+              "n": 211,
+              "positive_fraction": 0.08056872037914692
+            },
+            {
+              "high": 1,
+              "low": 0.5,
+              "mean_prediction": 0.5667650112886269,
+              "n": 307,
+              "positive_fraction": 0.08143322475570032
+            }
+          ],
+          "executed": {
+            "brier": 0.21673975603954546,
+            "development_constant_brier": 0.19462059862649175,
+            "mean_prediction": 0.24705255206862928,
+            "n": 622,
+            "positive_fraction": 0.2427652733118971
+          },
+          "unobserved": {
+            "brier": 0.12685629611393587,
+            "development_constant_brier": 0.07978081719621186,
+            "mean_prediction": 0.2598421759900185,
+            "n": 1970,
+            "positive_fraction": 0.08375634517766498
+          }
+        },
+        "prior_audit_in_disagreement": 17,
+        "unique_audit_defects": 1
+      }
+    }
+  },
+  "monitoring": {
+    "audited_alarm_witnesses": [
+      {
+        "audit_ns": 1748500,
+        "case": "monitoring-evaluation-may-07",
+        "changed_alarms": [
+          "2020-05-30 01:25:17"
+        ],
+        "changed_rule": {
+          "dwell": 5,
+          "field": "Oil_temperature",
+          "high": true,
+          "multiplier": 1.0,
+          "threshold": 74.20000000000002
+        },
+        "expected_alarms": [
+          "2020-05-30 01:24:57"
+        ],
+        "expected_rule": {
+          "dwell": 3,
+          "field": "Oil_temperature",
+          "high": true,
+          "multiplier": 1.0,
+          "threshold": 74.20000000000002
+        },
+        "family": "persistence",
+        "item": "ruleec",
+        "not_caught_by_selected_only": true,
+        "policy": "uniform_audit",
+        "repeat": 1,
+        "samples": 1050,
+        "test": "ruleec-0"
+      },
+      {
+        "audit_ns": 1756000,
+        "case": "monitoring-evaluation-june-03",
+        "changed_alarms": [
+          "2020-06-05 11:17:13",
+          "2020-06-05 11:19:12",
+          "2020-06-05 11:21:11",
+          "2020-06-05 11:23:10",
+          "2020-06-05 11:24:09",
+          "2020-06-05 11:25:09",
+          "2020-06-05 11:26:08",
+          "2020-06-05 11:27:08",
+          "2020-06-05 11:28:07",
+          "2020-06-05 11:29:07",
+          "2020-06-05 11:30:06",
+          "2020-06-05 11:31:06",
+          "2020-06-05 11:32:05",
+          "2020-06-05 11:33:05",
+          "2020-06-05 11:34:04",
+          "2020-06-05 11:35:04",
+          "2020-06-05 11:36:03",
+          "2020-06-05 11:36:53",
+          "2020-06-05 11:38:02",
+          "2020-06-05 11:38:52",
+          "2020-06-05 11:40:51",
+          "2020-06-05 11:42:50",
+          "2020-06-05 11:43:49",
+          "2020-06-05 11:44:49",
+          "2020-06-05 11:46:48",
+          "2020-06-05 11:47:47",
+          "2020-06-05 11:48:47",
+          "2020-06-05 11:49:46",
+          "2020-06-05 11:50:45",
+          "2020-06-05 11:51:45",
+          "2020-06-05 11:52:44",
+          "2020-06-05 11:53:44",
+          "2020-06-05 11:54:43",
+          "2020-06-05 11:55:43",
+          "2020-06-05 11:56:42",
+          "2020-06-05 11:57:42",
+          "2020-06-05 11:58:41",
+          "2020-06-05 11:59:41",
+          "2020-06-05 12:24:17",
+          "2020-06-05 12:25:17",
+          "2020-06-05 12:26:16",
+          "2020-06-05 12:27:16",
+          "2020-06-05 12:28:15",
+          "2020-06-05 12:29:15",
+          "2020-06-05 12:30:14",
+          "2020-06-05 12:31:14",
+          "2020-06-05 12:32:03",
+          "2020-06-05 12:34:02",
+          "2020-06-05 12:36:01",
+          "2020-06-05 12:38:00",
+          "2020-06-05 12:39:59",
+          "2020-06-05 12:41:58",
+          "2020-06-05 12:43:57",
+          "2020-06-05 12:45:56",
+          "2020-06-05 12:46:55",
+          "2020-06-05 12:47:55",
+          "2020-06-05 12:49:54",
+          "2020-06-05 12:51:52",
+          "2020-06-05 12:52:52",
+          "2020-06-05 12:53:52",
+          "2020-06-05 12:54:51",
+          "2020-06-05 12:55:51",
+          "2020-06-05 12:56:50",
+          "2020-06-05 12:57:40",
+          "2020-06-05 12:59:39",
+          "2020-06-05 13:01:38",
+          "2020-06-05 13:03:37",
+          "2020-06-05 13:05:36",
+          "2020-06-05 13:06:35",
+          "2020-06-05 13:07:35",
+          "2020-06-05 13:33:12",
+          "2020-06-05 13:35:11",
+          "2020-06-05 13:36:10",
+          "2020-06-05 13:37:10",
+          "2020-06-05 13:38:09",
+          "2020-06-05 13:39:09",
+          "2020-06-05 13:40:08",
+          "2020-06-05 13:41:08",
+          "2020-06-05 13:42:07",
+          "2020-06-05 13:43:07",
+          "2020-06-05 13:44:06",
+          "2020-06-05 13:45:06",
+          "2020-06-05 13:46:05",
+          "2020-06-05 13:47:05"
+        ],
+        "changed_rule": {
+          "dwell": 4,
+          "field": "DV_pressure",
+          "high": true,
+          "multiplier": 1.0,
+          "threshold": 2.2109999999999994
+        },
+        "expected_alarms": [
+          "2020-06-05 11:05:19",
+          "2020-06-05 11:06:19",
+          "2020-06-05 11:07:18",
+          "2020-06-05 11:08:18",
+          "2020-06-05 11:09:17",
+          "2020-06-05 11:10:17",
+          "2020-06-05 11:11:16",
+          "2020-06-05 11:12:16",
+          "2020-06-05 11:13:15",
+          "2020-06-05 11:14:14",
+          "2020-06-05 11:15:14",
+          "2020-06-05 11:16:13",
+          "2020-06-05 11:17:13",
+          "2020-06-05 11:18:12",
+          "2020-06-05 11:19:12",
+          "2020-06-05 11:20:11",
+          "2020-06-05 11:21:01",
+          "2020-06-05 11:22:10",
+          "2020-06-05 11:23:00",
+          "2020-06-05 11:24:09",
+          "2020-06-05 11:24:59",
+          "2020-06-05 11:25:58",
+          "2020-06-05 11:26:58",
+          "2020-06-05 11:27:57",
+          "2020-06-05 11:28:57",
+          "2020-06-05 11:29:56",
+          "2020-06-05 11:30:56",
+          "2020-06-05 11:31:55",
+          "2020-06-05 11:32:55",
+          "2020-06-05 11:33:54",
+          "2020-06-05 11:34:54",
+          "2020-06-05 11:35:53",
+          "2020-06-05 11:36:53",
+          "2020-06-05 11:37:52",
+          "2020-06-05 11:38:52",
+          "2020-06-05 11:39:51",
+          "2020-06-05 11:40:51",
+          "2020-06-05 11:41:50",
+          "2020-06-05 11:42:40",
+          "2020-06-05 11:43:49",
+          "2020-06-05 11:44:39",
+          "2020-06-05 11:45:48",
+          "2020-06-05 11:46:38",
+          "2020-06-05 11:47:47",
+          "2020-06-05 11:48:37",
+          "2020-06-05 11:49:36",
+          "2020-06-05 11:50:36",
+          "2020-06-05 11:51:35",
+          "2020-06-05 11:52:34",
+          "2020-06-05 11:53:34",
+          "2020-06-05 11:54:33",
+          "2020-06-05 11:55:33",
+          "2020-06-05 11:56:32",
+          "2020-06-05 11:57:32",
+          "2020-06-05 11:58:31",
+          "2020-06-05 11:59:31",
+          "2020-06-05 12:00:30",
+          "2020-06-05 12:01:30",
+          "2020-06-05 12:02:29",
+          "2020-06-05 12:03:29",
+          "2020-06-05 12:04:28",
+          "2020-06-05 12:05:27",
+          "2020-06-05 12:06:27",
+          "2020-06-05 12:07:26",
+          "2020-06-05 12:08:26",
+          "2020-06-05 12:09:25",
+          "2020-06-05 12:10:25",
+          "2020-06-05 12:11:24",
+          "2020-06-05 12:12:14",
+          "2020-06-05 12:13:23",
+          "2020-06-05 12:14:13",
+          "2020-06-05 12:15:22",
+          "2020-06-05 12:16:12",
+          "2020-06-05 12:17:21",
+          "2020-06-05 12:18:11",
+          "2020-06-05 12:19:10",
+          "2020-06-05 12:20:09",
+          "2020-06-05 12:21:09",
+          "2020-06-05 12:22:08",
+          "2020-06-05 12:23:08",
+          "2020-06-05 12:24:07",
+          "2020-06-05 12:25:07",
+          "2020-06-05 12:26:06",
+          "2020-06-05 12:27:06",
+          "2020-06-05 12:28:05",
+          "2020-06-05 12:29:05",
+          "2020-06-05 12:30:04",
+          "2020-06-05 12:31:04",
+          "2020-06-05 12:32:03",
+          "2020-06-05 12:33:03",
+          "2020-06-05 12:34:02",
+          "2020-06-05 12:35:02",
+          "2020-06-05 12:36:01",
+          "2020-06-05 12:37:01",
+          "2020-06-05 12:38:00",
+          "2020-06-05 12:38:59",
+          "2020-06-05 12:39:49",
+          "2020-06-05 12:40:58",
+          "2020-06-05 12:41:48",
+          "2020-06-05 12:42:57",
+          "2020-06-05 12:43:47",
+          "2020-06-05 12:44:46",
+          "2020-06-05 12:45:46",
+          "2020-06-05 12:46:45",
+          "2020-06-05 12:47:45",
+          "2020-06-05 12:48:44",
+          "2020-06-05 12:49:44",
+          "2020-06-05 12:50:43",
+          "2020-06-05 12:51:43",
+          "2020-06-05 12:52:42",
+          "2020-06-05 12:53:42",
+          "2020-06-05 12:54:41",
+          "2020-06-05 12:55:41",
+          "2020-06-05 12:56:40",
+          "2020-06-05 12:57:40",
+          "2020-06-05 12:58:39",
+          "2020-06-05 12:59:39",
+          "2020-06-05 13:00:38",
+          "2020-06-05 13:01:38",
+          "2020-06-05 13:02:37",
+          "2020-06-05 13:03:27",
+          "2020-06-05 13:04:36",
+          "2020-06-05 13:05:26",
+          "2020-06-05 13:06:35",
+          "2020-06-05 13:07:25",
+          "2020-06-05 13:08:34",
+          "2020-06-05 13:09:24",
+          "2020-06-05 13:10:23",
+          "2020-06-05 13:11:23",
+          "2020-06-05 13:12:22",
+          "2020-06-05 13:13:22",
+          "2020-06-05 13:14:21",
+          "2020-06-05 13:15:21",
+          "2020-06-05 13:16:20",
+          "2020-06-05 13:17:20",
+          "2020-06-05 13:18:19",
+          "2020-06-05 13:19:19",
+          "2020-06-05 13:20:18",
+          "2020-06-05 13:21:18",
+          "2020-06-05 13:22:17",
+          "2020-06-05 13:23:17",
+          "2020-06-05 13:24:16",
+          "2020-06-05 13:25:16",
+          "2020-06-05 13:26:15",
+          "2020-06-05 13:27:15",
+          "2020-06-05 13:28:14",
+          "2020-06-05 13:29:04",
+          "2020-06-05 13:30:13",
+          "2020-06-05 13:31:03",
+          "2020-06-05 13:32:12",
+          "2020-06-05 13:33:02",
+          "2020-06-05 13:34:01",
+          "2020-06-05 13:35:01",
+          "2020-06-05 13:36:00",
+          "2020-06-05 13:37:00",
+          "2020-06-05 13:37:59",
+          "2020-06-05 13:38:59",
+          "2020-06-05 13:39:58",
+          "2020-06-05 13:40:58",
+          "2020-06-05 13:41:57",
+          "2020-06-05 13:42:57",
+          "2020-06-05 13:43:56",
+          "2020-06-05 13:44:56",
+          "2020-06-05 13:45:55",
+          "2020-06-05 13:46:55",
+          "2020-06-05 13:47:54",
+          "2020-06-05 13:48:54",
+          "2020-06-05 13:49:53",
+          "2020-06-05 13:50:53",
+          "2020-06-05 13:51:52",
+          "2020-06-05 13:52:42",
+          "2020-06-05 13:53:51",
+          "2020-06-05 13:54:41",
+          "2020-06-05 13:55:50",
+          "2020-06-05 13:56:40",
+          "2020-06-05 13:57:39"
+        ],
+        "expected_rule": {
+          "dwell": 4,
+          "field": "DV_pressure",
+          "high": true,
+          "multiplier": 1.1,
+          "threshold": 2.2109999999999994
+        },
+        "family": "normalization",
+        "item": "rulecc",
+        "not_caught_by_selected_only": false,
+        "policy": "focused_stage",
+        "repeat": 1,
+        "samples": 1050,
+        "test": "rulecc-0"
+      }
+    ],
+    "families": {
+      "channel_mapping": {
+        "alarm_changing": 24,
+        "only_numeric_check": 0,
+        "ordinary_detections_per_repeat": {
+          "focused_audit": 22.0,
+          "focused_stage": 21.0,
+          "greedy_artifacts": 23.0,
+          "recent_failure": 23.0,
+          "saner_scoring": 21.5,
+          "selected_only": 22.0,
+          "uniform_audit": 21.0
+        },
+        "revealed": 24,
+        "seeded": 24
+      },
+      "normalization": {
+        "alarm_changing": 31,
+        "only_numeric_check": 2,
+        "ordinary_detections_per_repeat": {
+          "focused_audit": 28.0,
+          "focused_stage": 28.5,
+          "greedy_artifacts": 33.0,
+          "recent_failure": 29.0,
+          "saner_scoring": 30.0,
+          "selected_only": 31.0,
+          "uniform_audit": 27.0
+        },
+        "revealed": 33,
+        "seeded": 33
+      },
+      "persistence": {
+        "alarm_changing": 30,
+        "only_numeric_check": 0,
+        "ordinary_detections_per_repeat": {
+          "focused_audit": 21.0,
+          "focused_stage": 21.5,
+          "greedy_artifacts": 23.0,
+          "recent_failure": 19.5,
+          "saner_scoring": 26.5,
+          "selected_only": 21.0,
+          "uniform_audit": 20.5
+        },
+        "revealed": 30,
+        "seeded": 33
+      }
+    },
+    "unrevealed": [
+      {
+        "case": "monitoring-evaluation-july-02",
+        "family": "persistence",
+        "item": "rulecc",
+        "variants": {
+          "rulecc-0": {
+            "actual_alarms": [],
+            "changed_rule": {
+              "dwell": 5,
+              "field": "DV_pressure",
+              "high": true,
+              "multiplier": 1.0,
+              "threshold": 2.0099999999999993
+            },
+            "expected_alarms": [],
+            "intended_rule": {
+              "dwell": 3,
+              "field": "DV_pressure",
+              "high": true,
+              "multiplier": 1.0,
+              "threshold": 2.0099999999999993
+            },
+            "longest_qualifying_run": 0,
+            "normalized_sum_delta": 0.0
+          },
+          "rulecc-1": {
+            "actual_alarms": [],
+            "changed_rule": {
+              "dwell": 5,
+              "field": "DV_pressure",
+              "high": true,
+              "multiplier": 1.0,
+              "threshold": 2.0099999999999993
+            },
+            "expected_alarms": [],
+            "intended_rule": {
+              "dwell": 3,
+              "field": "DV_pressure",
+              "high": true,
+              "multiplier": 1.0,
+              "threshold": 2.0099999999999993
+            },
+            "longest_qualifying_run": 1,
+            "normalized_sum_delta": 0.0
+          }
+        }
+      },
+      {
+        "case": "monitoring-evaluation-july-07",
+        "family": "persistence",
+        "item": "rulecb",
+        "variants": {
+          "rulecb-0": {
+            "actual_alarms": [],
+            "changed_rule": {
+              "dwell": 4,
+              "field": "DV_pressure",
+              "high": true,
+              "multiplier": 1.0,
+              "threshold": 2.001999999999999
+            },
+            "expected_alarms": [],
+            "intended_rule": {
+              "dwell": 2,
+              "field": "DV_pressure",
+              "high": true,
+              "multiplier": 1.0,
+              "threshold": 2.001999999999999
+            },
+            "longest_qualifying_run": 0,
+            "normalized_sum_delta": 0.0
+          },
+          "rulecb-1": {
+            "actual_alarms": [],
+            "changed_rule": {
+              "dwell": 4,
+              "field": "DV_pressure",
+              "high": true,
+              "multiplier": 1.0,
+              "threshold": 2.001999999999999
+            },
+            "expected_alarms": [],
+            "intended_rule": {
+              "dwell": 2,
+              "field": "DV_pressure",
+              "high": true,
+              "multiplier": 1.0,
+              "threshold": 2.001999999999999
+            },
+            "longest_qualifying_run": 1,
+            "normalized_sum_delta": 0.0
+          }
+        }
+      },
+      {
+        "case": "monitoring-evaluation-july-07",
+        "family": "persistence",
+        "item": "rulecc",
+        "variants": {
+          "rulecc-0": {
+            "actual_alarms": [],
+            "changed_rule": {
+              "dwell": 5,
+              "field": "DV_pressure",
+              "high": true,
+              "multiplier": 1.0,
+              "threshold": 2.0099999999999993
+            },
+            "expected_alarms": [],
+            "intended_rule": {
+              "dwell": 3,
+              "field": "DV_pressure",
+              "high": true,
+              "multiplier": 1.0,
+              "threshold": 2.0099999999999993
+            },
+            "longest_qualifying_run": 0,
+            "normalized_sum_delta": 0.0
+          },
+          "rulecc-1": {
+            "actual_alarms": [],
+            "changed_rule": {
+              "dwell": 5,
+              "field": "DV_pressure",
+              "high": true,
+              "multiplier": 1.0,
+              "threshold": 2.0099999999999993
+            },
+            "expected_alarms": [],
+            "intended_rule": {
+              "dwell": 3,
+              "field": "DV_pressure",
+              "high": true,
+              "multiplier": 1.0,
+              "threshold": 2.0099999999999993
+            },
+            "longest_qualifying_run": 1,
+            "normalized_sum_delta": 0.0
+          }
+        }
+      }
+    ]
+  },
+  "ties": {
+    "document": {
+      "different_tests_same_defects": 71,
+      "identical_tests": 8,
+      "losses": 5,
+      "median_completed_test_jaccard": 0.8695652173913043,
+      "pairs": 96,
+      "same_count_different_defects": 1,
+      "wins": 11
+    },
+    "monitoring": {
+      "different_tests_same_defects": 14,
+      "identical_tests": 3,
+      "losses": 1,
+      "median_completed_test_jaccard": 0.9027777777777777,
+      "pairs": 18
+    }
+  }
+}

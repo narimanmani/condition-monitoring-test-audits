@@ -1,0 +1,7 @@
+﻿User Service owns customer identity, profile attributes, and authentication state for the commerce platform. It validates password resets, session refresh, profile edits, and customer address changes before publishing customer profile events. The service stores personally identifiable information in an encrypted profile store and never exposes full payment details to downstream services.
+
+The User Service emits CustomerProfileUpdated and CustomerAddressChanged events. Orders Service consumes address changes only after the event includes a verified customer identifier, a profile version, and a request timestamp. Notification Service consumes profile events to select locale and communication preference.
+
+Operationally, the service has a ninety-nine point nine percent availability objective. Risk is highest when authentication, privacy, or address-verification behavior changes because downstream order routing and notification flows depend on those fields.
+
+

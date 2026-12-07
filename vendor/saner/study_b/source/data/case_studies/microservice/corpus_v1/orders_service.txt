@@ -1,0 +1,7 @@
+﻿Orders Service owns cart checkout, order creation, cancellation, and order-state transitions. A checkout request validates the customer profile, reserves inventory, authorizes payment, creates an order record, and emits OrderCreated. The service accepts retry requests when the caller repeats the same checkout payload within the configured retry window.
+
+The baseline order lifecycle is Created, PaymentAuthorized, InventoryReserved, Fulfilled, Cancelled, or Failed. Orders Service depends on User Service for customer status, Inventory Service for stock reservation, Payments Service for authorization, and Notification Service for customer messages.
+
+The default retry window is thirty minutes. The service records dependency-touch telemetry for every call to user, inventory, payment, and notification APIs so impact analysis can map service changes to order-flow regression tests.
+
+

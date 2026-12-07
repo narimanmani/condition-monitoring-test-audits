@@ -1,0 +1,8 @@
+﻿Title: CDC Sodium Dietary Guidelines
+Source: ICSE synthetic overlay from public sodium guidance themes.
+
+The sodium guidance now stresses restaurant foods, packaged foods, label reading, and gradual taste adaptation. The updated evidence links high sodium intake with blood pressure risk and recommends comparing serving sizes before choosing lower-sodium options.
+
+Change scenario: tests about blood pressure, label reading, processed foods, and sodium reduction should be selected because retrieval evidence and recommendation wording changed.
+
+

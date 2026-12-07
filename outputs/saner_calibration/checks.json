@@ -1,0 +1,9 @@
+{
+  "all_selection_counts_exact": true,
+  "baseline_failures": 0,
+  "benign_failures": 0,
+  "cell_count": 108,
+  "heldout_cells": 54,
+  "unchanged_control_failures": 0,
+  "unrevealed_seeded_faults": 0
+}

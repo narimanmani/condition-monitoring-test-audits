@@ -1,0 +1,39 @@
+# History-guided regression test selection under a CI deadline
+
+## Evidence and scope
+
+The archived SANER Study C is a calibration check on the vendored implementation. Its results are already reported in TRACE-Select-D (DOI 10.3390/electronics15235511). The new study uses new requirement artifacts, defect manifests, chronological change sequences, and elapsed-time comparisons. IEEE AITest (DOI 10.1109/AITest70988.2026.00044) supplies the scoring architecture. Reproduce Study C directly and compare its aggregate CSV with the retained summary. Keep prior claims and new measurements attributable.
+
+This is a local controlled software experiment and an offline case study. Nothing connects to train equipment. The case study exercises an authored alarm workflow on recorded MetroPT-3 air production unit input. Software defects in the workflow are deliberately seeded. The operator's equipment-failure reports locate recorded windows. They do not specify ground truth for the workflow's experimental alarm requirements.
+
+## Questions, measures, and hypotheses
+
+| Question | Main contrast and outcome |
+|---|---|
+| Q1 Do audits that focus on disagreements improve later decisions? | Focused versus uniform audits, both with the same allocated audit time. Compare distinct seeded software defects detected by deadline across audit-free, predefined later checkpoints. Average the two timing repetitions within a document history. The practical target is one additional detected defect across the four checkpoints of a history. |
+| Q2 Does the observed past exclusion location help? | Compare the same focused-audit policy with and without a restriction that requires a proposed alternative to cover the dominant observed past miss location. This is secondary and can include downstream changes in the labels collected by each policy. |
+| Q3 What happens in the monitoring replay? | Report case-specific detection, realized time, alarm agreement, and one raw before/after record. Aggregate by the three held-out recorded incident windows descriptively. |
+
+Q1's alternative explanation is that broad audit coverage or rapidly changing history makes uniform audits equally or more effective. Full-trajectory detections including audits are a separate practical outcome. Retain wins, ties, losses, controls, and seeded defects that are not revealed. A later gain can coexist with a full-trajectory loss.
+
+## Policies and common information
+
+The study compares SANER's archived scoring and shortlist, a recent-failure-first policy with duration as tie-breaker, greedy additional changed-artifact coverage per estimated second, and three history-guided policies. The latter use the same scoring, candidate rankings, and partial-feedback learner. The feedback arms use primary outcomes alone, one uniform skipped-test audit, or one mostly disagreement-focused audit. A separate focused-audit arm enables the exclusion restriction. All audit draws are from skipped tests affordable under the audit allocation, with a uniform component and a recorded conditional probability. An empty disagreement set uses uniform sampling. Failure-risk estimates use observed passes and failures only, with route-specific counts shrunk toward a global estimate. They are predictive scores from selectively observed outcomes, not unbiased estimates of unexecuted-test failure rates.
+
+For a test stage, compare a time-packed SANER ranking and a greedy artifact-ranking alternative by the sum of estimated failure probabilities on their respective sets. Select the alternative only when its expected gain exceeds the fixed margin. The stage variant uses historical audits that actually exposed a failure and checks whether the alternative adds a test with the dominant miss location (outside shortlist or below cutoff). This is a two-stage operational adaptation, distinct from the archived nine-action policy. Record prior history count, selected lists, action, audit pool, draws, outcomes, and elapsed time.
+
+Nobody sees current oracle labels or the seeded fault manifest while ranking. The policy observes declared changes and completed within-deadline test outcomes. Commit schedules before execution. Create the full-suite reference after the policies have run, validate the healthy counterpart against the same versioned requirement, and validate returned verdicts against that reference. Retain the oracle and authored defect schedules for offline verification. At checkpoints run each policy with no audit reserve and do not feed those results back.
+
+## Subjects and controls
+
+The document experiment uses the original local TF-IDF backend with independently generated version pairs, direct and shared artifact links, and three functional fault families. These are synthetic sequences on one backend. Change locations and seeded defects use separate deterministic namespaces. Some changes are benign. The monitored workflow uses offline compressor telemetry, experimental pressure/current/temperature rules, and versioned field mapping, scaling, and alarm persistence. Replays contain recorded incident windows and earlier comparison windows. The first available incident is development data, the three later incidents are evaluated. The expected software output uses a separate specification interpreter. Use independently fixed seed namespaces and test manifests. Treat each generated document sequence as an analysis block; the case study is one authored workflow and one train dataset. Repeated test executions and sensor rows are not independent defects or projects.
+
+Each ordinary run charges elapsed ranking, primary tests, and audits. Measure the shared app build and oracle execution outside the post-build CI test stage. One worker runs locally. Use the median elapsed reference execution time of each test as its scheduling estimate. Each subject's deadline is the pilot median time for the SANER ranking plus half the sum of pilot median test durations. The audit allocation is fixed as a fraction of that deadline. The alarm dwell in the replay specifies consecutive recorded samples, and alarm outputs carry original timestamps. The scheduler logs time overruns and only uses outcomes completed by the deadline. Timing repetitions replay the same underlying changes with different deterministic method orders. Analysis reports repetition stability, independent document-block contrasts and a percentile block bootstrap, and descriptive monitoring-window results. No population inference is made for the monitoring case.
+
+## Freeze and reproduction
+
+The pilot measures costs only on the development schedules/windows and checks all software oracles and invariants. Freeze code, inputs, generated scenario membership, budget values, and this protocol by recording SHA-256 values before evaluation. Keep raw decisions, durations, oracle outcomes, failure diagnostics, manifests and scripts in the study folder. One command per stage is listed in README. The timing-dependent measurements may vary across environments; the software oracles and scenario hashes are deterministic. No experimental claim is made until the corresponding outputs are checked.
+
+## Development amendment before freeze
+
+The first development run used decoded telemetry arrays and measured a median archived ranker time of 5.840 ms versus 1.166 ms for the complete alarm test catalog. That prototype omitted the rule's JSON message ingestion path. The evaluated workflow accepts JSON messages and verifies field mapping after real decoding, while its specification interpreter reads the original numeric samples. The first pilot is retained under outputs/pilot. Recalibrate exclusively on the same development windows and seeds under outputs/pilot_ingress. The subjects, defect schedule, comparison, and metrics stay specified by the protocol and experiment.json.

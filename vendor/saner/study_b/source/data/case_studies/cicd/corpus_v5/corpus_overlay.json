@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../corpus_v1",
+  "version_label": "cicd_corpus_v5",
+  "description": "Cycle 5 changes observability and flake telemetry policy.",
+  "remove_documents": []
+}
+
+

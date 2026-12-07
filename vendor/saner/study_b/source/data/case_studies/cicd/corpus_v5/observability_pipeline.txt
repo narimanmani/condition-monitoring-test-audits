@@ -1,0 +1,5 @@
+﻿Observability Pipeline now records trace IDs for build, test-selection, deployment, rollback, and alert events. Flake-rate telemetry is aggregated by test owner, service area, and recent failure history.
+
+Tests covering alert thresholds, trace propagation, flake-rate quarantine, and rollback diagnosis should be selected because the evidence used by risk ranking changed.
+
+

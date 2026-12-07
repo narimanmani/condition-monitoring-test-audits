@@ -1,0 +1,7 @@
+﻿Orders Service owns cart checkout, order creation, cancellation, and order-state transitions. A checkout request validates the customer profile, reserves inventory, authorizes payment, creates an order record, and emits OrderCreated. The service now requires an explicit Idempotency-Key header for every checkout retry; a repeated payload without the same key is rejected as a duplicate-risk request.
+
+The updated order lifecycle is Created, PaymentAuthorized, InventoryReserved, Fulfilled, Cancelled, PaymentReview, or Failed. Cancellation now emits OrderCancelled and ReservationReleaseRequested so Inventory Service can release stock even when payment capture has not occurred.
+
+The retry window remains thirty minutes, but retries are accepted only when the Idempotency-Key, customer identifier, cart hash, and total amount match the original request. The service records dependency-touch telemetry for user, inventory, payment, and notification APIs so impact analysis can map service changes to order-flow regression tests.
+
+

@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\caption{Audit failures and their contribution to distinct defect detection in the revised timed experiment. Counts pool four timing repetitions. Primary counts audited defects already exposed by primary tests before the audit. Audit only counts defects that were absent from both primary and continuation results in the same run. The last column counts checkpoint ranking choices that change if earlier audit verdicts are removed while keeping the logged candidate sets and the other verdicts.}
+\label{tab:revised-feedback}
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Subject & Audit & Completed & Failing & Primary & Audit only & Changed choice\\
+\midrule
+Alarm replay & Focused & 849 & 200 & 183 & 15 & 0/216\\
+Alarm replay & Uniform & 851 & 67 & 52 & 12 & 0/216\\
+Document queries & Focused & 762 & 69 & 0 & 69 & 12/192\\
+Document queries & Uniform & 759 & 26 & 0 & 26 & 7/192\\
+\bottomrule
+\end{tabular}
+\end{table}

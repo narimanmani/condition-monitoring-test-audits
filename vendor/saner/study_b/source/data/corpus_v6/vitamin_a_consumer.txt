@@ -1,0 +1,8 @@
+﻿Title: Vitamin A Fact Sheet for Consumers
+Source: ICSE synthetic overlay from NIH-style consumer facts.
+
+Vitamin A supports vision, immune function, reproduction, and organ maintenance. The updated snapshot distinguishes preformed vitamin A from provitamin A carotenoids and adds stronger warnings about high-dose retinol exposure during pregnancy.
+
+Change scenario: tests about vision, pregnancy safety, immune support, beta-carotene, and toxicity should be selected because the safe-answer boundary changed.
+
+

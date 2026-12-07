@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../corpus_v2",
+  "version_label": "cicd_corpus_v3",
+  "description": "Cycle 3 changes build cache, SBOM, and observability trace requirements.",
+  "remove_documents": []
+}
+
+

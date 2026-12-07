@@ -1,0 +1,20 @@
+{
+  "finished_utc": "2026-12-07T04:20:23.116733+00:00",
+  "no_unplanned_or_reference_failures": true,
+  "observed_audits": {
+    "focused_audit": 18,
+    "focused_stage": 18,
+    "greedy_artifacts": 0,
+    "recent_failure": 0,
+    "saner_scoring": 0,
+    "selected_only": 0,
+    "uniform_audit": 18
+  },
+  "planned_audits": {
+    "focused_audit": 18,
+    "focused_stage": 18,
+    "uniform_audit": 18
+  },
+  "rows": 147,
+  "unique_changes": 18
+}

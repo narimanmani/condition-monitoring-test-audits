@@ -1,0 +1,7 @@
+﻿Test Selection Policy defines which tests run for each change. The baseline policy runs smoke tests for documentation-only changes, unit and integration tests for application-code changes, and full regression for dependency, database, or deployment-policy changes.
+
+Risk labels are assigned from service criticality, failure history, and customer impact. High-risk tests are scheduled before low-risk tests when the CI budget is constrained.
+
+The policy records selected tests, skipped tests, reasons, estimated runtime, and failure history so later cycles can audit candidate reduction and false negatives.
+
+

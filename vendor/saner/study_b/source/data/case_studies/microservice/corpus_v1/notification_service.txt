@@ -1,0 +1,7 @@
+﻿Notification Service owns customer email, SMS, and webhook delivery. It consumes order, payment, inventory, and customer-profile events and renders templates based on locale, event type, and channel preference.
+
+The baseline retry policy attempts delivery three times with exponential backoff. Messages that still fail are moved to a dead-letter queue with the event identifier, template name, channel, and failure reason.
+
+Notification Service must not send an order confirmation before PaymentAuthorized and InventoryReserved are both observed. Duplicate event identifiers are deduplicated for twenty-four hours.
+
+

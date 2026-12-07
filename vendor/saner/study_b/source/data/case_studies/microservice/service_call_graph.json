@@ -1,0 +1,24 @@
+﻿{
+  "system": "commerce_microservice_app",
+  "nodes": [
+    "user",
+    "orders",
+    "inventory",
+    "payments",
+    "notification"
+  ],
+  "edges": [
+    {"source": "orders", "target": "user", "type": "sync_api", "contract": "user-profile-v1", "criticality": "high"},
+    {"source": "orders", "target": "inventory", "type": "sync_api", "contract": "inventory-reservation-v1", "criticality": "critical"},
+    {"source": "orders", "target": "payments", "type": "sync_api", "contract": "payments-authorization-v1", "criticality": "critical"},
+    {"source": "orders", "target": "notification", "type": "async_event", "contract": "notification-dispatch-v1", "criticality": "medium"},
+    {"source": "user", "target": "orders", "type": "async_event", "contract": "CustomerAddressChanged", "criticality": "high"},
+    {"source": "user", "target": "notification", "type": "async_event", "contract": "CustomerProfileUpdated", "criticality": "medium"},
+    {"source": "payments", "target": "orders", "type": "async_event", "contract": "PaymentReviewRequired", "criticality": "critical"},
+    {"source": "payments", "target": "notification", "type": "async_event", "contract": "PaymentCaptured", "criticality": "medium"},
+    {"source": "inventory", "target": "orders", "type": "async_event", "contract": "StockReserved", "criticality": "critical"},
+    {"source": "inventory", "target": "notification", "type": "async_event", "contract": "LowStockRaised", "criticality": "low"}
+  ]
+}
+
+

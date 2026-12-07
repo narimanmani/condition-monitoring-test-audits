@@ -1,0 +1,7934 @@
+[
+  {
+    "affected": [
+      "assetaa",
+      "assetad",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetfa",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetaa",
+      "assetad",
+      "assetca"
+    ],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-01",
+      "declared": [
+        "assetaa",
+        "assetad",
+        "assetcd",
+        "assetce",
+        "assetfa",
+        "assetfd"
+      ],
+      "group": "g2",
+      "index": 1,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbb",
+      "assetca",
+      "assetdd",
+      "assetde",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetca",
+      "assetde"
+    ],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-02",
+      "declared": [
+        "assetbb",
+        "assetca",
+        "assetdd",
+        "assetde",
+        "assetfb",
+        "assetfe"
+      ],
+      "group": "g5",
+      "index": 2,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcd",
+      "assetdb",
+      "assetdc",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetba",
+      "assetbb",
+      "assetbd"
+    ],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-03",
+      "declared": [
+        "assetba",
+        "assetbd",
+        "assetcd",
+        "assetdb",
+        "assetdc",
+        "assetfd"
+      ],
+      "group": "g1",
+      "index": 3,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetbb",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetda",
+      "assetde"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetca",
+      "assetcb"
+    ],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-04",
+      "declared": [
+        "assetab",
+        "assetbb",
+        "assetca",
+        "assetcc",
+        "assetda",
+        "assetde"
+      ],
+      "group": "g2",
+      "index": 4,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetaf",
+      "assetcd",
+      "asseted",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-05",
+      "declared": [
+        "assetad",
+        "assetaf",
+        "assetcd",
+        "asseted",
+        "assetfa",
+        "assetfb"
+      ],
+      "group": "g5",
+      "index": 5,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetda",
+      "assetdf",
+      "assetea",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetcb",
+      "assetcd",
+      "assetcf"
+    ],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-06",
+      "declared": [
+        "assetca",
+        "assetcf",
+        "assetda",
+        "assetdf",
+        "assetea",
+        "assetfd"
+      ],
+      "group": "g2",
+      "index": 6,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetda",
+      "assetdc",
+      "assetdd",
+      "assetea"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetda",
+      "assetdc"
+    ],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-07",
+      "declared": [
+        "assetbc",
+        "assetbf",
+        "assetda",
+        "assetdc",
+        "assetdd",
+        "assetea"
+      ],
+      "group": "g1",
+      "index": 7,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaf",
+      "assetbe",
+      "assetde",
+      "assetdf",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetaf",
+      "assetbe",
+      "assetfb"
+    ],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-08",
+      "declared": [
+        "assetaf",
+        "assetbe",
+        "assetde",
+        "assetdf",
+        "assetfe",
+        "assetff"
+      ],
+      "group": "g5",
+      "index": 8,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetda",
+      "assetea",
+      "assetee",
+      "assetef",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetda",
+      "assetea",
+      "assetfe"
+    ],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-09",
+      "declared": [
+        "assetda",
+        "assetea",
+        "assetee",
+        "assetef",
+        "assetfd",
+        "assetfe"
+      ],
+      "group": "g5",
+      "index": 9,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaf",
+      "assetbb",
+      "assetbf",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetfd"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-10",
+      "declared": [
+        "assetaf",
+        "assetbb",
+        "assetbf",
+        "assetca",
+        "assetcb",
+        "assetfd"
+      ],
+      "group": "g2",
+      "index": 10,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetaf",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetca",
+      "assetec"
+    ],
+    "seeded": [
+      "assetbc",
+      "assetbd",
+      "assetec"
+    ],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-11",
+      "declared": [
+        "assetac",
+        "assetaf",
+        "assetbd",
+        "assetbe",
+        "assetca",
+        "assetec"
+      ],
+      "group": "g1",
+      "index": 11,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetda",
+      "assetdb",
+      "assetfc",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetbc",
+      "assetbd",
+      "assetfc"
+    ],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-12",
+      "declared": [
+        "assetbc",
+        "assetbe",
+        "assetda",
+        "assetdb",
+        "assetfc",
+        "assetfd"
+      ],
+      "group": "g1",
+      "index": 12,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "asseteb",
+      "assetec",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetad",
+      "assetcf",
+      "assetec"
+    ],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-13",
+      "declared": [
+        "assetad",
+        "assetcc",
+        "assetce",
+        "asseteb",
+        "assetec",
+        "assetfd"
+      ],
+      "group": "g2",
+      "index": 13,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetca",
+      "assetda",
+      "assetee",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetfa",
+      "assetfe",
+      "assetff"
+    ],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-14",
+      "declared": [
+        "assetba",
+        "assetca",
+        "assetda",
+        "assetee",
+        "assetfc",
+        "assetfd"
+      ],
+      "group": "g5",
+      "index": 14,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcc",
+      "assetdb",
+      "assetef",
+      "assetfa"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-15",
+      "declared": [
+        "assetbc",
+        "assetbd",
+        "assetcc",
+        "assetdb",
+        "assetef",
+        "assetfa"
+      ],
+      "group": "g1",
+      "index": 15,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetae",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetea",
+      "asseted",
+      "assetfb"
+    ],
+    "seeded": [
+      "assetae",
+      "assetea",
+      "assetfb"
+    ],
+    "sequence": "document-evaluation-73901",
+    "view": {
+      "case": "document-evaluation-73901-16",
+      "declared": [
+        "assetae",
+        "assetcd",
+        "assetcf",
+        "assetea",
+        "asseted",
+        "assetfb"
+      ],
+      "group": "g2",
+      "index": 16,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbd",
+      "assetcd",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetfb",
+      "assetff"
+    ],
+    "seeded": [
+      "assetcd",
+      "assetdb",
+      "assetdc"
+    ],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-01",
+      "declared": [
+        "assetbd",
+        "assetcd",
+        "assetdb",
+        "assetde",
+        "assetfb",
+        "assetff"
+      ],
+      "group": "g3",
+      "index": 1,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetba",
+      "assetcd",
+      "assetcf",
+      "assetfa"
+    ],
+    "seeded": [
+      "assetaa",
+      "assetba",
+      "assetfa"
+    ],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-02",
+      "declared": [
+        "assetab",
+        "assetac",
+        "assetba",
+        "assetcd",
+        "assetcf",
+        "assetfa"
+      ],
+      "group": "g0",
+      "index": 2,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetdb",
+      "assetdc",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetcb",
+      "assetcc",
+      "assetce"
+    ],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-03",
+      "declared": [
+        "assetab",
+        "assetcd",
+        "assetce",
+        "assetdb",
+        "assetdc",
+        "assetfd"
+      ],
+      "group": "g2",
+      "index": 3,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbb",
+      "assetcb",
+      "assetce",
+      "assetdd",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef"
+    ],
+    "seeded": [
+      "assetcb",
+      "asseteb",
+      "assetee"
+    ],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-04",
+      "declared": [
+        "assetbb",
+        "assetcb",
+        "assetce",
+        "assetdd",
+        "asseteb",
+        "assetec"
+      ],
+      "group": "g4",
+      "index": 4,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetca",
+      "assetcc",
+      "assetea"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-05",
+      "declared": [
+        "assetad",
+        "assetbb",
+        "assetbe",
+        "assetca",
+        "assetcc",
+        "assetea"
+      ],
+      "group": "g1",
+      "index": 5,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaf",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcb",
+      "assetce",
+      "assetea"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetbc",
+      "assetbe"
+    ],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-06",
+      "declared": [
+        "assetaf",
+        "assetba",
+        "assetbe",
+        "assetcb",
+        "assetce",
+        "assetea"
+      ],
+      "group": "g1",
+      "index": 6,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcc",
+      "assetdf",
+      "asseted",
+      "assetef"
+    ],
+    "seeded": [
+      "assetbc",
+      "assetcc",
+      "assetdf"
+    ],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-07",
+      "declared": [
+        "assetba",
+        "assetbf",
+        "assetcc",
+        "assetdf",
+        "asseted",
+        "assetef"
+      ],
+      "group": "g1",
+      "index": 7,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetcb",
+      "assetcd",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetea",
+      "assetec"
+    ],
+    "seeded": [
+      "assetcd",
+      "assetdb",
+      "assetea"
+    ],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-08",
+      "declared": [
+        "assetcb",
+        "assetcd",
+        "assetdb",
+        "assetdc",
+        "assetea",
+        "assetec"
+      ],
+      "group": "g3",
+      "index": 8,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetbd",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetee",
+      "assetfa"
+    ],
+    "seeded": [
+      "assetaa",
+      "assetee",
+      "assetfa"
+    ],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-09",
+      "declared": [
+        "assetaa",
+        "assetbd",
+        "assetca",
+        "assetcb",
+        "assetee",
+        "assetfa"
+      ],
+      "group": "g2",
+      "index": 9,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetae",
+      "assetbe",
+      "assetcf",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-10",
+      "declared": [
+        "assetaa",
+        "assetae",
+        "assetbe",
+        "assetcf",
+        "assetec",
+        "asseted"
+      ],
+      "group": "g4",
+      "index": 10,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbb",
+      "assetbd",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetea",
+      "assetef"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetcc",
+      "assetcf"
+    ],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-11",
+      "declared": [
+        "assetbb",
+        "assetbd",
+        "assetcb",
+        "assetcd",
+        "assetea",
+        "assetef"
+      ],
+      "group": "g2",
+      "index": 11,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetae",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetef",
+      "assetfd",
+      "assetff"
+    ],
+    "seeded": [
+      "assetdc",
+      "assetdd",
+      "assetdf"
+    ],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-12",
+      "declared": [
+        "assetae",
+        "assetda",
+        "assetdc",
+        "assetef",
+        "assetfd",
+        "assetff"
+      ],
+      "group": "g3",
+      "index": 12,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetbe",
+      "assetdc",
+      "assetdf",
+      "asseteb"
+    ],
+    "seeded": [
+      "assetac",
+      "assetad",
+      "assetbe"
+    ],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-13",
+      "declared": [
+        "assetaa",
+        "assetae",
+        "assetbe",
+        "assetdc",
+        "assetdf",
+        "asseteb"
+      ],
+      "group": "g0",
+      "index": 13,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetba",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetee",
+      "assetfb"
+    ],
+    "seeded": [
+      "assetda",
+      "assetdd",
+      "assetde"
+    ],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-14",
+      "declared": [
+        "assetad",
+        "assetba",
+        "assetdb",
+        "assetdc",
+        "assetee",
+        "assetfb"
+      ],
+      "group": "g3",
+      "index": 14,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetca",
+      "assetcc",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetfb",
+      "assetfc"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-15",
+      "declared": [
+        "assetca",
+        "assetcc",
+        "assetdb",
+        "assetdf",
+        "assetfb",
+        "assetfc"
+      ],
+      "group": "g3",
+      "index": 15,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetbe",
+      "assetcb",
+      "assetcf",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf"
+    ],
+    "seeded": [
+      "assetbe",
+      "assetcf",
+      "assetda"
+    ],
+    "sequence": "document-evaluation-73902",
+    "view": {
+      "case": "document-evaluation-73902-16",
+      "declared": [
+        "assetaa",
+        "assetbe",
+        "assetcb",
+        "assetcf",
+        "assetdc",
+        "assetdd"
+      ],
+      "group": "g3",
+      "index": 16,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetcb",
+      "assetcf",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetfb"
+    ],
+    "seeded": [
+      "assetab",
+      "asseteb",
+      "assetee"
+    ],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-01",
+      "declared": [
+        "assetab",
+        "assetcb",
+        "assetcf",
+        "assetec",
+        "assetef",
+        "assetfb"
+      ],
+      "group": "g4",
+      "index": 1,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetbf",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "asseteb",
+      "asseted"
+    ],
+    "seeded": [
+      "assetcd",
+      "assetce",
+      "asseteb"
+    ],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-02",
+      "declared": [
+        "assetab",
+        "assetbf",
+        "assetca",
+        "assetcf",
+        "asseteb",
+        "asseted"
+      ],
+      "group": "g2",
+      "index": 2,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetdc",
+      "assetdd",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetfc",
+      "assetff"
+    ],
+    "seeded": [
+      "assetdc",
+      "assetef",
+      "assetfc"
+    ],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-03",
+      "declared": [
+        "assetdc",
+        "assetdd",
+        "assetee",
+        "assetef",
+        "assetfc",
+        "assetff"
+      ],
+      "group": "g4",
+      "index": 3,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbe",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetda",
+      "assetdd",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetca",
+      "assetcb",
+      "assetfe"
+    ],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-04",
+      "declared": [
+        "assetbe",
+        "assetcd",
+        "assetcf",
+        "assetda",
+        "assetdd",
+        "assetfe"
+      ],
+      "group": "g2",
+      "index": 4,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetda",
+      "assetde",
+      "assetec"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-05",
+      "declared": [
+        "assetac",
+        "assetca",
+        "assetcb",
+        "assetda",
+        "assetde",
+        "assetec"
+      ],
+      "group": "g2",
+      "index": 5,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcd",
+      "assetdf",
+      "assetee",
+      "assetfa"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetbf",
+      "assetcd"
+    ],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-06",
+      "declared": [
+        "assetbd",
+        "assetbf",
+        "assetcd",
+        "assetdf",
+        "assetee",
+        "assetfa"
+      ],
+      "group": "g1",
+      "index": 6,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetae",
+      "assetbb",
+      "assetbf",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf"
+    ],
+    "seeded": [
+      "assetac",
+      "assetca",
+      "assetcc"
+    ],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-07",
+      "declared": [
+        "assetac",
+        "assetae",
+        "assetbb",
+        "assetbf",
+        "assetcc",
+        "assetcd"
+      ],
+      "group": "g2",
+      "index": 7,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetbc",
+      "assetbe",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetfc"
+    ],
+    "seeded": [
+      "assetab",
+      "assetbc",
+      "assetee"
+    ],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-08",
+      "declared": [
+        "assetab",
+        "assetbc",
+        "assetbe",
+        "asseteb",
+        "assetec",
+        "assetfc"
+      ],
+      "group": "g4",
+      "index": 8,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetba",
+      "assetcd",
+      "asseteb",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetac",
+      "assetae",
+      "asseteb"
+    ],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-09",
+      "declared": [
+        "assetab",
+        "assetaf",
+        "assetba",
+        "assetcd",
+        "asseteb",
+        "assetfe"
+      ],
+      "group": "g0",
+      "index": 9,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetcc",
+      "assetdc",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetfb",
+      "assetfd"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-10",
+      "declared": [
+        "assetcc",
+        "assetdc",
+        "assetea",
+        "asseted",
+        "assetfb",
+        "assetfd"
+      ],
+      "group": "g4",
+      "index": 10,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbc",
+      "assetda",
+      "assetdb",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetfc"
+    ],
+    "seeded": [
+      "assetda",
+      "asseted",
+      "assetee"
+    ],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-11",
+      "declared": [
+        "assetbc",
+        "assetda",
+        "assetdb",
+        "asseteb",
+        "assetef",
+        "assetfc"
+      ],
+      "group": "g4",
+      "index": 11,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetbd",
+      "assetbf",
+      "assetda",
+      "assetdc"
+    ],
+    "seeded": [
+      "assetaf",
+      "assetbf",
+      "assetda"
+    ],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-12",
+      "declared": [
+        "assetae",
+        "assetaf",
+        "assetbd",
+        "assetbf",
+        "assetda",
+        "assetdc"
+      ],
+      "group": "g0",
+      "index": 12,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetea",
+      "assetec",
+      "assetee",
+      "assetef"
+    ],
+    "seeded": [
+      "assetbd",
+      "assetbe",
+      "assetbf"
+    ],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-13",
+      "declared": [
+        "assetba",
+        "assetbd",
+        "assetea",
+        "assetec",
+        "assetee",
+        "assetef"
+      ],
+      "group": "g1",
+      "index": 13,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetca",
+      "assetcc",
+      "assetcf",
+      "assetdf"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetbd",
+      "assetcc"
+    ],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-14",
+      "declared": [
+        "assetba",
+        "assetbf",
+        "assetca",
+        "assetcc",
+        "assetcf",
+        "assetdf"
+      ],
+      "group": "g1",
+      "index": 14,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetbd",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetef",
+      "assetfd"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-15",
+      "declared": [
+        "assetaa",
+        "assetbd",
+        "assetdb",
+        "assetdd",
+        "assetef",
+        "assetfd"
+      ],
+      "group": "g3",
+      "index": 15,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "asseted"
+    ],
+    "seeded": [
+      "assetac",
+      "assetcc",
+      "asseted"
+    ],
+    "sequence": "document-evaluation-73903",
+    "view": {
+      "case": "document-evaluation-73903-16",
+      "declared": [
+        "assetaa",
+        "assetad",
+        "assetcb",
+        "assetcc",
+        "assetcd",
+        "asseted"
+      ],
+      "group": "g0",
+      "index": 16,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetad",
+      "assetbe",
+      "assetbf"
+    ],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-01",
+      "declared": [
+        "assetac",
+        "assetad",
+        "assetae",
+        "assetbb",
+        "assetbd",
+        "assetfe"
+      ],
+      "group": "g1",
+      "index": 1,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetdc",
+      "assetef",
+      "assetfa",
+      "assetfc"
+    ],
+    "seeded": [
+      "assetcd",
+      "assetcf",
+      "assetdc"
+    ],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-02",
+      "declared": [
+        "assetcb",
+        "assetcc",
+        "assetdc",
+        "assetef",
+        "assetfa",
+        "assetfc"
+      ],
+      "group": "g2",
+      "index": 2,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetca",
+      "assetdb",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetdb",
+      "assetfd"
+    ],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-03",
+      "declared": [
+        "assetad",
+        "assetbd",
+        "assetbe",
+        "assetca",
+        "assetdb",
+        "assetfd"
+      ],
+      "group": "g1",
+      "index": 3,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcb",
+      "assetcf",
+      "assetda",
+      "assetec"
+    ],
+    "seeded": [
+      "assetba",
+      "assetbc",
+      "assetda"
+    ],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-04",
+      "declared": [
+        "assetba",
+        "assetbc",
+        "assetcb",
+        "assetcf",
+        "assetda",
+        "assetec"
+      ],
+      "group": "g1",
+      "index": 4,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetae",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetef",
+      "assetff"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-05",
+      "declared": [
+        "assetac",
+        "assetae",
+        "assetcb",
+        "assetce",
+        "assetef",
+        "assetff"
+      ],
+      "group": "g2",
+      "index": 5,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbf",
+      "assetcc",
+      "assetdc",
+      "assetec",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetcc",
+      "assetfb",
+      "assetfc"
+    ],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-06",
+      "declared": [
+        "assetbf",
+        "assetcc",
+        "assetdc",
+        "assetec",
+        "assetfe",
+        "assetff"
+      ],
+      "group": "g5",
+      "index": 6,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetce",
+      "assetdc",
+      "assetdd",
+      "asseteb"
+    ],
+    "seeded": [
+      "assetbf",
+      "assetce",
+      "assetdd"
+    ],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-07",
+      "declared": [
+        "assetbc",
+        "assetbd",
+        "assetce",
+        "assetdc",
+        "assetdd",
+        "asseteb"
+      ],
+      "group": "g1",
+      "index": 7,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcb",
+      "assetcf",
+      "assetea",
+      "assetec"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetea",
+      "assetec"
+    ],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-08",
+      "declared": [
+        "assetbc",
+        "assetbe",
+        "assetcb",
+        "assetcf",
+        "assetea",
+        "assetec"
+      ],
+      "group": "g1",
+      "index": 8,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetda",
+      "assetdc",
+      "assetef"
+    ],
+    "seeded": [
+      "assetaa",
+      "assetcc",
+      "assetdc"
+    ],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-09",
+      "declared": [
+        "assetaa",
+        "assetcd",
+        "assetce",
+        "assetda",
+        "assetdc",
+        "assetef"
+      ],
+      "group": "g2",
+      "index": 9,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbd",
+      "assetbf",
+      "assetdd",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetff"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-10",
+      "declared": [
+        "assetbd",
+        "assetbf",
+        "assetdd",
+        "assetea",
+        "assetef",
+        "assetff"
+      ],
+      "group": "g4",
+      "index": 10,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetbb",
+      "assetca",
+      "asseteb",
+      "assetfc"
+    ],
+    "seeded": [
+      "assetaa",
+      "assetbb",
+      "asseteb"
+    ],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-11",
+      "declared": [
+        "assetae",
+        "assetaf",
+        "assetbb",
+        "assetca",
+        "asseteb",
+        "assetfc"
+      ],
+      "group": "g0",
+      "index": 11,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetec",
+      "assetfa",
+      "assetfc"
+    ],
+    "seeded": [
+      "assetba",
+      "assetbd",
+      "assetec"
+    ],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-12",
+      "declared": [
+        "assetab",
+        "assetbb",
+        "assetbf",
+        "assetec",
+        "assetfa",
+        "assetfc"
+      ],
+      "group": "g1",
+      "index": 12,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetbc",
+      "assetcc",
+      "assetcd",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetab",
+      "assetbc",
+      "assetcd"
+    ],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-13",
+      "declared": [
+        "assetae",
+        "assetaf",
+        "assetbc",
+        "assetcc",
+        "assetcd",
+        "assetfe"
+      ],
+      "group": "g0",
+      "index": 13,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetdc",
+      "assetdf",
+      "assetea",
+      "assetfc"
+    ],
+    "seeded": [
+      "assetcd",
+      "assetdf",
+      "assetea"
+    ],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-14",
+      "declared": [
+        "assetcb",
+        "assetce",
+        "assetdc",
+        "assetdf",
+        "assetea",
+        "assetfc"
+      ],
+      "group": "g2",
+      "index": 14,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetbe",
+      "assetde",
+      "asseted",
+      "assetee"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-15",
+      "declared": [
+        "assetac",
+        "assetad",
+        "assetbe",
+        "assetde",
+        "asseted",
+        "assetee"
+      ],
+      "group": "g0",
+      "index": 15,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetce",
+      "assetde",
+      "assetea",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetaa",
+      "assetae",
+      "assetaf"
+    ],
+    "sequence": "document-evaluation-73904",
+    "view": {
+      "case": "document-evaluation-73904-16",
+      "declared": [
+        "assetaa",
+        "assetab",
+        "assetce",
+        "assetde",
+        "assetea",
+        "assetfd"
+      ],
+      "group": "g0",
+      "index": 16,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcc",
+      "assetce",
+      "assetdb",
+      "assetef"
+    ],
+    "seeded": [
+      "assetba",
+      "assetbb",
+      "assetdb"
+    ],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-01",
+      "declared": [
+        "assetbd",
+        "assetbf",
+        "assetcc",
+        "assetce",
+        "assetdb",
+        "assetef"
+      ],
+      "group": "g1",
+      "index": 1,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetbe",
+      "assetdb",
+      "assetdd",
+      "asseteb"
+    ],
+    "seeded": [
+      "assetad",
+      "assetae",
+      "assetaf"
+    ],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-02",
+      "declared": [
+        "assetaa",
+        "assetac",
+        "assetbe",
+        "assetdb",
+        "assetdd",
+        "asseteb"
+      ],
+      "group": "g0",
+      "index": 2,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetbc",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetfd",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetcc",
+      "assetce",
+      "assetfe"
+    ],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-03",
+      "declared": [
+        "assetaa",
+        "assetbc",
+        "assetcd",
+        "assetce",
+        "assetfd",
+        "assetfe"
+      ],
+      "group": "g2",
+      "index": 3,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbb",
+      "assetcd",
+      "assetce",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetea"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetdc",
+      "assetdf"
+    ],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-04",
+      "declared": [
+        "assetbb",
+        "assetcd",
+        "assetce",
+        "assetdd",
+        "assetde",
+        "assetea"
+      ],
+      "group": "g3",
+      "index": 4,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbc",
+      "assetce",
+      "assetdb",
+      "assetdf",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-05",
+      "declared": [
+        "assetbc",
+        "assetce",
+        "assetdb",
+        "assetdf",
+        "assetfa",
+        "assetfd"
+      ],
+      "group": "g5",
+      "index": 5,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetbd",
+      "assetbe",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetfb"
+    ],
+    "seeded": [
+      "assetbd",
+      "assetbe",
+      "assetce"
+    ],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-06",
+      "declared": [
+        "assetad",
+        "assetbd",
+        "assetbe",
+        "assetcc",
+        "assetcf",
+        "assetfb"
+      ],
+      "group": "g2",
+      "index": 6,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetce",
+      "assetea",
+      "assetee"
+    ],
+    "seeded": [
+      "assetba",
+      "assetce",
+      "assetee"
+    ],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-07",
+      "declared": [
+        "assetad",
+        "assetbb",
+        "assetbf",
+        "assetce",
+        "assetea",
+        "assetee"
+      ],
+      "group": "g1",
+      "index": 7,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetad",
+      "assetda",
+      "assetde",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetfc",
+      "assetfd",
+      "assetfe"
+    ],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-08",
+      "declared": [
+        "assetab",
+        "assetad",
+        "assetda",
+        "assetde",
+        "assetfb",
+        "assetfe"
+      ],
+      "group": "g5",
+      "index": 8,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetdd",
+      "assetde",
+      "assetec",
+      "assetfb"
+    ],
+    "seeded": [
+      "assetaf",
+      "assetdd",
+      "assetfb"
+    ],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-09",
+      "declared": [
+        "assetab",
+        "assetad",
+        "assetdd",
+        "assetde",
+        "assetec",
+        "assetfb"
+      ],
+      "group": "g0",
+      "index": 9,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetdc",
+      "assetde",
+      "assetff"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-10",
+      "declared": [
+        "assetaa",
+        "assetbb",
+        "assetbe",
+        "assetdc",
+        "assetde",
+        "assetff"
+      ],
+      "group": "g1",
+      "index": 10,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetbe",
+      "assetcb",
+      "assetda",
+      "assetfb"
+    ],
+    "seeded": [
+      "assetab",
+      "assetbe",
+      "assetcb"
+    ],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-11",
+      "declared": [
+        "assetab",
+        "assetad",
+        "assetbe",
+        "assetcb",
+        "assetda",
+        "assetfb"
+      ],
+      "group": "g0",
+      "index": 11,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetbb",
+      "assetdf",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetff"
+    ],
+    "seeded": [
+      "assetec",
+      "asseted",
+      "assetef"
+    ],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-12",
+      "declared": [
+        "assetab",
+        "assetbb",
+        "assetdf",
+        "assetea",
+        "asseteb",
+        "assetff"
+      ],
+      "group": "g4",
+      "index": 12,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetde",
+      "assetef",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetba",
+      "assetbe",
+      "assetfe"
+    ],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-13",
+      "declared": [
+        "assetad",
+        "assetbc",
+        "assetbe",
+        "assetde",
+        "assetef",
+        "assetfe"
+      ],
+      "group": "g1",
+      "index": 13,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetbb",
+      "assetca",
+      "assetde",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetca",
+      "assetff"
+    ],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-14",
+      "declared": [
+        "assetac",
+        "assetbb",
+        "assetca",
+        "assetde",
+        "assetfa",
+        "assetfb"
+      ],
+      "group": "g5",
+      "index": 14,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetae",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetdf",
+      "assetfa",
+      "assetfc"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-15",
+      "declared": [
+        "assetae",
+        "assetcb",
+        "assetcf",
+        "assetdf",
+        "assetfa",
+        "assetfc"
+      ],
+      "group": "g2",
+      "index": 15,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetde",
+      "assetea",
+      "assetec"
+    ],
+    "seeded": [
+      "assetba",
+      "assetde",
+      "assetea"
+    ],
+    "sequence": "document-evaluation-73905",
+    "view": {
+      "case": "document-evaluation-73905-16",
+      "declared": [
+        "assetaa",
+        "assetba",
+        "assetbc",
+        "assetde",
+        "assetea",
+        "assetec"
+      ],
+      "group": "g1",
+      "index": 16,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetcd",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetfb",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetcd",
+      "assetea",
+      "asseted"
+    ],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-01",
+      "declared": [
+        "assetaa",
+        "assetcd",
+        "asseteb",
+        "asseted",
+        "assetfb",
+        "assetfd"
+      ],
+      "group": "g4",
+      "index": 1,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaf",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcb",
+      "assetcd",
+      "assetfb"
+    ],
+    "seeded": [
+      "assetbc",
+      "assetcb",
+      "assetcd"
+    ],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-02",
+      "declared": [
+        "assetaf",
+        "assetba",
+        "assetbb",
+        "assetcb",
+        "assetcd",
+        "assetfb"
+      ],
+      "group": "g1",
+      "index": 2,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetae",
+      "assetde",
+      "assetdf",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetde",
+      "assetfb",
+      "assetff"
+    ],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-03",
+      "declared": [
+        "assetab",
+        "assetae",
+        "assetde",
+        "assetdf",
+        "assetfa",
+        "assetfe"
+      ],
+      "group": "g5",
+      "index": 3,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetda",
+      "assetec",
+      "assetef",
+      "assetfa"
+    ],
+    "seeded": [
+      "assetba",
+      "assetbe",
+      "assetda"
+    ],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-04",
+      "declared": [
+        "assetbc",
+        "assetbf",
+        "assetda",
+        "assetec",
+        "assetef",
+        "assetfa"
+      ],
+      "group": "g1",
+      "index": 4,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetaf",
+      "assetca",
+      "assetda",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-05",
+      "declared": [
+        "assetad",
+        "assetaf",
+        "assetca",
+        "assetda",
+        "assetfa",
+        "assetfe"
+      ],
+      "group": "g5",
+      "index": 5,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbe",
+      "assetcd",
+      "assetdf",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetff"
+    ],
+    "seeded": [
+      "assetcd",
+      "assetdf",
+      "assetff"
+    ],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-06",
+      "declared": [
+        "assetbe",
+        "assetcd",
+        "assetdf",
+        "asseteb",
+        "asseted",
+        "assetff"
+      ],
+      "group": "g4",
+      "index": 6,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetff"
+    ],
+    "seeded": [
+      "assetcb",
+      "assetcd",
+      "assetdd"
+    ],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-07",
+      "declared": [
+        "assetcc",
+        "assetcd",
+        "assetdd",
+        "assetde",
+        "assetdf",
+        "assetff"
+      ],
+      "group": "g2",
+      "index": 7,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetae",
+      "assetcb",
+      "assetde",
+      "assetdf",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef"
+    ],
+    "seeded": [
+      "assetae",
+      "assetcb",
+      "assetef"
+    ],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-08",
+      "declared": [
+        "assetae",
+        "assetcb",
+        "assetde",
+        "assetdf",
+        "assetea",
+        "asseted"
+      ],
+      "group": "g4",
+      "index": 8,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetda",
+      "assetdb",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetfa",
+      "assetff"
+    ],
+    "seeded": [
+      "assetda",
+      "assetdb",
+      "assetec"
+    ],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-09",
+      "declared": [
+        "assetda",
+        "assetdb",
+        "assetea",
+        "asseteb",
+        "assetfa",
+        "assetff"
+      ],
+      "group": "g4",
+      "index": 9,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetda",
+      "assetea",
+      "asseteb",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-10",
+      "declared": [
+        "assetba",
+        "assetda",
+        "assetea",
+        "asseteb",
+        "assetfd",
+        "assetfe"
+      ],
+      "group": "g5",
+      "index": 10,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetda",
+      "assetef",
+      "assetff"
+    ],
+    "seeded": [
+      "assetcf",
+      "assetda",
+      "assetff"
+    ],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-11",
+      "declared": [
+        "assetab",
+        "assetce",
+        "assetcf",
+        "assetda",
+        "assetef",
+        "assetff"
+      ],
+      "group": "g2",
+      "index": 11,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcb",
+      "assetdd",
+      "assetdf",
+      "assetfb"
+    ],
+    "seeded": [
+      "assetbc",
+      "assetbf",
+      "assetdd"
+    ],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-12",
+      "declared": [
+        "assetba",
+        "assetbb",
+        "assetcb",
+        "assetdd",
+        "assetdf",
+        "assetfb"
+      ],
+      "group": "g1",
+      "index": 12,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetbb",
+      "assetcf",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetfa"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetdb",
+      "assetde"
+    ],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-13",
+      "declared": [
+        "assetac",
+        "assetbb",
+        "assetcf",
+        "assetdb",
+        "assetde",
+        "assetfa"
+      ],
+      "group": "g3",
+      "index": 13,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetbe",
+      "assetde",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetea",
+      "asseted",
+      "assetef"
+    ],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-14",
+      "declared": [
+        "assetad",
+        "assetbe",
+        "assetde",
+        "assetec",
+        "assetef",
+        "assetfd"
+      ],
+      "group": "g4",
+      "index": 14,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbb",
+      "assetcc",
+      "assetdf",
+      "assetea",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-15",
+      "declared": [
+        "assetbb",
+        "assetcc",
+        "assetdf",
+        "assetea",
+        "assetfa",
+        "assetfc"
+      ],
+      "group": "g5",
+      "index": 15,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaf",
+      "assetbf",
+      "assetdf",
+      "asseted",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "asseted",
+      "assetfc",
+      "assetfd"
+    ],
+    "sequence": "document-evaluation-73906",
+    "view": {
+      "case": "document-evaluation-73906-16",
+      "declared": [
+        "assetaf",
+        "assetbf",
+        "assetdf",
+        "asseted",
+        "assetfc",
+        "assetfe"
+      ],
+      "group": "g5",
+      "index": 16,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaf",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcf",
+      "assetdf",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetcf",
+      "assetfd"
+    ],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-01",
+      "declared": [
+        "assetaf",
+        "assetbe",
+        "assetbf",
+        "assetcf",
+        "assetdf",
+        "assetfd"
+      ],
+      "group": "g1",
+      "index": 1,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetca",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "asseted",
+      "assetfd",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetda",
+      "asseted",
+      "assetfe"
+    ],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-02",
+      "declared": [
+        "assetca",
+        "assetdc",
+        "assetdf",
+        "asseted",
+        "assetfd",
+        "assetfe"
+      ],
+      "group": "g3",
+      "index": 2,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbb",
+      "assetbe",
+      "assetdd",
+      "assetde",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef"
+    ],
+    "seeded": [
+      "asseteb",
+      "asseted",
+      "assetef"
+    ],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-03",
+      "declared": [
+        "assetbb",
+        "assetbe",
+        "assetdd",
+        "assetde",
+        "asseteb",
+        "assetee"
+      ],
+      "group": "g4",
+      "index": 3,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcc",
+      "assetcd",
+      "assetec",
+      "assetfc"
+    ],
+    "seeded": [
+      "assetbd",
+      "assetcc",
+      "assetfc"
+    ],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-04",
+      "declared": [
+        "assetba",
+        "assetbe",
+        "assetcc",
+        "assetcd",
+        "assetec",
+        "assetfc"
+      ],
+      "group": "g1",
+      "index": 4,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetbe",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetfa",
+      "assetfc"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-05",
+      "declared": [
+        "assetaa",
+        "assetbe",
+        "assetdb",
+        "assetdd",
+        "assetfa",
+        "assetfc"
+      ],
+      "group": "g3",
+      "index": 5,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetdb",
+      "asseteb",
+      "assetfc"
+    ],
+    "seeded": [
+      "assetca",
+      "assetcb",
+      "assetcc"
+    ],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-06",
+      "declared": [
+        "assetad",
+        "assetce",
+        "assetcf",
+        "assetdb",
+        "asseteb",
+        "assetfc"
+      ],
+      "group": "g2",
+      "index": 6,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetdd",
+      "assetea",
+      "asseted",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetca",
+      "assetce",
+      "assetcf"
+    ],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-07",
+      "declared": [
+        "assetce",
+        "assetcf",
+        "assetdd",
+        "assetea",
+        "asseted",
+        "assetfe"
+      ],
+      "group": "g2",
+      "index": 7,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetac",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetda",
+      "assetef"
+    ],
+    "seeded": [
+      "assetcc",
+      "assetce",
+      "assetef"
+    ],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-08",
+      "declared": [
+        "assetab",
+        "assetac",
+        "assetcb",
+        "assetce",
+        "assetda",
+        "assetef"
+      ],
+      "group": "g2",
+      "index": 8,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetaf",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetdf",
+      "asseteb"
+    ],
+    "seeded": [
+      "assetbc",
+      "assetbd",
+      "asseteb"
+    ],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-09",
+      "declared": [
+        "assetad",
+        "assetaf",
+        "assetba",
+        "assetbd",
+        "assetdf",
+        "asseteb"
+      ],
+      "group": "g1",
+      "index": 9,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbc",
+      "assetcd",
+      "assetdd",
+      "assetef",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-10",
+      "declared": [
+        "assetbc",
+        "assetcd",
+        "assetdd",
+        "assetef",
+        "assetfa",
+        "assetff"
+      ],
+      "group": "g5",
+      "index": 10,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetbf",
+      "assetcc",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetad",
+      "assetdb",
+      "assetfe"
+    ],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-11",
+      "declared": [
+        "assetad",
+        "assetbf",
+        "assetcc",
+        "assetdc",
+        "assetde",
+        "assetfe"
+      ],
+      "group": "g3",
+      "index": 11,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetaf",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetea",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetaf",
+      "assetce",
+      "assetea"
+    ],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-12",
+      "declared": [
+        "assetad",
+        "assetaf",
+        "assetcd",
+        "assetcf",
+        "assetea",
+        "assetfd"
+      ],
+      "group": "g2",
+      "index": 12,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetbe",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "asseteb",
+      "assetef"
+    ],
+    "seeded": [
+      "assetcd",
+      "assetce",
+      "assetef"
+    ],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-13",
+      "declared": [
+        "assetab",
+        "assetbe",
+        "assetcb",
+        "assetce",
+        "asseteb",
+        "assetef"
+      ],
+      "group": "g2",
+      "index": 13,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcc",
+      "assetdf",
+      "assetec",
+      "assetfc"
+    ],
+    "seeded": [
+      "assetbd",
+      "assetbe",
+      "assetfc"
+    ],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-14",
+      "declared": [
+        "assetbb",
+        "assetbd",
+        "assetcc",
+        "assetdf",
+        "assetec",
+        "assetfc"
+      ],
+      "group": "g1",
+      "index": 14,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetaf",
+      "assetbf",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "asseted"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-15",
+      "declared": [
+        "assetac",
+        "assetaf",
+        "assetbf",
+        "assetca",
+        "assetce",
+        "asseted"
+      ],
+      "group": "g2",
+      "index": 15,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbc",
+      "assetbf",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetba",
+      "assetcc",
+      "assetcf"
+    ],
+    "sequence": "document-evaluation-73907",
+    "view": {
+      "case": "document-evaluation-73907-16",
+      "declared": [
+        "assetba",
+        "assetbc",
+        "assetbf",
+        "assetce",
+        "assetcf",
+        "assetfd"
+      ],
+      "group": "g2",
+      "index": 16,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetbd",
+      "assetdb",
+      "assetde",
+      "asseted"
+    ],
+    "seeded": [
+      "assetae",
+      "assetde",
+      "asseted"
+    ],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-01",
+      "declared": [
+        "assetad",
+        "assetaf",
+        "assetbd",
+        "assetdb",
+        "assetde",
+        "asseted"
+      ],
+      "group": "g0",
+      "index": 1,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetdb",
+      "assetde",
+      "assetea"
+    ],
+    "seeded": [
+      "assetcb",
+      "assetcd",
+      "assetcf"
+    ],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-02",
+      "declared": [
+        "assetaa",
+        "assetcb",
+        "assetce",
+        "assetdb",
+        "assetde",
+        "assetea"
+      ],
+      "group": "g2",
+      "index": 2,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetde",
+      "assetec",
+      "asseted",
+      "assetfc"
+    ],
+    "seeded": [
+      "assetcb",
+      "assetcc",
+      "assetce"
+    ],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-03",
+      "declared": [
+        "assetcb",
+        "assetcd",
+        "assetde",
+        "assetec",
+        "asseted",
+        "assetfc"
+      ],
+      "group": "g2",
+      "index": 3,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbd",
+      "assetbf",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "asseteb",
+      "assetfa"
+    ],
+    "seeded": [
+      "assetbd",
+      "assetbf",
+      "asseteb"
+    ],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-04",
+      "declared": [
+        "assetbd",
+        "assetbf",
+        "assetdd",
+        "assetde",
+        "asseteb",
+        "assetfa"
+      ],
+      "group": "g3",
+      "index": 4,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcd",
+      "assetde",
+      "assetea",
+      "assetef"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-05",
+      "declared": [
+        "assetba",
+        "assetbc",
+        "assetcd",
+        "assetde",
+        "assetea",
+        "assetef"
+      ],
+      "group": "g1",
+      "index": 5,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbe",
+      "assetbf",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetfb"
+    ],
+    "seeded": [
+      "assetba",
+      "assetbe",
+      "assetda"
+    ],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-06",
+      "declared": [
+        "assetba",
+        "assetbe",
+        "assetbf",
+        "assetdb",
+        "assetdc",
+        "assetfb"
+      ],
+      "group": "g3",
+      "index": 6,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetbf",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetda"
+    ],
+    "seeded": [
+      "assetaa",
+      "assetcd",
+      "assetcf"
+    ],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-07",
+      "declared": [
+        "assetaa",
+        "assetab",
+        "assetbf",
+        "assetcc",
+        "assetce",
+        "assetda"
+      ],
+      "group": "g2",
+      "index": 7,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetdc",
+      "assetdd",
+      "assetef"
+    ],
+    "seeded": [
+      "assetba",
+      "assetbd",
+      "assetdd"
+    ],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-08",
+      "declared": [
+        "assetac",
+        "assetba",
+        "assetbc",
+        "assetdc",
+        "assetdd",
+        "assetef"
+      ],
+      "group": "g1",
+      "index": 8,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbd",
+      "assetcd",
+      "assetce",
+      "assetdf",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef"
+    ],
+    "seeded": [
+      "assetdf",
+      "assetea",
+      "assetef"
+    ],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-09",
+      "declared": [
+        "assetbd",
+        "assetcd",
+        "assetce",
+        "assetdf",
+        "assetea",
+        "asseted"
+      ],
+      "group": "g4",
+      "index": 9,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetce",
+      "assetfa",
+      "assetfb",
+      "assetfc"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-10",
+      "declared": [
+        "assetba",
+        "assetbb",
+        "assetce",
+        "assetfa",
+        "assetfb",
+        "assetfc"
+      ],
+      "group": "g1",
+      "index": 10,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetca",
+      "assetdc",
+      "assetec",
+      "assetff"
+    ],
+    "seeded": [
+      "assetbd",
+      "assetca",
+      "assetdc"
+    ],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-11",
+      "declared": [
+        "assetbc",
+        "assetbd",
+        "assetca",
+        "assetdc",
+        "assetec",
+        "assetff"
+      ],
+      "group": "g1",
+      "index": 11,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetbb",
+      "assetca",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "asseteb"
+    ],
+    "seeded": [
+      "assetac",
+      "assetda",
+      "asseteb"
+    ],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-12",
+      "declared": [
+        "assetac",
+        "assetbb",
+        "assetca",
+        "assetdc",
+        "assetde",
+        "asseteb"
+      ],
+      "group": "g3",
+      "index": 12,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetcb",
+      "assetdb",
+      "asseted",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetdb",
+      "asseted",
+      "assetfe"
+    ],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-13",
+      "declared": [
+        "assetaa",
+        "assetab",
+        "assetcb",
+        "assetdb",
+        "asseted",
+        "assetfe"
+      ],
+      "group": "g0",
+      "index": 13,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetac",
+      "assetad",
+      "assetbb",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetdb",
+      "assetde"
+    ],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-14",
+      "declared": [
+        "assetaa",
+        "assetac",
+        "assetad",
+        "assetbb",
+        "assetdb",
+        "assetdf"
+      ],
+      "group": "g3",
+      "index": 14,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbe",
+      "assetcd",
+      "assetdb",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetfb"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-15",
+      "declared": [
+        "assetbe",
+        "assetcd",
+        "assetdb",
+        "assetea",
+        "asseted",
+        "assetfb"
+      ],
+      "group": "g4",
+      "index": 15,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaf",
+      "assetbd",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetef",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetaf",
+      "assetcd",
+      "assetef"
+    ],
+    "sequence": "document-evaluation-73908",
+    "view": {
+      "case": "document-evaluation-73908-16",
+      "declared": [
+        "assetaf",
+        "assetbd",
+        "assetca",
+        "assetcc",
+        "assetef",
+        "assetfe"
+      ],
+      "group": "g2",
+      "index": 16,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbc",
+      "assetbf",
+      "assetda",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetea",
+      "asseted",
+      "assetfd"
+    ],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-01",
+      "declared": [
+        "assetbc",
+        "assetbf",
+        "assetda",
+        "asseteb",
+        "asseted",
+        "assetfd"
+      ],
+      "group": "g4",
+      "index": 1,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetca",
+      "assetde",
+      "assetfc"
+    ],
+    "seeded": [
+      "assetba",
+      "assetde",
+      "assetfc"
+    ],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-02",
+      "declared": [
+        "assetad",
+        "assetba",
+        "assetbd",
+        "assetca",
+        "assetde",
+        "assetfc"
+      ],
+      "group": "g1",
+      "index": 2,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetdd",
+      "assetec",
+      "assetfa",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetcc",
+      "assetcd",
+      "assetdd"
+    ],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-03",
+      "declared": [
+        "assetca",
+        "assetcd",
+        "assetdd",
+        "assetec",
+        "assetfa",
+        "assetfd"
+      ],
+      "group": "g2",
+      "index": 3,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetbb",
+      "assetcd",
+      "assetde",
+      "assetfc"
+    ],
+    "seeded": [
+      "assetad",
+      "assetae",
+      "assetbb"
+    ],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-04",
+      "declared": [
+        "assetab",
+        "assetae",
+        "assetbb",
+        "assetcd",
+        "assetde",
+        "assetfc"
+      ],
+      "group": "g0",
+      "index": 4,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetdc",
+      "assetdf",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetfd"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-05",
+      "declared": [
+        "assetac",
+        "assetdc",
+        "assetdf",
+        "assetec",
+        "assetee",
+        "assetfd"
+      ],
+      "group": "g4",
+      "index": 5,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetdc",
+      "assetee",
+      "assetfc"
+    ],
+    "seeded": [
+      "assetcd",
+      "assetee",
+      "assetfc"
+    ],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-06",
+      "declared": [
+        "assetad",
+        "assetcb",
+        "assetcf",
+        "assetdc",
+        "assetee",
+        "assetfc"
+      ],
+      "group": "g2",
+      "index": 6,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetbc",
+      "assetca",
+      "asseted",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetac",
+      "assetca",
+      "assetfb"
+    ],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-07",
+      "declared": [
+        "assetac",
+        "assetbc",
+        "assetca",
+        "asseted",
+        "assetfd",
+        "assetfe"
+      ],
+      "group": "g5",
+      "index": 7,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetcd",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf"
+    ],
+    "seeded": [
+      "assetad",
+      "assetae",
+      "assetcd"
+    ],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-08",
+      "declared": [
+        "assetac",
+        "assetad",
+        "assetae",
+        "assetcd",
+        "assetdd",
+        "assetde"
+      ],
+      "group": "g3",
+      "index": 8,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetea",
+      "assetec",
+      "assetfb",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetcb",
+      "assetea",
+      "assetec"
+    ],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-09",
+      "declared": [
+        "assetcc",
+        "assetce",
+        "assetea",
+        "assetec",
+        "assetfb",
+        "assetfe"
+      ],
+      "group": "g2",
+      "index": 9,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetae",
+      "assetbf",
+      "asseted",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-10",
+      "declared": [
+        "assetac",
+        "assetae",
+        "assetbf",
+        "asseted",
+        "assetfc",
+        "assetfe"
+      ],
+      "group": "g5",
+      "index": 10,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetaf",
+      "assetca",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetaf",
+      "asseteb",
+      "assetfd"
+    ],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-11",
+      "declared": [
+        "assetad",
+        "assetaf",
+        "assetca",
+        "assetec",
+        "assetef",
+        "assetfd"
+      ],
+      "group": "g4",
+      "index": 11,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetae",
+      "assetaf",
+      "assetdb",
+      "assetde",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef"
+    ],
+    "seeded": [
+      "assetec",
+      "asseted",
+      "assetee"
+    ],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-12",
+      "declared": [
+        "assetae",
+        "assetaf",
+        "assetdb",
+        "assetde",
+        "assetea",
+        "assetec"
+      ],
+      "group": "g4",
+      "index": 12,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetae",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetec",
+      "assetee"
+    ],
+    "seeded": [
+      "assetab",
+      "assetba",
+      "assetbb"
+    ],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-13",
+      "declared": [
+        "assetab",
+        "assetae",
+        "assetbb",
+        "assetbe",
+        "assetec",
+        "assetee"
+      ],
+      "group": "g1",
+      "index": 13,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetbf",
+      "assetdd",
+      "asseteb",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetdd",
+      "assetfc",
+      "assetfd"
+    ],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-14",
+      "declared": [
+        "assetad",
+        "assetbf",
+        "assetdd",
+        "asseteb",
+        "assetfd",
+        "assetfe"
+      ],
+      "group": "g5",
+      "index": 14,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetba",
+      "assetbc",
+      "assetcc",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-15",
+      "declared": [
+        "assetac",
+        "assetba",
+        "assetbc",
+        "assetcc",
+        "assetfa",
+        "assetff"
+      ],
+      "group": "g5",
+      "index": 15,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetca",
+      "assetde",
+      "assetea",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetfb",
+      "assetfc",
+      "assetfe"
+    ],
+    "sequence": "document-evaluation-73909",
+    "view": {
+      "case": "document-evaluation-73909-16",
+      "declared": [
+        "assetac",
+        "assetca",
+        "assetde",
+        "assetea",
+        "assetfd",
+        "assetff"
+      ],
+      "group": "g5",
+      "index": 16,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetae",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "asseted",
+      "assetee",
+      "assetfd"
+    ],
+    "seeded": [
+      "assetba",
+      "assetbf",
+      "assetfd"
+    ],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-01",
+      "declared": [
+        "assetae",
+        "assetbd",
+        "assetbf",
+        "asseted",
+        "assetee",
+        "assetfd"
+      ],
+      "group": "g1",
+      "index": 1,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbe",
+      "assetca",
+      "assetdf",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetff"
+    ],
+    "seeded": [
+      "asseted",
+      "assetef",
+      "assetff"
+    ],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-02",
+      "declared": [
+        "assetbe",
+        "assetca",
+        "assetdf",
+        "asseteb",
+        "asseted",
+        "assetff"
+      ],
+      "group": "g4",
+      "index": 2,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetae",
+      "assetbb",
+      "assetbc",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef",
+      "assetfb"
+    ],
+    "seeded": [
+      "assetae",
+      "assetec",
+      "assetef"
+    ],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-03",
+      "declared": [
+        "assetae",
+        "assetbb",
+        "assetbc",
+        "asseted",
+        "assetef",
+        "assetfb"
+      ],
+      "group": "g4",
+      "index": 3,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetcb",
+      "assetdb",
+      "assetea",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetcb",
+      "assetdb",
+      "assetfa"
+    ],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-04",
+      "declared": [
+        "assetad",
+        "assetcb",
+        "assetdb",
+        "assetea",
+        "assetfd",
+        "assetff"
+      ],
+      "group": "g5",
+      "index": 4,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcb",
+      "assetcf",
+      "assetdc",
+      "assetea"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-05",
+      "declared": [
+        "assetbb",
+        "assetbf",
+        "assetcb",
+        "assetcf",
+        "assetdc",
+        "assetea"
+      ],
+      "group": "g1",
+      "index": 5,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbe",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetdb",
+      "assetfc"
+    ],
+    "seeded": [
+      "assetba",
+      "assetcb",
+      "assetcc"
+    ],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-06",
+      "declared": [
+        "assetba",
+        "assetbe",
+        "assetcb",
+        "assetcf",
+        "assetdb",
+        "assetfc"
+      ],
+      "group": "g2",
+      "index": 6,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetbf",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetde",
+      "assetff"
+    ],
+    "seeded": [
+      "assetbf",
+      "assetca",
+      "assetce"
+    ],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-07",
+      "declared": [
+        "assetad",
+        "assetbf",
+        "assetca",
+        "assetce",
+        "assetde",
+        "assetff"
+      ],
+      "group": "g2",
+      "index": 7,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetdf",
+      "assetee",
+      "assetef",
+      "assetfb"
+    ],
+    "seeded": [
+      "assetba",
+      "assetbe",
+      "assetdf"
+    ],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-08",
+      "declared": [
+        "assetbc",
+        "assetbf",
+        "assetdf",
+        "assetee",
+        "assetef",
+        "assetfb"
+      ],
+      "group": "g1",
+      "index": 8,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetdc",
+      "assetdf",
+      "assetee",
+      "assetff"
+    ],
+    "seeded": [
+      "assetac",
+      "assetad",
+      "assetdf"
+    ],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-09",
+      "declared": [
+        "assetab",
+        "assetae",
+        "assetdc",
+        "assetdf",
+        "assetee",
+        "assetff"
+      ],
+      "group": "g0",
+      "index": 9,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetba",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "asseted",
+      "assetfa"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-10",
+      "declared": [
+        "assetab",
+        "assetba",
+        "assetca",
+        "assetcd",
+        "asseted",
+        "assetfa"
+      ],
+      "group": "g2",
+      "index": 10,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetae",
+      "assetcb",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetfa"
+    ],
+    "seeded": [
+      "assetab",
+      "assetdb",
+      "assetde"
+    ],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-11",
+      "declared": [
+        "assetab",
+        "assetae",
+        "assetcb",
+        "assetdc",
+        "assetde",
+        "assetfa"
+      ],
+      "group": "g3",
+      "index": 11,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetba",
+      "assetda",
+      "asseted",
+      "assetfa"
+    ],
+    "seeded": [
+      "assetaf",
+      "assetba",
+      "assetda"
+    ],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-12",
+      "declared": [
+        "assetaa",
+        "assetaf",
+        "assetba",
+        "assetda",
+        "asseted",
+        "assetfa"
+      ],
+      "group": "g0",
+      "index": 12,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetbc",
+      "assetdb",
+      "assetea",
+      "asseteb",
+      "assetec",
+      "asseted",
+      "assetee",
+      "assetef"
+    ],
+    "seeded": [
+      "assetbc",
+      "asseteb",
+      "assetee"
+    ],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-13",
+      "declared": [
+        "assetaa",
+        "assetab",
+        "assetbc",
+        "assetdb",
+        "assetec",
+        "assetee"
+      ],
+      "group": "g4",
+      "index": 13,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetdb",
+      "assetee",
+      "assetef"
+    ],
+    "seeded": [
+      "assetbd",
+      "assetbe",
+      "assetdb"
+    ],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-14",
+      "declared": [
+        "assetac",
+        "assetbb",
+        "assetbf",
+        "assetdb",
+        "assetee",
+        "assetef"
+      ],
+      "group": "g1",
+      "index": 14,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetde",
+      "assetee",
+      "assetfe"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-15",
+      "declared": [
+        "assetaa",
+        "assetcd",
+        "assetcf",
+        "assetde",
+        "assetee",
+        "assetfe"
+      ],
+      "group": "g2",
+      "index": 15,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetcd",
+      "assetcf",
+      "assetde",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetbb",
+      "assetbc",
+      "assetcd"
+    ],
+    "sequence": "document-evaluation-73910",
+    "view": {
+      "case": "document-evaluation-73910-16",
+      "declared": [
+        "assetbe",
+        "assetbf",
+        "assetcd",
+        "assetcf",
+        "assetde",
+        "assetfe"
+      ],
+      "group": "g1",
+      "index": 16,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbd",
+      "assetcc",
+      "assetcf",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf"
+    ],
+    "seeded": [
+      "assetda",
+      "assetdb",
+      "assetde"
+    ],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-01",
+      "declared": [
+        "assetba",
+        "assetbd",
+        "assetcc",
+        "assetcf",
+        "assetda",
+        "assetdb"
+      ],
+      "group": "g3",
+      "index": 1,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetba",
+      "assetbc",
+      "assetce",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf"
+    ],
+    "seeded": [
+      "assetce",
+      "assetdd",
+      "assetdf"
+    ],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-02",
+      "declared": [
+        "assetac",
+        "assetba",
+        "assetbc",
+        "assetce",
+        "assetdc",
+        "assetde"
+      ],
+      "group": "g3",
+      "index": 2,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetbc",
+      "assetcb",
+      "assetdd",
+      "assetde"
+    ],
+    "seeded": [
+      "assetad",
+      "assetae",
+      "assetbc"
+    ],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-03",
+      "declared": [
+        "assetab",
+        "assetae",
+        "assetbc",
+        "assetcb",
+        "assetdd",
+        "assetde"
+      ],
+      "group": "g0",
+      "index": 3,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetcc",
+      "assetdc",
+      "assetdd",
+      "asseteb"
+    ],
+    "seeded": [
+      "assetad",
+      "assetaf",
+      "assetcc"
+    ],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-04",
+      "declared": [
+        "assetaa",
+        "assetab",
+        "assetcc",
+        "assetdc",
+        "assetdd",
+        "asseteb"
+      ],
+      "group": "g0",
+      "index": 4,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetba",
+      "assetbc",
+      "assetce",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-05",
+      "declared": [
+        "assetac",
+        "assetba",
+        "assetbc",
+        "assetce",
+        "assetdb",
+        "assetdd"
+      ],
+      "group": "g3",
+      "index": 5,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetae",
+      "assetdb",
+      "assetee",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetae",
+      "assetfc",
+      "assetfd"
+    ],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-06",
+      "declared": [
+        "assetad",
+        "assetae",
+        "assetdb",
+        "assetee",
+        "assetfa",
+        "assetfb"
+      ],
+      "group": "g5",
+      "index": 6,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetae",
+      "assetba",
+      "assetdd",
+      "asseteb",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetae",
+      "assetdd",
+      "assetff"
+    ],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-07",
+      "declared": [
+        "assetae",
+        "assetba",
+        "assetdd",
+        "asseteb",
+        "assetfb",
+        "assetfd"
+      ],
+      "group": "g5",
+      "index": 7,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetbe",
+      "asseted",
+      "assetfb",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetac",
+      "assetad",
+      "assetfe"
+    ],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-08",
+      "declared": [
+        "assetaa",
+        "assetae",
+        "assetbe",
+        "asseted",
+        "assetfb",
+        "assetfe"
+      ],
+      "group": "g0",
+      "index": 8,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetbd",
+      "assetbe",
+      "assetca",
+      "assetdf"
+    ],
+    "seeded": [
+      "assetaa",
+      "assetad",
+      "assetbd"
+    ],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-09",
+      "declared": [
+        "assetab",
+        "assetaf",
+        "assetbd",
+        "assetbe",
+        "assetca",
+        "assetdf"
+      ],
+      "group": "g0",
+      "index": 9,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetae",
+      "assetbf",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "asseteb"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-10",
+      "declared": [
+        "assetad",
+        "assetae",
+        "assetbf",
+        "assetda",
+        "assetdb",
+        "asseteb"
+      ],
+      "group": "g3",
+      "index": 10,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbd",
+      "assetbe",
+      "assetcd",
+      "assetdb",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetfb",
+      "assetfd",
+      "assetff"
+    ],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-11",
+      "declared": [
+        "assetbd",
+        "assetbe",
+        "assetcd",
+        "assetdb",
+        "assetfb",
+        "assetfc"
+      ],
+      "group": "g5",
+      "index": 11,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetdd",
+      "assetef",
+      "assetfd",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetab",
+      "assetfd",
+      "assetfe"
+    ],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-12",
+      "declared": [
+        "assetaa",
+        "assetab",
+        "assetdd",
+        "assetef",
+        "assetfd",
+        "assetfe"
+      ],
+      "group": "g0",
+      "index": 12,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbc",
+      "assetcd",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "asseteb",
+      "assetef"
+    ],
+    "seeded": [
+      "assetcd",
+      "assetda",
+      "assetde"
+    ],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-13",
+      "declared": [
+        "assetbc",
+        "assetcd",
+        "assetdc",
+        "assetdd",
+        "asseteb",
+        "assetef"
+      ],
+      "group": "g3",
+      "index": 13,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetcd",
+      "assetcf",
+      "assetea",
+      "assetee",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetcd",
+      "assetcf",
+      "assetfc"
+    ],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-14",
+      "declared": [
+        "assetcd",
+        "assetcf",
+        "assetea",
+        "assetee",
+        "assetfc",
+        "assetfd"
+      ],
+      "group": "g5",
+      "index": 14,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetda",
+      "assetdc",
+      "asseted",
+      "assetfc"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-15",
+      "declared": [
+        "assetaa",
+        "assetac",
+        "assetda",
+        "assetdc",
+        "asseted",
+        "assetfc"
+      ],
+      "group": "g0",
+      "index": 15,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetbb",
+      "assetbd",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetda",
+      "assetdb",
+      "assetdf"
+    ],
+    "sequence": "document-evaluation-73911",
+    "view": {
+      "case": "document-evaluation-73911-16",
+      "declared": [
+        "assetad",
+        "assetbb",
+        "assetbd",
+        "assetda",
+        "assetdb",
+        "assetfe"
+      ],
+      "group": "g3",
+      "index": 16,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetcc",
+      "assetcd",
+      "assetda",
+      "asseted",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetda",
+      "assetfa",
+      "assetfb"
+    ],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-01",
+      "declared": [
+        "assetcc",
+        "assetcd",
+        "assetda",
+        "asseted",
+        "assetfb",
+        "assetfd"
+      ],
+      "group": "g5",
+      "index": 1,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbd",
+      "assetcc",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetec",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetda",
+      "assetde",
+      "assetdf"
+    ],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-02",
+      "declared": [
+        "assetbd",
+        "assetcc",
+        "assetda",
+        "assetde",
+        "assetec",
+        "assetfe"
+      ],
+      "group": "g3",
+      "index": 2,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetaf",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetea",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetcb",
+      "assetce",
+      "assetea"
+    ],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-03",
+      "declared": [
+        "assetab",
+        "assetaf",
+        "assetca",
+        "assetce",
+        "assetea",
+        "assetfe"
+      ],
+      "group": "g2",
+      "index": 3,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetbc",
+      "assetbe",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetea",
+      "asseteb"
+    ],
+    "seeded": [
+      "assetdb",
+      "assetdc",
+      "assetdf"
+    ],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-04",
+      "declared": [
+        "assetbc",
+        "assetbe",
+        "assetdb",
+        "assetdc",
+        "assetea",
+        "asseteb"
+      ],
+      "group": "g3",
+      "index": 4,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetcb",
+      "assetcc",
+      "assetdc",
+      "assetec"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-05",
+      "declared": [
+        "assetab",
+        "assetad",
+        "assetcb",
+        "assetcc",
+        "assetdc",
+        "assetec"
+      ],
+      "group": "g0",
+      "index": 5,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetae",
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetfc",
+      "assetfd",
+      "assetff"
+    ],
+    "seeded": [
+      "assetae",
+      "assetfd",
+      "assetff"
+    ],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-06",
+      "declared": [
+        "assetae",
+        "assetdb",
+        "assetdf",
+        "assetfc",
+        "assetfd",
+        "assetff"
+      ],
+      "group": "g3",
+      "index": 6,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetad",
+      "assetbc",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetda",
+      "assetea"
+    ],
+    "seeded": [
+      "assetbc",
+      "assetcc",
+      "assetcf"
+    ],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-07",
+      "declared": [
+        "assetad",
+        "assetbc",
+        "assetca",
+        "assetcb",
+        "assetda",
+        "assetea"
+      ],
+      "group": "g2",
+      "index": 7,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetab",
+      "assetba",
+      "assetdc",
+      "asseted",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetab",
+      "assetfb",
+      "assetfd"
+    ],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-08",
+      "declared": [
+        "assetab",
+        "assetba",
+        "assetdc",
+        "asseted",
+        "assetfa",
+        "assetfc"
+      ],
+      "group": "g5",
+      "index": 8,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetcd",
+      "assetde",
+      "assetdf",
+      "assetfa"
+    ],
+    "seeded": [
+      "assetab",
+      "assetaf",
+      "assetfa"
+    ],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-09",
+      "declared": [
+        "assetad",
+        "assetaf",
+        "assetcd",
+        "assetde",
+        "assetdf",
+        "assetfa"
+      ],
+      "group": "g0",
+      "index": 9,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetcf",
+      "assetdb",
+      "assetec",
+      "assetee",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-10",
+      "declared": [
+        "assetcf",
+        "assetdb",
+        "assetec",
+        "assetee",
+        "assetfc",
+        "assetff"
+      ],
+      "group": "g5",
+      "index": 10,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetba",
+      "assetcb",
+      "assetec",
+      "assetff"
+    ],
+    "seeded": [
+      "assetac",
+      "assetae",
+      "assetaf"
+    ],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-11",
+      "declared": [
+        "assetac",
+        "assetaf",
+        "assetba",
+        "assetcb",
+        "assetec",
+        "assetff"
+      ],
+      "group": "g0",
+      "index": 11,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetaf",
+      "assetbb",
+      "assetda",
+      "assetfa",
+      "assetfb",
+      "assetfc",
+      "assetfd",
+      "assetfe",
+      "assetff"
+    ],
+    "seeded": [
+      "assetda",
+      "assetfa",
+      "assetfc"
+    ],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-12",
+      "declared": [
+        "assetac",
+        "assetaf",
+        "assetbb",
+        "assetda",
+        "assetfa",
+        "assetfb"
+      ],
+      "group": "g5",
+      "index": 12,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetba",
+      "assetbb",
+      "assetbc",
+      "assetbd",
+      "assetbe",
+      "assetbf",
+      "assetda",
+      "assetdc",
+      "asseteb",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetbc",
+      "assetbe",
+      "assetdc"
+    ],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-13",
+      "declared": [
+        "assetba",
+        "assetbf",
+        "assetda",
+        "assetdc",
+        "asseteb",
+        "assetfe"
+      ],
+      "group": "g1",
+      "index": 13,
+      "route": "policy",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetda",
+      "assetdb",
+      "assetdc",
+      "assetdd",
+      "assetde",
+      "assetdf",
+      "assetea",
+      "assetfa",
+      "assetfb",
+      "assetff"
+    ],
+    "seeded": [
+      "assetdb",
+      "assetdc",
+      "assetff"
+    ],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-14",
+      "declared": [
+        "assetdc",
+        "assetde",
+        "assetea",
+        "assetfa",
+        "assetfb",
+        "assetff"
+      ],
+      "group": "g3",
+      "index": 14,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetaa",
+      "assetab",
+      "assetac",
+      "assetad",
+      "assetae",
+      "assetaf",
+      "assetca",
+      "assetde",
+      "assetdf",
+      "assetfe"
+    ],
+    "seeded": [],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-15",
+      "declared": [
+        "assetab",
+        "assetac",
+        "assetca",
+        "assetde",
+        "assetdf",
+        "assetfe"
+      ],
+      "group": "g0",
+      "index": 15,
+      "route": "corpus",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "assetac",
+      "assetad",
+      "assetca",
+      "assetcb",
+      "assetcc",
+      "assetcd",
+      "assetce",
+      "assetcf",
+      "assetfd",
+      "assetfe"
+    ],
+    "seeded": [
+      "assetac",
+      "assetad",
+      "assetfe"
+    ],
+    "sequence": "document-evaluation-73912",
+    "view": {
+      "case": "document-evaluation-73912-16",
+      "declared": [
+        "assetac",
+        "assetad",
+        "assetca",
+        "assetcb",
+        "assetfd",
+        "assetfe"
+      ],
+      "group": "g2",
+      "index": 16,
+      "route": "contract",
+      "subject": "document"
+    },
+    "window": null
+  },
+  {
+    "affected": [
+      "ruleac",
+      "ruleba",
+      "rulebb",
+      "rulebc",
+      "ruleca",
+      "rulecb",
+      "rulefb"
+    ],
+    "seeded": [
+      "rulebb",
+      "rulebc",
+      "rulefb"
+    ],
+    "sequence": "monitoring-evaluation-may",
+    "view": {
+      "case": "monitoring-evaluation-may-01",
+      "declared": [
+        "ruleac",
+        "rulebb",
+        "rulebc",
+        "ruleca",
+        "rulecb",
+        "rulefb"
+      ],
+      "group": "g1",
+      "index": 1,
+      "route": "contract",
+      "subject": "monitoring"
+    },
+    "window": "may"
+  },
+  {
+    "affected": [
+      "rulebb",
+      "ruleca",
+      "rulecb",
+      "rulecc",
+      "ruleda",
+      "ruledc",
+      "ruleeb"
+    ],
+    "seeded": [
+      "rulecb",
+      "rulecc",
+      "ruledc"
+    ],
+    "sequence": "monitoring-evaluation-may",
+    "view": {
+      "case": "monitoring-evaluation-may-02",
+      "declared": [
+        "rulebb",
+        "ruleca",
+        "rulecb",
+        "ruleda",
+        "ruledc",
+        "ruleeb"
+      ],
+      "group": "g2",
+      "index": 2,
+      "route": "corpus",
+      "subject": "monitoring"
+    },
+    "window": "may"
+  },
+  {
+    "affected": [
+      "ruleba",
+      "rulebb",
+      "ruleca",
+      "rulecb",
+      "rulecc",
+      "ruleeb",
+      "ruleec"
+    ],
+    "seeded": [
+      "ruleba",
+      "rulecc",
+      "ruleec"
+    ],
+    "sequence": "monitoring-evaluation-may",
+    "view": {
+      "case": "monitoring-evaluation-may-03",
+      "declared": [
+        "ruleba",
+        "rulebb",
+        "rulecb",
+        "rulecc",
+        "ruleeb",
+        "ruleec"
+      ],
+      "group": "g2",
+      "index": 3,
+      "route": "corpus",
+      "subject": "monitoring"
+    },
+    "window": "may"
+  },
+  {
+    "affected": [
+      "rulebc",
+      "rulecb",
+      "ruleea",
+      "ruleeb",
+      "rulefa",
+      "rulefb",
+      "rulefc"
+    ],
+    "seeded": [
+      "rulecb",
+      "ruleeb",
+      "rulefc"
+    ],
+    "sequence": "monitoring-evaluation-may",
+    "view": {
+      "case": "monitoring-evaluation-may-04",
+      "declared": [
+        "rulebc",
+        "rulecb",
+        "ruleea",
+        "ruleeb",
+        "rulefb",
+        "rulefc"
+      ],
+      "group": "g5",
+      "index": 4,
+      "route": "contract",
+      "subject": "monitoring"
+    },
+    "window": "may"
+  },
+  {
+    "affected": [
+      "ruleab",
+      "rulebb",
+      "ruleca",
+      "ruleea",
+      "rulefa",
+      "rulefb",
+      "rulefc"
+    ],
+    "seeded": [],
+    "sequence": "monitoring-evaluation-may",
+    "view": {
+      "case": "monitoring-evaluation-may-05",
+      "declared": [
+        "ruleab",
+        "rulebb",
+        "ruleca",
+        "ruleea",
+        "rulefb",
+        "rulefc"
+      ],
+      "group": "g5",
+      "index": 5,
+      "route": "contract",
+      "subject": "monitoring"
+    },
+    "window": "may"
+  },
+  {
+    "affected": [
+      "ruleac",
+      "ruleba",
+      "ruleca",
+      "rulecb",
+      "rulecc",
+      "ruledc",
+      "ruleea"
+    ],
+    "seeded": [
+      "ruleba",
+      "rulecc",
+      "ruledc"
+    ],
+    "sequence": "monitoring-evaluation-may",
+    "view": {
+      "case": "monitoring-evaluation-may-06",
+      "declared": [
+        "ruleac",
+        "ruleba",
+        "ruleca",
+        "rulecb",
+        "ruledc",
+        "ruleea"
+      ],
+      "group": "g2",
+      "index": 6,
+      "route": "corpus",
+      "subject": "monitoring"
+    },
+    "window": "may"
+  },
+  {
+    "affected": [
+      "ruleaa",
+      "rulebb",
+      "rulebc",
+      "ruleda",
+      "ruleea",
+      "ruleeb",
+      "ruleec"
+    ],
+    "seeded": [
+      "ruleda",
+      "ruleeb",
+      "ruleec"
+    ],
+    "sequence": "monitoring-evaluation-may",
+    "view": {
+      "case": "monitoring-evaluation-may-07",
+      "declared": [
+        "ruleaa",
+        "rulebb",
+        "rulebc",
+        "ruleda",
+        "ruleeb",
+        "ruleec"
+      ],
+      "group": "g4",
+      "index": 7,
+      "route": "policy",
+      "subject": "monitoring"
+    },
+    "window": "may"
+  },
+  {
+    "affected": [
+      "ruleaa",
+      "ruleca",
+      "rulecc",
+      "ruledc",
+      "ruleea",
+      "ruleeb",
+      "ruleec"
+    ],
+    "seeded": [
+      "rulecc",
+      "ruleea",
+      "ruleeb"
+    ],
+    "sequence": "monitoring-evaluation-may",
+    "view": {
+      "case": "monitoring-evaluation-may-08",
+      "declared": [
+        "ruleaa",
+        "ruleca",
+        "rulecc",
+        "ruledc",
+        "ruleeb",
+        "ruleec"
+      ],
+      "group": "g4",
+      "index": 8,
+      "route": "policy",
+      "subject": "monitoring"
+    },
+    "window": "may"
+  },
+  {
+    "affected": [
+      "ruleab",
+      "ruleac",
+      "rulebb",
+      "rulecb",
+      "ruleea",
+      "ruleeb",
+      "ruleec"
+    ],
+    "seeded": [
+      "rulebb",
+      "rulecb",
+      "ruleeb"
+    ],
+    "sequence": "monitoring-evaluation-may",
+    "view": {
+      "case": "monitoring-evaluation-may-09",
+      "declared": [
+        "ruleab",
+        "ruleac",
+        "rulebb",
+        "rulecb",
+        "ruleea",
+        "ruleec"
+      ],
+      "group": "g4",
+      "index": 9,
+      "route": "policy",
+      "subject": "monitoring"
+    },
+    "window": "may"
+  },
+  {
+    "affected": [
+      "rulebc",
+      "rulecc",
+      "ruledb",
+      "ruleec",
+      "rulefa",
+      "rulefb",
+      "rulefc"
+    ],
+    "seeded": [],
+    "sequence": "monitoring-evaluation-may",
+    "view": {
+      "case": "monitoring-evaluation-may-10",
+      "declared": [
+        "rulebc",
+        "rulecc",
+        "ruledb",
+        "ruleec",
+        "rulefb",
+        "rulefc"
+      ],
+      "group": "g5",
+      "index": 10,
+      "route": "contract",
+      "subject": "monitoring"
+    },
+    "window": "may"
+  },
+  {
+    "affected": [
+      "ruleca",
+      "rulecb",
+      "rulecc",
+      "ruledb",
+      "ruleeb",
+      "ruleec",
+      "rulefb"
+    ],
+    "seeded": [
+      "ruleca",
+      "rulecb",
+      "ruledb"
+    ],
+    "sequence": "monitoring-evaluation-may",
+    "view": {
+      "case": "monitoring-evaluation-may-11",
+      "declared": [
+        "ruleca",
+        "rulecc",
+        "ruledb",
+        "ruleeb",
+        "ruleec",
+        "rulefb"
+      ],
+      "group": "g2",
+      "index": 11,
+      "route": "corpus",
+      "subject": "monitoring"
+    },
+    "window": "may"
+  },
+  {
+    "affected": [
+      "ruleaa",
+      "rulebb",
+      "ruleca",
+      "ruledb",
+      "ruleea",
+      "ruleeb",
+      "ruleec"
+    ],
+    "seeded": [
+      "ruleaa",
+      "rulebb",
+      "ruleeb"
+    ],
+    "sequence": "monitoring-evaluation-may",
+    "view": {
+      "case": "monitoring-evaluation-may-12",
+      "declared": [
+        "ruleaa",
+        "rulebb",
+        "ruleca",
+        "ruledb",
+        "ruleea",
+        "ruleeb"
+      ],
+      "group": "g4",
+      "index": 12,
+      "route": "policy",
+      "subject": "monitoring"
+    },
+    "window": "may"
+  },
+  {
+    "affected": [
+      "ruleab",
+      "ruleda",
+      "ruledb",
+      "ruledc",
+      "ruleea",
+      "ruleeb",
+      "ruleec"
+    ],
+    "seeded": [
+      "ruleab",
+      "ruleeb",
+      "ruleec"
+    ],
+    "sequence": "monitoring-evaluation-june",
+    "view": {
+      "case": "monitoring-evaluation-june-01",
+      "declared": [
+        "ruleab",
+        "ruleda",
+        "ruledb",
+        "ruledc",
+        "ruleeb",
+        "ruleec"
+      ],
+      "group": "g4",
+      "index": 1,
+      "route": "corpus",
+      "subject": "monitoring"
+    },
+    "window": "june"
+  },
+  {
+    "affected": [
+      "ruleab",
+      "ruleca",
+      "rulecb",
+      "rulecc",
+      "ruledb",
+      "ruleec",
+      "rulefb"
+    ],
+    "seeded": [
+      "ruleab",
+      "ruleca",
+      "rulecc"
+    ],
+    "sequence": "monitoring-evaluation-june",
+    "view": {
+      "case": "monitoring-evaluation-june-02",
+      "declared": [
+        "ruleab",
+        "rulecb",
+        "rulecc",
+        "ruledb",
+        "ruleec",
+        "rulefb"
+      ],
+      "group": "g2",
+      "index": 2,
+      "route": "contract",
+      "subject": "monitoring"
+    },
+    "window": "june"
+  },
+  {
+    "affected": [
+      "ruleba",
+      "rulebc",
+      "ruleca",
+      "rulecb",
+      "rulecc",
+      "ruleda",
+      "ruledb"
+    ],
+    "seeded": [
+      "rulebc",
+      "ruleca",
+      "rulecc"
+    ],
+    "sequence": "monitoring-evaluation-june",
+    "view": {
+      "case": "monitoring-evaluation-june-03",
+      "declared": [
+        "ruleba",
+        "rulebc",
+        "ruleca",
+        "rulecb",
+        "ruleda",
+        "ruledb"
+      ],
+      "group": "g2",
+      "index": 3,
+      "route": "corpus",
+      "subject": "monitoring"
+    },
+    "window": "june"
+  },
+  {
+    "affected": [
+      "rulebc",
+      "ruleca",
+      "ruledb",
+      "ruleec",
+      "rulefa",
+      "rulefb",
+      "rulefc"
+    ],
+    "seeded": [
+      "ruledb",
+      "ruleec",
+      "rulefc"
+    ],
+    "sequence": "monitoring-evaluation-june",
+    "view": {
+      "case": "monitoring-evaluation-june-04",
+      "declared": [
+        "rulebc",
+        "ruleca",
+        "ruledb",
+        "ruleec",
+        "rulefa",
+        "rulefb"
+      ],
+      "group": "g5",
+      "index": 4,
+      "route": "policy",
+      "subject": "monitoring"
+    },
+    "window": "june"
+  },
+  {
+    "affected": [
+      "ruleab",
+      "ruleca",
+      "rulecc",
+      "ruleea",
+      "rulefa",
+      "rulefb",
+      "rulefc"
+    ],
+    "seeded": [],
+    "sequence": "monitoring-evaluation-june",
+    "view": {
+      "case": "monitoring-evaluation-june-05",
+      "declared": [
+        "ruleab",
+        "ruleca",
+        "rulecc",
+        "ruleea",
+        "rulefa",
+        "rulefc"
+      ],
+      "group": "g5",
+      "index": 5,
+      "route": "policy",
+      "subject": "monitoring"
+    },
+    "window": "june"
+  },
+  {
+    "affected": [
+      "ruleaa",
+      "ruleca",
+      "ruleea",
+      "ruleeb",
+      "rulefa",
+      "rulefb",
+      "rulefc"
+    ],
+    "seeded": [
+      "ruleea",
+      "ruleeb",
+      "rulefb"
+    ],
+    "sequence": "monitoring-evaluation-june",
+    "view": {
+      "case": "monitoring-evaluation-june-06",
+      "declared": [
+        "ruleaa",
+        "ruleca",
+        "ruleea",
+        "ruleeb",
+        "rulefb",
+        "rulefc"
+      ],
+      "group": "g5",
+      "index": 6,
+      "route": "policy",
+      "subject": "monitoring"
+    },
+    "window": "june"
+  },
+  {
+    "affected": [
+      "ruleba",
+      "rulebc",
+      "ruleca",
+      "rulecb",
+      "rulecc",
+      "ruleea",
+      "rulefc"
+    ],
+    "seeded": [
+      "ruleba",
+      "rulebc",
+      "ruleca"
+    ],
+    "sequence": "monitoring-evaluation-june",
+    "view": {
+      "case": "monitoring-evaluation-june-07",
+      "declared": [
+        "ruleba",
+        "rulebc",
+        "ruleca",
+        "rulecc",
+        "ruleea",
+        "rulefc"
+      ],
+      "group": "g2",
+      "index": 7,
+      "route": "corpus",
+      "subject": "monitoring"
+    },
+    "window": "june"
+  },
+  {
+    "affected": [
+      "ruleaa",
+      "ruleba",
+      "rulebb",
+      "rulebc",
+      "ruledb",
+      "ruledc",
+      "ruleec"
+    ],
+    "seeded": [
+      "rulebc",
+      "ruledb",
+      "ruledc"
+    ],
+    "sequence": "monitoring-evaluation-june",
+    "view": {
+      "case": "monitoring-evaluation-june-08",
+      "declared": [
+        "ruleaa",
+        "ruleba",
+        "rulebb",
+        "ruledb",
+        "ruledc",
+        "ruleec"
+      ],
+      "group": "g1",
+      "index": 8,
+      "route": "contract",
+      "subject": "monitoring"
+    },
+    "window": "june"
+  },
+  {
+    "affected": [
+      "rulecc",
+      "ruleda",
+      "ruledc",
+      "ruleea",
+      "ruleeb",
+      "ruleec",
+      "rulefc"
+    ],
+    "seeded": [
+      "ruleda",
+      "ruleea",
+      "ruleeb"
+    ],
+    "sequence": "monitoring-evaluation-june",
+    "view": {
+      "case": "monitoring-evaluation-june-09",
+      "declared": [
+        "rulecc",
+        "ruleda",
+        "ruledc",
+        "ruleea",
+        "ruleeb",
+        "rulefc"
+      ],
+      "group": "g4",
+      "index": 9,
+      "route": "corpus",
+      "subject": "monitoring"
+    },
+    "window": "june"
+  },
+  {
+    "affected": [
+      "ruleab",
+      "ruleba",
+      "rulebb",
+      "rulebc",
+      "ruleca",
+      "rulecc",
+      "rulefb"
+    ],
+    "seeded": [],
+    "sequence": "monitoring-evaluation-june",
+    "view": {
+      "case": "monitoring-evaluation-june-10",
+      "declared": [
+        "ruleab",
+        "rulebb",
+        "rulebc",
+        "ruleca",
+        "rulecc",
+        "rulefb"
+      ],
+      "group": "g1",
+      "index": 10,
+      "route": "contract",
+      "subject": "monitoring"
+    },
+    "window": "june"
+  },
+  {
+    "affected": [
+      "ruleaa",
+      "ruleac",
+      "ruleca",
+      "rulecc",
+      "ruleea",
+      "ruleeb",
+      "ruleec"
+    ],
+    "seeded": [
+      "ruleac",
+      "ruleca",
+      "ruleea"
+    ],
+    "sequence": "monitoring-evaluation-june",
+    "view": {
+      "case": "monitoring-evaluation-june-11",
+      "declared": [
+        "ruleaa",
+        "ruleac",
+        "ruleca",
+        "rulecc",
+        "ruleea",
+        "ruleec"
+      ],
+      "group": "g4",
+      "index": 11,
+      "route": "policy",
+      "subject": "monitoring"
+    },
+    "window": "june"
+  },
+  {
+    "affected": [
+      "ruleaa",
+      "ruleab",
+      "ruleac",
+      "rulecc",
+      "ruledc",
+      "ruleec",
+      "rulefb"
+    ],
+    "seeded": [
+      "ruleaa",
+      "ruleac",
+      "rulecc"
+    ],
+    "sequence": "monitoring-evaluation-june",
+    "view": {
+      "case": "monitoring-evaluation-june-12",
+      "declared": [
+        "ruleaa",
+        "ruleab",
+        "rulecc",
+        "ruledc",
+        "ruleec",
+        "rulefb"
+      ],
+      "group": "g0",
+      "index": 12,
+      "route": "contract",
+      "subject": "monitoring"
+    },
+    "window": "june"
+  },
+  {
+    "affected": [
+      "rulebb",
+      "ruleca",
+      "rulecc",
+      "ruledb",
+      "rulefa",
+      "rulefb",
+      "rulefc"
+    ],
+    "seeded": [
+      "rulebb",
+      "rulecc",
+      "rulefa"
+    ],
+    "sequence": "monitoring-evaluation-july",
+    "view": {
+      "case": "monitoring-evaluation-july-01",
+      "declared": [
+        "rulebb",
+        "ruleca",
+        "rulecc",
+        "ruledb",
+        "rulefa",
+        "rulefb"
+      ],
+      "group": "g5",
+      "index": 1,
+      "route": "contract",
+      "subject": "monitoring"
+    },
+    "window": "july"
+  },
+  {
+    "affected": [
+      "rulebb",
+      "ruleca",
+      "rulecb",
+      "rulecc",
+      "ruleda",
+      "ruledc",
+      "ruleeb"
+    ],
+    "seeded": [
+      "rulecc",
+      "ruledc",
+      "ruleeb"
+    ],
+    "sequence": "monitoring-evaluation-july",
+    "view": {
+      "case": "monitoring-evaluation-july-02",
+      "declared": [
+        "rulebb",
+        "rulecb",
+        "rulecc",
+        "ruleda",
+        "ruledc",
+        "ruleeb"
+      ],
+      "group": "g2",
+      "index": 2,
+      "route": "policy",
+      "subject": "monitoring"
+    },
+    "window": "july"
+  },
+  {
+    "affected": [
+      "ruleaa",
+      "rulebc",
+      "ruledc",
+      "ruleea",
+      "ruleeb",
+      "ruleec",
+      "rulefc"
+    ],
+    "seeded": [
+      "ruleaa",
+      "ruleeb",
+      "rulefc"
+    ],
+    "sequence": "monitoring-evaluation-july",
+    "view": {
+      "case": "monitoring-evaluation-july-03",
+      "declared": [
+        "ruleaa",
+        "rulebc",
+        "ruledc",
+        "ruleeb",
+        "ruleec",
+        "rulefc"
+      ],
+      "group": "g4",
+      "index": 3,
+      "route": "policy",
+      "subject": "monitoring"
+    },
+    "window": "july"
+  },
+  {
+    "affected": [
+      "ruleaa",
+      "ruleab",
+      "ruleac",
+      "rulecb",
+      "rulecc",
+      "ruledb",
+      "rulefa"
+    ],
+    "seeded": [
+      "ruleab",
+      "ruleac",
+      "rulecb"
+    ],
+    "sequence": "monitoring-evaluation-july",
+    "view": {
+      "case": "monitoring-evaluation-july-04",
+      "declared": [
+        "ruleaa",
+        "ruleac",
+        "rulecb",
+        "rulecc",
+        "ruledb",
+        "rulefa"
+      ],
+      "group": "g0",
+      "index": 4,
+      "route": "corpus",
+      "subject": "monitoring"
+    },
+    "window": "july"
+  },
+  {
+    "affected": [
+      "ruleaa",
+      "ruleab",
+      "rulebb",
+      "rulebc",
+      "rulefa",
+      "rulefb",
+      "rulefc"
+    ],
+    "seeded": [],
+    "sequence": "monitoring-evaluation-july",
+    "view": {
+      "case": "monitoring-evaluation-july-05",
+      "declared": [
+        "ruleaa",
+        "ruleab",
+        "rulebb",
+        "rulebc",
+        "rulefa",
+        "rulefb"
+      ],
+      "group": "g5",
+      "index": 5,
+      "route": "contract",
+      "subject": "monitoring"
+    },
+    "window": "july"
+  },
+  {
+    "affected": [
+      "ruleaa",
+      "ruleab",
+      "ruleac",
+      "ruleca",
+      "ruleda",
+      "ruledb",
+      "rulefb"
+    ],
+    "seeded": [
+      "ruleab",
+      "ruleda",
+      "ruledb"
+    ],
+    "sequence": "monitoring-evaluation-july",
+    "view": {
+      "case": "monitoring-evaluation-july-06",
+      "declared": [
+        "ruleaa",
+        "ruleac",
+        "ruleca",
+        "ruleda",
+        "ruledb",
+        "rulefb"
+      ],
+      "group": "g0",
+      "index": 6,
+      "route": "contract",
+      "subject": "monitoring"
+    },
+    "window": "july"
+  },
+  {
+    "affected": [
+      "ruleab",
+      "ruleac",
+      "ruleca",
+      "rulecb",
+      "rulecc",
+      "ruleeb",
+      "ruleec"
+    ],
+    "seeded": [
+      "ruleca",
+      "rulecb",
+      "rulecc"
+    ],
+    "sequence": "monitoring-evaluation-july",
+    "view": {
+      "case": "monitoring-evaluation-july-07",
+      "declared": [
+        "ruleab",
+        "ruleac",
+        "ruleca",
+        "rulecb",
+        "ruleeb",
+        "ruleec"
+      ],
+      "group": "g2",
+      "index": 7,
+      "route": "policy",
+      "subject": "monitoring"
+    },
+    "window": "july"
+  },
+  {
+    "affected": [
+      "rulecc",
+      "ruleda",
+      "ruledc",
+      "ruleea",
+      "rulefa",
+      "rulefb",
+      "rulefc"
+    ],
+    "seeded": [
+      "rulecc",
+      "ruleea",
+      "rulefa"
+    ],
+    "sequence": "monitoring-evaluation-july",
+    "view": {
+      "case": "monitoring-evaluation-july-08",
+      "declared": [
+        "rulecc",
+        "ruleda",
+        "ruledc",
+        "ruleea",
+        "rulefa",
+        "rulefb"
+      ],
+      "group": "g5",
+      "index": 8,
+      "route": "contract",
+      "subject": "monitoring"
+    },
+    "window": "july"
+  },
+  {
+    "affected": [
+      "ruleaa",
+      "ruleab",
+      "ruleac",
+      "ruleca",
+      "rulecb",
+      "ruleda",
+      "ruledc"
+    ],
+    "seeded": [
+      "ruleaa",
+      "ruleca",
+      "ruledc"
+    ],
+    "sequence": "monitoring-evaluation-july",
+    "view": {
+      "case": "monitoring-evaluation-july-09",
+      "declared": [
+        "ruleaa",
+        "ruleac",
+        "ruleca",
+        "rulecb",
+        "ruleda",
+        "ruledc"
+      ],
+      "group": "g0",
+      "index": 9,
+      "route": "corpus",
+      "subject": "monitoring"
+    },
+    "window": "july"
+  },
+  {
+    "affected": [
+      "ruleab",
+      "rulebb",
+      "ruleca",
+      "ruleda",
+      "ruledb",
+      "ruledc",
+      "ruleea"
+    ],
+    "seeded": [],
+    "sequence": "monitoring-evaluation-july",
+    "view": {
+      "case": "monitoring-evaluation-july-10",
+      "declared": [
+        "ruleab",
+        "rulebb",
+        "ruleca",
+        "ruleda",
+        "ruledc",
+        "ruleea"
+      ],
+      "group": "g3",
+      "index": 10,
+      "route": "corpus",
+      "subject": "monitoring"
+    },
+    "window": "july"
+  },
+  {
+    "affected": [
+      "ruleaa",
+      "ruleab",
+      "ruleac",
+      "rulebb",
+      "ruleca",
+      "ruleea",
+      "ruleec"
+    ],
+    "seeded": [
+      "ruleab",
+      "ruleac",
+      "ruleca"
+    ],
+    "sequence": "monitoring-evaluation-july",
+    "view": {
+      "case": "monitoring-evaluation-july-11",
+      "declared": [
+        "ruleab",
+        "ruleac",
+        "rulebb",
+        "ruleca",
+        "ruleea",
+        "ruleec"
+      ],
+      "group": "g0",
+      "index": 11,
+      "route": "policy",
+      "subject": "monitoring"
+    },
+    "window": "july"
+  },
+  {
+    "affected": [
+      "ruleaa",
+      "ruleab",
+      "ruleac",
+      "ruleba",
+      "ruleda",
+      "ruleec",
+      "rulefc"
+    ],
+    "seeded": [
+      "ruleab",
+      "ruleda",
+      "ruleec"
+    ],
+    "sequence": "monitoring-evaluation-july",
+    "view": {
+      "case": "monitoring-evaluation-july-12",
+      "declared": [
+        "ruleaa",
+        "ruleab",
+        "ruleba",
+        "ruleda",
+        "ruleec",
+        "rulefc"
+      ],
+      "group": "g0",
+      "index": 12,
+      "route": "corpus",
+      "subject": "monitoring"
+    },
+    "window": "july"
+  }
+]

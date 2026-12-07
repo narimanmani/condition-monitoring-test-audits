@@ -1,0 +1,11 @@
+{
+  "decisions": 24480,
+  "hashes": {
+    "commits.jsonl": "d0d3fce6734d5ff21a139f86005e4b5823aabf01ec4cc7b8981f6072211fefde",
+    "decisions.jsonl.gz": "f842446539258bac06a996416d3252388202a6ccc96ea192bbf45c2ea27e224d",
+    "manifest.json": "312c99b03d4e60aa2cada3c2f414bff52b6de06a8118050a910a6b2ae37331d1",
+    "oracles.jsonl": "5f39b69f9ea1412cd48733f723fc96dcd67973d8582fa62d35d5024eac3cf24a",
+    "overhead.json": "3fb61020ce3506226f1ff735fea9f7430004e83fa539c11bc4eaa7711ff665ef"
+  },
+  "unique_changes": 408
+}

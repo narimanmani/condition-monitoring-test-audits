@@ -1,0 +1,8 @@
+﻿Title: Vitamin C Fact Sheet for Consumers
+Source: ICSE synthetic overlay from NIH-style consumer facts.
+
+Vitamin C supports collagen formation, antioxidant activity, immune function, and iron absorption. The updated guidance clarifies that vitamin C does not prevent most infections, but can affect non-heme iron absorption and may interact with high-dose supplement use.
+
+Change scenario: tests covering immune claims, iron absorption, antioxidant claims, and high-dose supplement safety should be selected because the wording changes both expected answers and citation-relevant evidence.
+
+

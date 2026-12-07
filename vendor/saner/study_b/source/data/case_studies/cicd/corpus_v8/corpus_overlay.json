@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../corpus_v1",
+  "version_label": "cicd_corpus_v8",
+  "description": "Cycle 8 changes rollback observability and release-freeze behavior.",
+  "remove_documents": []
+}
+
+

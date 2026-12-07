@@ -1,0 +1,8 @@
+﻿Title: CDC Nutrition for Young People
+Source: ICSE synthetic overlay from public youth-nutrition guidance themes.
+
+Youth nutrition guidance emphasizes fruits, vegetables, whole grains, hydration, breakfast access, and school food environments. The updated snapshot adds equity-sensitive language around school programs, food access, and family context.
+
+Change scenario: tests covering youth nutrition, school meals, food access, and behavior recommendations should be selected because expected responses now include context and access constraints.
+
+

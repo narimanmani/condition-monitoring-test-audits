@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../corpus_v4",
+  "version_label": "microservice_corpus_v5",
+  "description": "Cycle 5 changes payment review outcomes and notification dispatch contracts.",
+  "remove_documents": []
+}
+
+

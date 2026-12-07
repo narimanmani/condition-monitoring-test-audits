@@ -1,0 +1,5 @@
+﻿Orders Service now handles PaymentReviewExpired as a hard failure. It emits ReservationReleaseRequested, OrderFailed, and CheckoutFailureNotified when the payment review window expires.
+
+The idempotency key remains valid for retry only when payment review has not expired. Tests covering order compensation, idempotency, inventory release, and notification behavior should be selected.
+
+

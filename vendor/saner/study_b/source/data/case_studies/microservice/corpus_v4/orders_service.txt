@@ -1,0 +1,7 @@
+﻿Orders Service owns cart checkout, order creation, cancellation, and order-state transitions. Checkout validates customer profile version before inventory reservation and payment authorization. A stale profile_version is rejected before any payment hold is created.
+
+The order lifecycle is Created, PaymentAuthorized, InventoryReserved, Fulfilled, Cancelled, PaymentReview, or Failed. Cancellation emits OrderCancelled and ReservationReleaseRequested so Inventory Service can release stock even when payment capture has not occurred.
+
+The retry window remains thirty minutes, but retries are accepted only when the Idempotency-Key, customer identifier, cart hash, profile_version, and total amount match the original request. The service records dependency-touch telemetry for user, inventory, payment, and notification APIs so impact analysis can map service changes to order-flow regression tests.
+
+

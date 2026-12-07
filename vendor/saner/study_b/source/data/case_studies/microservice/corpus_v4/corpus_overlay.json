@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../corpus_v3",
+  "version_label": "microservice_corpus_v4",
+  "description": "Cycle 4 changes user profile versioning and checkout validation.",
+  "remove_documents": []
+}
+
+

@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../corpus_v5",
+  "version_label": "microservice_corpus_v6",
+  "description": "Cycle 6 changes split-warehouse reservation and compensation behavior.",
+  "remove_documents": []
+}
+
+

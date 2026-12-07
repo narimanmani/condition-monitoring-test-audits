@@ -1,0 +1,3 @@
+# Technical corrections and execution history
+
+1. The first development preflight stopped during the first backend fingerprint, before any query execution or verdict. NumPy vocabulary indices required conversion from `int64` to JSON-native `int`. This serialization-only correction changes neither inputs nor predictions. The incomplete `development_preflight/` and its original freeze manifest (`frozen/manifest.pre_numpy_vocab_fix.json`) are retained. All inputs, fault masks, policies, and protocol parameters remain unchanged. The corrected code is refrozen before restarting development in a new directory.

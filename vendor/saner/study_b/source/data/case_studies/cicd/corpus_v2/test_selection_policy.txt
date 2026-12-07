@@ -1,0 +1,7 @@
+﻿Test Selection Policy defines which tests run for each change. The policy now runs affected integration tests for infrastructure-as-code changes and routes flaky tests to quarantine instead of skipping them silently.
+
+Risk labels are assigned from service criticality, failure history, customer impact, and recent drift exposure. High-risk tests are scheduled before low-risk tests when the CI budget is constrained, and recently impacted tests receive a temporary priority boost.
+
+The policy records selected tests, skipped tests, reasons, estimated runtime, candidate-reduction rate, and false-negative audits so later cycles can explain selection quality.
+
+

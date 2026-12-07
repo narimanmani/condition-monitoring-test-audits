@@ -1,0 +1,738 @@
+{
+  "archive": {
+    "archived_sha256": "d29dc222a389bf469bc662c61f406b17d8fc2da2723487cb9f97aadb271c49ab",
+    "exact_row_match": true,
+    "fresh_sha256": "d29dc222a389bf469bc662c61f406b17d8fc2da2723487cb9f97aadb271c49ab",
+    "rows": 276,
+    "validation": {
+      "all_selection_counts_exact": true,
+      "baseline_failures": 0,
+      "benign_failures": 0,
+      "cell_count": 108,
+      "heldout_cells": 54,
+      "unchanged_control_failures": 0,
+      "unrevealed_seeded_faults": 0
+    }
+  },
+  "case_example": {
+    "case": "monitoring-evaluation-may-01",
+    "ordinary": [
+      {
+        "action": "base",
+        "audit_execution_ns": 582900,
+        "audit_focus": 12,
+        "audit_items": [],
+        "audit_tests": 1,
+        "budget_ns": 21300775,
+        "case": "monitoring-evaluation-may-01",
+        "change": 1,
+        "charged_ns": 16958100,
+        "detected_defects": 3,
+        "detected_items": [
+          "rulebb",
+          "rulebc",
+          "rulefb"
+        ],
+        "history_seen": 0,
+        "method": "focused_audit",
+        "order": 0,
+        "overrun_ns": 0,
+        "phase": "evaluation",
+        "planned_audit": true,
+        "primary_defects": 3,
+        "primary_items": [
+          "rulebb",
+          "rulebc",
+          "rulefb"
+        ],
+        "primary_tests": 8,
+        "ranking_disagreement": 17,
+        "repeat": 0,
+        "revealed": 3,
+        "route": "contract",
+        "seeded": 3,
+        "sequence": "monitoring-evaluation-may",
+        "stage": "ordinary",
+        "stage_blocked": false,
+        "subject": "monitoring",
+        "window": "may"
+      },
+      {
+        "action": "base",
+        "audit_execution_ns": 0,
+        "audit_focus": 0,
+        "audit_items": [],
+        "audit_tests": 0,
+        "budget_ns": 21300775,
+        "case": "monitoring-evaluation-may-01",
+        "change": 1,
+        "charged_ns": 20725500,
+        "detected_defects": 3,
+        "detected_items": [
+          "rulebb",
+          "rulebc",
+          "rulefb"
+        ],
+        "history_seen": 0,
+        "method": "greedy_artifacts",
+        "order": 1,
+        "overrun_ns": 0,
+        "phase": "evaluation",
+        "planned_audit": false,
+        "primary_defects": 3,
+        "primary_items": [
+          "rulebb",
+          "rulebc",
+          "rulefb"
+        ],
+        "primary_tests": 18,
+        "ranking_disagreement": 0,
+        "repeat": 0,
+        "revealed": 3,
+        "route": "contract",
+        "seeded": 3,
+        "sequence": "monitoring-evaluation-may",
+        "stage": "ordinary",
+        "stage_blocked": false,
+        "subject": "monitoring",
+        "window": "may"
+      },
+      {
+        "action": "base",
+        "audit_execution_ns": 0,
+        "audit_focus": 0,
+        "audit_items": [],
+        "audit_tests": 0,
+        "budget_ns": 21300775,
+        "case": "monitoring-evaluation-may-01",
+        "change": 1,
+        "charged_ns": 20912100,
+        "detected_defects": 3,
+        "detected_items": [
+          "rulebb",
+          "rulebc",
+          "rulefb"
+        ],
+        "history_seen": 0,
+        "method": "selected_only",
+        "order": 2,
+        "overrun_ns": 0,
+        "phase": "evaluation",
+        "planned_audit": false,
+        "primary_defects": 3,
+        "primary_items": [
+          "rulebb",
+          "rulebc",
+          "rulefb"
+        ],
+        "primary_tests": 13,
+        "ranking_disagreement": 15,
+        "repeat": 0,
+        "revealed": 3,
+        "route": "contract",
+        "seeded": 3,
+        "sequence": "monitoring-evaluation-may",
+        "stage": "ordinary",
+        "stage_blocked": false,
+        "subject": "monitoring",
+        "window": "may"
+      },
+      {
+        "action": "base",
+        "audit_execution_ns": 0,
+        "audit_focus": 0,
+        "audit_items": [],
+        "audit_tests": 0,
+        "budget_ns": 21300775,
+        "case": "monitoring-evaluation-may-01",
+        "change": 1,
+        "charged_ns": 21101900,
+        "detected_defects": 3,
+        "detected_items": [
+          "rulebb",
+          "rulebc",
+          "rulefb"
+        ],
+        "history_seen": 0,
+        "method": "saner_scoring",
+        "order": 3,
+        "overrun_ns": 0,
+        "phase": "evaluation",
+        "planned_audit": false,
+        "primary_defects": 3,
+        "primary_items": [
+          "rulebb",
+          "rulebc",
+          "rulefb"
+        ],
+        "primary_tests": 13,
+        "ranking_disagreement": 0,
+        "repeat": 0,
+        "revealed": 3,
+        "route": "contract",
+        "seeded": 3,
+        "sequence": "monitoring-evaluation-may",
+        "stage": "ordinary",
+        "stage_blocked": false,
+        "subject": "monitoring",
+        "window": "may"
+      },
+      {
+        "action": "base",
+        "audit_execution_ns": 601900,
+        "audit_focus": 13,
+        "audit_items": [],
+        "audit_tests": 1,
+        "budget_ns": 21300775,
+        "case": "monitoring-evaluation-may-01",
+        "change": 1,
+        "charged_ns": 17233200,
+        "detected_defects": 3,
+        "detected_items": [
+          "rulebb",
+          "rulebc",
+          "rulefb"
+        ],
+        "history_seen": 0,
+        "method": "focused_stage",
+        "order": 4,
+        "overrun_ns": 0,
+        "phase": "evaluation",
+        "planned_audit": true,
+        "primary_defects": 3,
+        "primary_items": [
+          "rulebb",
+          "rulebc",
+          "rulefb"
+        ],
+        "primary_tests": 7,
+        "ranking_disagreement": 18,
+        "repeat": 0,
+        "revealed": 3,
+        "route": "contract",
+        "seeded": 3,
+        "sequence": "monitoring-evaluation-may",
+        "stage": "ordinary",
+        "stage_blocked": false,
+        "subject": "monitoring",
+        "window": "may"
+      },
+      {
+        "action": "base",
+        "audit_execution_ns": 615500,
+        "audit_focus": 12,
+        "audit_items": [],
+        "audit_tests": 1,
+        "budget_ns": 21300775,
+        "case": "monitoring-evaluation-may-01",
+        "change": 1,
+        "charged_ns": 16971800,
+        "detected_defects": 3,
+        "detected_items": [
+          "rulebb",
+          "rulebc",
+          "rulefb"
+        ],
+        "history_seen": 0,
+        "method": "uniform_audit",
+        "order": 5,
+        "overrun_ns": 0,
+        "phase": "evaluation",
+        "planned_audit": true,
+        "primary_defects": 3,
+        "primary_items": [
+          "rulebb",
+          "rulebc",
+          "rulefb"
+        ],
+        "primary_tests": 7,
+        "ranking_disagreement": 17,
+        "repeat": 0,
+        "revealed": 3,
+        "route": "contract",
+        "seeded": 3,
+        "sequence": "monitoring-evaluation-may",
+        "stage": "ordinary",
+        "stage_blocked": false,
+        "subject": "monitoring",
+        "window": "may"
+      },
+      {
+        "action": "base",
+        "audit_execution_ns": 0,
+        "audit_focus": 0,
+        "audit_items": [],
+        "audit_tests": 0,
+        "budget_ns": 21300775,
+        "case": "monitoring-evaluation-may-01",
+        "change": 1,
+        "charged_ns": 20756800,
+        "detected_defects": 3,
+        "detected_items": [
+          "rulebb",
+          "rulebc",
+          "rulefb"
+        ],
+        "history_seen": 0,
+        "method": "recent_failure",
+        "order": 6,
+        "overrun_ns": 0,
+        "phase": "evaluation",
+        "planned_audit": false,
+        "primary_defects": 3,
+        "primary_items": [
+          "rulebb",
+          "rulebc",
+          "rulefb"
+        ],
+        "primary_tests": 17,
+        "ranking_disagreement": 0,
+        "repeat": 0,
+        "revealed": 3,
+        "route": "contract",
+        "seeded": 3,
+        "sequence": "monitoring-evaluation-may",
+        "stage": "ordinary",
+        "stage_blocked": false,
+        "subject": "monitoring",
+        "window": "may"
+      }
+    ],
+    "row": {
+      "changed_failed": true,
+      "changed_observed": {
+        "alarms": [
+          "2020-05-23 01:11:14"
+        ],
+        "first_sample": "2020-05-23 01:10:54",
+        "normalized_sum": -14.084,
+        "rule": {
+          "dwell": 3,
+          "field": "DV_pressure",
+          "high": false,
+          "multiplier": 1.0,
+          "threshold": 8.756
+        },
+        "samples": 700
+      },
+      "expected": {
+        "alarms": [
+          "2020-05-23 01:11:14",
+          "2020-05-23 01:21:48",
+          "2020-05-23 01:36:40",
+          "2020-05-23 01:51:52",
+          "2020-05-23 02:06:44",
+          "2020-05-23 02:22:55",
+          "2020-05-23 02:37:57",
+          "2020-05-23 02:53:09"
+        ],
+        "normalized_sum": 6354.854,
+        "rule": {
+          "dwell": 3,
+          "field": "TP3",
+          "high": false,
+          "multiplier": 1.0,
+          "threshold": 8.756
+        },
+        "samples": 700
+      },
+      "healthy_observed": {
+        "alarms": [
+          "2020-05-23 01:11:14",
+          "2020-05-23 01:21:48",
+          "2020-05-23 01:36:40",
+          "2020-05-23 01:51:52",
+          "2020-05-23 02:06:44",
+          "2020-05-23 02:22:55",
+          "2020-05-23 02:37:57",
+          "2020-05-23 02:53:09"
+        ],
+        "first_sample": "2020-05-23 01:10:54",
+        "normalized_sum": 6354.854,
+        "rule": {
+          "dwell": 3,
+          "field": "TP3",
+          "high": false,
+          "multiplier": 1.0,
+          "threshold": 8.756
+        },
+        "samples": 700
+      },
+      "healthy_passed": true,
+      "item": "rulebb"
+    },
+    "test": "rulebb-1",
+    "window": "may"
+  },
+  "decision_records": 3990,
+  "experiment": "evaluation",
+  "monitoring": {
+    "blocks": {
+      "monitoring-evaluation-july": 0.0,
+      "monitoring-evaluation-june": -0.5,
+      "monitoring-evaluation-may": 0.0
+    },
+    "decision_pairs_win_tie_loss": [
+      0,
+      17,
+      1
+    ],
+    "difference_by_repeat": {
+      "0": 0,
+      "1": -1
+    },
+    "displaced_per_repeat": 0.5,
+    "left": "focused_audit",
+    "recovered_per_repeat": 0.0,
+    "right": "uniform_audit",
+    "stage": "checkpoint",
+    "subject": "monitoring"
+  },
+  "monitoring_ordinary": {
+    "blocks": {
+      "monitoring-evaluation-july": 2.0,
+      "monitoring-evaluation-june": 0.5,
+      "monitoring-evaluation-may": 0.0
+    },
+    "decision_pairs_win_tie_loss": [
+      7,
+      61,
+      4
+    ],
+    "difference_by_repeat": {
+      "0": 4,
+      "1": 1
+    },
+    "displaced_per_repeat": 2.0,
+    "left": "focused_audit",
+    "recovered_per_repeat": 4.5,
+    "right": "uniform_audit",
+    "stage": "ordinary",
+    "subject": "monitoring"
+  },
+  "oracle_coverage": {
+    "document": {
+      "changes": 192,
+      "revealed": 468,
+      "seeded": 468
+    },
+    "monitoring": {
+      "changes": 36,
+      "revealed": 87,
+      "seeded": 90
+    }
+  },
+  "ordinary": {
+    "blocks": {
+      "document-evaluation-73901": -1.5,
+      "document-evaluation-73902": 0.0,
+      "document-evaluation-73903": 3.5,
+      "document-evaluation-73904": 1.0,
+      "document-evaluation-73905": 2.0,
+      "document-evaluation-73906": 1.0,
+      "document-evaluation-73907": 2.0,
+      "document-evaluation-73908": -0.5,
+      "document-evaluation-73909": 0.5,
+      "document-evaluation-73910": 0.5,
+      "document-evaluation-73911": 0.0,
+      "document-evaluation-73912": 1.5
+    },
+    "decision_pairs_win_tie_loss": [
+      63,
+      276,
+      45
+    ],
+    "difference_by_repeat": {
+      "0": 20,
+      "1": 0
+    },
+    "displaced_per_repeat": 28.5,
+    "left": "focused_audit",
+    "recovered_per_repeat": 38.5,
+    "right": "uniform_audit",
+    "stage": "ordinary",
+    "subject": "document"
+  },
+  "practical_target": 1,
+  "primary": {
+    "blocks": {
+      "document-evaluation-73901": 0.5,
+      "document-evaluation-73902": 1.0,
+      "document-evaluation-73903": 0.5,
+      "document-evaluation-73904": 0.0,
+      "document-evaluation-73905": 1.0,
+      "document-evaluation-73906": 1.0,
+      "document-evaluation-73907": -0.5,
+      "document-evaluation-73908": -2.5,
+      "document-evaluation-73909": 0.5,
+      "document-evaluation-73910": 1.5,
+      "document-evaluation-73911": 0.5,
+      "document-evaluation-73912": -0.5
+    },
+    "bootstrap_95pct": [
+      -0.375,
+      0.75
+    ],
+    "decision_pairs_win_tie_loss": [
+      11,
+      80,
+      5
+    ],
+    "difference_by_repeat": {
+      "0": 5,
+      "1": 1
+    },
+    "displaced_per_repeat": 4.5,
+    "left": "focused_audit",
+    "mean_per_sequence": 0.25,
+    "recovered_per_repeat": 7.5,
+    "right": "uniform_audit",
+    "stage": "checkpoint",
+    "subject": "document"
+  },
+  "repetitions": 2,
+  "stage": {
+    "blocks": {
+      "document-evaluation-73901": 0.0,
+      "document-evaluation-73902": -0.5,
+      "document-evaluation-73903": -0.5,
+      "document-evaluation-73904": 0.5,
+      "document-evaluation-73905": -1.0,
+      "document-evaluation-73906": -0.5,
+      "document-evaluation-73907": 0.5,
+      "document-evaluation-73908": 0.5,
+      "document-evaluation-73909": -1.0,
+      "document-evaluation-73910": 0.0,
+      "document-evaluation-73911": 0.5,
+      "document-evaluation-73912": 0.0
+    },
+    "decision_pairs_win_tie_loss": [
+      7,
+      79,
+      10
+    ],
+    "difference_by_repeat": {
+      "0": -4,
+      "1": 1
+    },
+    "displaced_per_repeat": 6.0,
+    "left": "focused_stage",
+    "recovered_per_repeat": 4.5,
+    "right": "focused_audit",
+    "stage": "checkpoint",
+    "subject": "document"
+  },
+  "tables": [
+    {
+      "alternative_runs": 0.0,
+      "audit_failure_detections": 0.0,
+      "audits_evaluated": 0.0,
+      "checkpoint_defects": 137.0,
+      "mean_audit_ms_per_change": 0.0,
+      "median_ms": 14.58945,
+      "method": "saner_scoring",
+      "overruns": 37.0,
+      "rankings_disagreed": 0.0,
+      "stage_blocks": 0.0,
+      "subject": "document",
+      "trajectory_defects": 452.0,
+      "trajectory_primary_defects": 452.0
+    },
+    {
+      "alternative_runs": 0.0,
+      "audit_failure_detections": 0.0,
+      "audits_evaluated": 0.0,
+      "checkpoint_defects": 113.0,
+      "mean_audit_ms_per_change": 0.0,
+      "median_ms": 14.3824,
+      "method": "recent_failure",
+      "overruns": 26.0,
+      "rankings_disagreed": 0.0,
+      "stage_blocks": 0.0,
+      "subject": "document",
+      "trajectory_defects": 373.0,
+      "trajectory_primary_defects": 373.0
+    },
+    {
+      "alternative_runs": 0.0,
+      "audit_failure_detections": 0.0,
+      "audits_evaluated": 0.0,
+      "checkpoint_defects": 130.0,
+      "mean_audit_ms_per_change": 0.0,
+      "median_ms": 14.35345,
+      "method": "greedy_artifacts",
+      "overruns": 26.0,
+      "rankings_disagreed": 0.0,
+      "stage_blocks": 0.0,
+      "subject": "document",
+      "trajectory_defects": 415.5,
+      "trajectory_primary_defects": 415.5
+    },
+    {
+      "alternative_runs": 129.5,
+      "audit_failure_detections": 0.0,
+      "audits_evaluated": 0.0,
+      "checkpoint_defects": 118.0,
+      "mean_audit_ms_per_change": 0.0,
+      "median_ms": 14.5508,
+      "method": "selected_only",
+      "overruns": 34.0,
+      "rankings_disagreed": 191.5,
+      "stage_blocks": 0.0,
+      "subject": "document",
+      "trajectory_defects": 386.0,
+      "trajectory_primary_defects": 386.0
+    },
+    {
+      "alternative_runs": 126.5,
+      "audit_failure_detections": 6.0,
+      "audits_evaluated": 190.0,
+      "checkpoint_defects": 115.0,
+      "mean_audit_ms_per_change": 0.7011700520833334,
+      "median_ms": 12.0055,
+      "method": "uniform_audit",
+      "overruns": 2.0,
+      "rankings_disagreed": 190.5,
+      "stage_blocks": 0.0,
+      "subject": "document",
+      "trajectory_defects": 349.0,
+      "trajectory_primary_defects": 343.0
+    },
+    {
+      "alternative_runs": 123.5,
+      "audit_failure_detections": 20.5,
+      "audits_evaluated": 189.5,
+      "checkpoint_defects": 118.0,
+      "mean_audit_ms_per_change": 0.6061861979166666,
+      "median_ms": 11.9094,
+      "method": "focused_audit",
+      "overruns": 2.5,
+      "rankings_disagreed": 188.5,
+      "stage_blocks": 0.0,
+      "subject": "document",
+      "trajectory_defects": 359.0,
+      "trajectory_primary_defects": 338.5
+    },
+    {
+      "alternative_runs": 118.5,
+      "audit_failure_detections": 22.0,
+      "audits_evaluated": 190.0,
+      "checkpoint_defects": 116.5,
+      "mean_audit_ms_per_change": 0.5996536458333334,
+      "median_ms": 11.87265,
+      "method": "focused_stage",
+      "overruns": 2.0,
+      "rankings_disagreed": 189.5,
+      "stage_blocks": 0.0,
+      "subject": "document",
+      "trajectory_defects": 351.0,
+      "trajectory_primary_defects": 329.0
+    },
+    {
+      "alternative_runs": 0.0,
+      "audit_failure_detections": 0.0,
+      "audits_evaluated": 0.0,
+      "checkpoint_defects": 22.5,
+      "mean_audit_ms_per_change": 0.0,
+      "median_ms": 21.2545,
+      "method": "saner_scoring",
+      "overruns": 15.0,
+      "rankings_disagreed": 0.0,
+      "stage_blocks": 0.0,
+      "subject": "monitoring",
+      "trajectory_defects": 78.0,
+      "trajectory_primary_defects": 78.0
+    },
+    {
+      "alternative_runs": 0.0,
+      "audit_failure_detections": 0.0,
+      "audits_evaluated": 0.0,
+      "checkpoint_defects": 22.0,
+      "mean_audit_ms_per_change": 0.0,
+      "median_ms": 21.2265,
+      "method": "recent_failure",
+      "overruns": 15.5,
+      "rankings_disagreed": 0.0,
+      "stage_blocks": 0.0,
+      "subject": "monitoring",
+      "trajectory_defects": 71.5,
+      "trajectory_primary_defects": 71.5
+    },
+    {
+      "alternative_runs": 0.0,
+      "audit_failure_detections": 0.0,
+      "audits_evaluated": 0.0,
+      "checkpoint_defects": 23.0,
+      "mean_audit_ms_per_change": 0.0,
+      "median_ms": 21.1874,
+      "method": "greedy_artifacts",
+      "overruns": 14.0,
+      "rankings_disagreed": 0.0,
+      "stage_blocks": 0.0,
+      "subject": "monitoring",
+      "trajectory_defects": 79.0,
+      "trajectory_primary_defects": 79.0
+    },
+    {
+      "alternative_runs": 32.5,
+      "audit_failure_detections": 0.0,
+      "audits_evaluated": 0.0,
+      "checkpoint_defects": 22.0,
+      "mean_audit_ms_per_change": 0.0,
+      "median_ms": 21.2109,
+      "method": "selected_only",
+      "overruns": 15.5,
+      "rankings_disagreed": 36.0,
+      "stage_blocks": 0.0,
+      "subject": "monitoring",
+      "trajectory_defects": 74.0,
+      "trajectory_primary_defects": 74.0
+    },
+    {
+      "alternative_runs": 33.0,
+      "audit_failure_detections": 4.5,
+      "audits_evaluated": 36.0,
+      "checkpoint_defects": 22.5,
+      "mean_audit_ms_per_change": 1.4661722222222222,
+      "median_ms": 18.29255,
+      "method": "uniform_audit",
+      "overruns": 0.0,
+      "rankings_disagreed": 36.0,
+      "stage_blocks": 0.0,
+      "subject": "monitoring",
+      "trajectory_defects": 68.5,
+      "trajectory_primary_defects": 68.0
+    },
+    {
+      "alternative_runs": 33.0,
+      "audit_failure_detections": 7.0,
+      "audits_evaluated": 36.0,
+      "checkpoint_defects": 22.0,
+      "mean_audit_ms_per_change": 1.5857958333333333,
+      "median_ms": 18.3582,
+      "method": "focused_audit",
+      "overruns": 0.0,
+      "rankings_disagreed": 36.0,
+      "stage_blocks": 0.0,
+      "subject": "monitoring",
+      "trajectory_defects": 71.0,
+      "trajectory_primary_defects": 71.0
+    },
+    {
+      "alternative_runs": 33.0,
+      "audit_failure_detections": 6.5,
+      "audits_evaluated": 35.5,
+      "checkpoint_defects": 22.0,
+      "mean_audit_ms_per_change": 1.5031555555555556,
+      "median_ms": 18.40715,
+      "method": "focused_stage",
+      "overruns": 0.5,
+      "rankings_disagreed": 36.0,
+      "stage_blocks": 0.0,
+      "subject": "monitoring",
+      "trajectory_defects": 71.0,
+      "trajectory_primary_defects": 70.5
+    }
+  ],
+  "unique_changes": 228
+}

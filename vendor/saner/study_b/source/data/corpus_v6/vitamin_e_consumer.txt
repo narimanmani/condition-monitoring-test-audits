@@ -1,0 +1,8 @@
+﻿Title: Vitamin E Fact Sheet for Consumers
+Source: ICSE synthetic overlay from NIH-style consumer facts.
+
+Vitamin E acts as an antioxidant and supports immune and vascular function. The updated guidance clarifies that supplement evidence is mixed and highlights potential interaction with anticoagulant therapy at high intake levels.
+
+Change scenario: tests covering antioxidant claims, heart-health claims, supplement dose, and medication interaction should be selected because the answer should avoid overclaiming benefit.
+
+

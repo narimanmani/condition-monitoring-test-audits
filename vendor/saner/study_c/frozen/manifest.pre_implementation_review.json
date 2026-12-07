@@ -1,0 +1,18 @@
+{
+  "amendment_sha256": "b2eab51c9503e76a6ee701d0c0114a4c41ae6246d6ac4b92fd522ceb56100af4",
+  "budget": 9,
+  "created_utc": "2026-09-25T16:06:16.200706+00:00",
+  "files": {
+    "application_faults.json": "e2fdbc31a803fd1038e69ea5d5d850542979b3cf46ab8548e224898a8f765200",
+    "catalogs.json": "29a4ea1bc63ad674a7d56f8572e26a55050a0658a6d05722cbdfb93579f29da4",
+    "schedule.json": "e45ff38eda9e5ccee90d85384763e7d2eedb6c7443250db61ab2858d355fe6bf",
+    "selector_masks.json": "5738547b2b1791af3d7bd23d1e18be31d058e0ebfed68099614dfb8efad4527f",
+    "source_hashes.json": "42c64c6d092e4b264dcd5c071c0ba723c315fb4743c1e3c9b511d1e24ba65377"
+  },
+  "panels": [
+    173,
+    947
+  ],
+  "protocol_sha256": "760ed94e256958f6bbfaf52d0eccda8da36a0aa12c24472aefd83f1a8afb8e5a",
+  "runner_sha256": "15c1a85592da4ce758074c6d34aa7832b12340c92a09e4da2d34444ed85293b4"
+}

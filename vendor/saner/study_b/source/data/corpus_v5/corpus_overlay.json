@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../docs",
+  "version_label": "corpus_v5",
+  "description": "Cycle 5 snapshot with folate and iron updates for pregnancy, anemia, and fortification drift.",
+  "remove_documents": []
+}
+
+

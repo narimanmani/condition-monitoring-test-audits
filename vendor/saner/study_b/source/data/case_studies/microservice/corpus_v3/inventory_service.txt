@@ -1,0 +1,7 @@
+﻿Inventory Service owns stock availability, reservations, release, and warehouse allocation. A reservation decrements available stock for a product and records an expiration time. If payment fails, payment review expires, or the order is cancelled, the reservation is released back into available stock.
+
+The reservation window is now ten minutes. Inventory Service blocks negative stock at the warehouse partition level, not only at the product aggregate level. Split-warehouse reservations emit StockPartiallyReserved when one warehouse can satisfy only part of the requested quantity.
+
+Inventory data is cached for read-only product availability requests. Checkout reservations bypass the cache and use the transactional inventory store to prevent overselling.
+
+

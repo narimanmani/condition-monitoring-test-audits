@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../corpus_v2",
+  "version_label": "microservice_corpus_v3",
+  "description": "Cycle 3 changes inventory reservation semantics and notification retry behavior.",
+  "remove_documents": []
+}
+
+

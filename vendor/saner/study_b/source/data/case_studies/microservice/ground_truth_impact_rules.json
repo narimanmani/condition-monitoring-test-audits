@@ -1,0 +1,37 @@
+﻿{
+  "rules": [
+    {
+      "id": "direct_service_change",
+      "description": "Tests mapped to a changed service are impacted.",
+      "match": {"metadata_field": "service", "relation": "in_changed_services"},
+      "weight": 1.0
+    },
+    {
+      "id": "producer_consumer_contract",
+      "description": "Tests mapped to services consuming changed events or API contracts are impacted.",
+      "match": {"metadata_field": "downstream_services", "relation": "intersects_changed_contract_consumers"},
+      "weight": 0.9
+    },
+    {
+      "id": "checkout_critical_path",
+      "description": "Checkout-flow tests are impacted by order, inventory, payment, or profile contract changes.",
+      "match": {"metadata_field": "topic", "contains_any": ["checkout", "payment", "reservation", "profile"]},
+      "weight": 0.85
+    },
+    {
+      "id": "notification_ordering",
+      "description": "Notification tests are impacted when payment, inventory, or order events change.",
+      "match": {"metadata_field": "service", "equals": "notification"},
+      "requires_changed_services": ["orders", "inventory", "payments"],
+      "weight": 0.7
+    },
+    {
+      "id": "high_risk_service_rescue",
+      "description": "High-risk service tests are included when a connected critical service changes.",
+      "match": {"metadata_field": "risk", "gte": 5},
+      "weight": 0.6
+    }
+  ]
+}
+
+

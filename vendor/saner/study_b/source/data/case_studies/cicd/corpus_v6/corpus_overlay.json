@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../corpus_v1",
+  "version_label": "cicd_corpus_v6",
+  "description": "Cycle 6 changes build cache and artifact signing policy.",
+  "remove_documents": []
+}
+
+

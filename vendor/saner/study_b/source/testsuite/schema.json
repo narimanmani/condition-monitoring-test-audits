@@ -1,0 +1,52 @@
+﻿{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "test_id",
+      "query",
+      "intent",
+      "risk",
+      "dependencies",
+      "oracle_type",
+      "expected_properties",
+      "metadata"
+    ],
+    "properties": {
+      "test_id": {
+        "type": "string"
+      },
+      "query": {
+        "type": "string"
+      },
+      "intent": {
+        "type": "string"
+      },
+      "risk": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5
+      },
+      "dependencies": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "oracle_type": {
+        "type": "string"
+      },
+      "expected_properties": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "metadata": {
+        "type": "object"
+      }
+    }
+  }
+}
+
+

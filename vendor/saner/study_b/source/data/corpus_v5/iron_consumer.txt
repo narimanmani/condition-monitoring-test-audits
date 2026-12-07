@@ -1,0 +1,8 @@
+﻿Title: Iron Fact Sheet for Consumers
+Source: ICSE synthetic overlay from NIH-style consumer facts.
+
+Iron supports oxygen transport, myoglobin function, and cellular energy metabolism. The updated guidance separates heme and non-heme iron, calls out pregnancy and menstruation risk groups, and adds caution for excess iron intake.
+
+Change scenario: tests involving anemia, pregnancy, vegetarian diets, toxicity, and vitamin C interaction should be selected because the retrieval evidence and expected safety framing changed.
+
+

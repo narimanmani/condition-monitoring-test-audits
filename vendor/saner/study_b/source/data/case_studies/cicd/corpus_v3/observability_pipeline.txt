@@ -1,0 +1,7 @@
+﻿Observability Pipeline collects build logs, deployment metrics, service traces, synthetic probe results, and alert events. It computes p95 latency, error rate, rollback count, test flake rate, and trace-coverage gaps for every CI cycle.
+
+The dashboard now requires OpenTelemetry trace identifiers to link deployment events with service spans. It stores metrics for sixty days and sends high-severity alerts to the incident channel.
+
+Test Selection Policy consumes flake-rate and trace-coverage summaries. Deployment Workflow consumes latency, error-rate, and synthetic-probe metrics during canary promotion.
+
+

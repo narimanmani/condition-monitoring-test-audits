@@ -1,0 +1,25 @@
+{
+  "budgets_ns": {
+    "document": 15722850,
+    "monitoring": 6423050
+  },
+  "clock": "elapsed monotonic ranking plus sequential elapsed execution; fixture build and artifact I/O outside the test stage",
+  "config_sha256": "9c671b13e453bd1ba3fa6287e49bb4b2df3b928097e130b9c3d97fffc724b3eb",
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "dependencies": {
+    "joblib": "1.5.3",
+    "networkx": "3.6.1",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "freeze_sha256": null,
+  "phase": "pilot",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "repetitions": 1,
+  "schedule_sha256": "1a047e76db9298178d4337af2a57fd60c170d4d303e3cce17293480b253c4e40",
+  "started_utc": "2026-12-07T04:17:01.771884+00:00"
+}

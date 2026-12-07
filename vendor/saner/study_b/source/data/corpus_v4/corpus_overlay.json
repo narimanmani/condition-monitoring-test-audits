@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../docs",
+  "version_label": "corpus_v4",
+  "description": "Cycle 4 snapshot with calcium and vitamin C updates for threshold-sensitivity and supplement-interaction drift.",
+  "remove_documents": []
+}
+
+

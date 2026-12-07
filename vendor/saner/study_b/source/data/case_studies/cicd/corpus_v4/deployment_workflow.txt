@@ -1,0 +1,5 @@
+﻿Deployment Workflow now requires approval evidence for production promotion when a secret policy changed in the same cycle. Canary rollout waits for ArtifactSigned, SecretRotationVerified, and baseline health metrics.
+
+Rollback is triggered when canary latency, error rate, or secret-access failures cross the policy threshold. Tests covering approval gates, secret propagation, and rollback should be selected.
+
+

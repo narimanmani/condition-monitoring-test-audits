@@ -1,0 +1,5 @@
+﻿Deployment Workflow now blocks production promotion during release-freeze windows unless a break-glass approval is present. Rollback remains allowed during freeze windows and must include trace evidence.
+
+Tests covering break-glass approval, release-freeze enforcement, rollback exception handling, and observability evidence should be selected.
+
+

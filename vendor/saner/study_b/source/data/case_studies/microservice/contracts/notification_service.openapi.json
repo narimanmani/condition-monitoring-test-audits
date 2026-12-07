@@ -1,0 +1,32 @@
+﻿{
+  "openapi": "3.1.0",
+  "info": {"title": "Notification Service API", "version": "1.0.0"},
+  "paths": {
+    "/notifications/send": {
+      "post": {
+        "operationId": "sendNotification",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["event_id", "template", "channel"],
+                "properties": {
+                  "event_id": {"type": "string"},
+                  "template": {"type": "string"},
+                  "channel": {"type": "string", "enum": ["email", "sms", "webhook"]},
+                  "profile_version": {"type": "integer"},
+                  "challenge_url": {"type": "string"},
+                  "expires_at": {"type": "string", "format": "date-time"}
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+

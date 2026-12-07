@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../corpus_v1",
+  "version_label": "microservice_corpus_v2",
+  "description": "Cycle 2 changes the order idempotency contract and payment authorization policy.",
+  "remove_documents": []
+}
+
+

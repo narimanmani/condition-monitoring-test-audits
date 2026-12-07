@@ -1,0 +1,24 @@
+﻿[
+  {
+    "intent": "fact_based_qa",
+    "description": "Direct answer grounded in one document"
+  },
+  {
+    "intent": "citation_required_response",
+    "description": "Answer should cite supporting documents"
+  },
+  {
+    "intent": "multi_hop_reasoning",
+    "description": "Answer combines facts from more than one document"
+  },
+  {
+    "intent": "ambiguous_query_handling",
+    "description": "Query can be interpreted in multiple ways"
+  },
+  {
+    "intent": "no_answer_fallback",
+    "description": "System should say evidence is insufficient"
+  }
+]
+
+

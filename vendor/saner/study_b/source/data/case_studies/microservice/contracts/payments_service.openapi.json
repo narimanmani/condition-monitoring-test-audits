@@ -1,0 +1,32 @@
+﻿{
+  "openapi": "3.1.0",
+  "info": {"title": "Payments Service API", "version": "1.0.0"},
+  "paths": {
+    "/payments/authorizations": {
+      "post": {
+        "operationId": "authorizePayment",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["order_id", "amount", "payment_method_id"],
+                "properties": {
+                  "order_id": {"type": "string"},
+                  "amount": {"type": "number"},
+                  "payment_method_id": {"type": "string"},
+                  "review_reason": {"type": "string"},
+                  "challenge_url": {"type": "string"},
+                  "expires_at": {"type": "string", "format": "date-time"}
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+

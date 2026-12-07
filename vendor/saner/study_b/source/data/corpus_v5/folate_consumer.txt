@@ -1,0 +1,8 @@
+﻿Title: Folate Fact Sheet for Consumers
+Source: ICSE synthetic overlay from NIH-style consumer facts.
+
+Folate is important for DNA synthesis, red blood cell formation, and neural tube development during early pregnancy. The updated snapshot distinguishes naturally occurring food folate from folic acid in fortified foods and supplements.
+
+Change scenario: pregnancy, neural tube, fortified cereal, and deficiency tests should be revalidated because the answer path now depends on whether the question asks about folate, folic acid, or dietary folate equivalents.
+
+

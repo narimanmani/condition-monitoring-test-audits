@@ -1,0 +1,7 @@
+﻿{
+  "base_corpus": "../docs",
+  "version_label": "corpus_v1",
+  "description": "Baseline paper snapshot that reuses the committed nutrition corpus without overrides.",
+  "remove_documents": []
+}
+

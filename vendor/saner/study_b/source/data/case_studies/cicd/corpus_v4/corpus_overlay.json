@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../corpus_v1",
+  "version_label": "cicd_corpus_v4",
+  "description": "Cycle 4 changes secret rotation and deployment approval policy.",
+  "remove_documents": []
+}
+
+

@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../docs",
+  "version_label": "corpus_v7",
+  "description": "Cycle 7 snapshot with dietary-guideline and sodium updates for population-level nutrition drift.",
+  "remove_documents": []
+}
+
+

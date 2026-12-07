@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\caption{Paired differences in ordinary-run detections per history under shared deadlines, with 95\% block-bootstrap intervals. The first two rows compare audits that return unused time with primary-only testing. The remaining rows compare returning unused time with a fixed reserve.}
+\label{tab:effects}
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Contrast & Alarm replay & Document queries\\
+\midrule
+Focused audit vs. primary-only & $-0.71$\,[$-1.07$, $-0.35$] & $1.4$\,[$0.5$, $2.27$]\\
+Uniform audit vs. primary-only & $-1.07$\,[$-1.53$, $-0.67$] & $0.6$\,[$-0.12$, $1.35$]\\
+Reclaim vs. fixed, focused & $1.21$\,[$0.82$, $1.57$] & $3.98$\,[$3.5$, $4.5$]\\
+Reclaim vs. fixed, uniform & $0.97$\,[$0.54$, $1.42$] & $3.98$\,[$3.35$, $4.58$]\\
+\bottomrule
+\end{tabular}
+\end{table}

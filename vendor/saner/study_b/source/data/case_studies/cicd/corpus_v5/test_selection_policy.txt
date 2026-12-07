@@ -1,0 +1,5 @@
+﻿Test Selection Policy now penalizes quarantined flaky tests unless they cover a high-risk deployment dependency. The policy also promotes tests with recent confirmed failures and service-owner alerts.
+
+Candidate reduction must report skipped tests, selected tests, false-negative audits, and risk-weighted recall. Tests covering ranking, quarantine, and failure-history behavior should be selected.
+
+

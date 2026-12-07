@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../corpus_v1",
+  "version_label": "cicd_corpus_v7",
+  "description": "Cycle 7 changes canary analysis and test-selection budget policy.",
+  "remove_documents": []
+}
+
+

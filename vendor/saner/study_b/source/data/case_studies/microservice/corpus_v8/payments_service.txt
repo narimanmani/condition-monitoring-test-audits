@@ -1,0 +1,5 @@
+﻿Payments Service now expires PaymentReview after fifteen minutes instead of thirty minutes. Expired reviews emit PaymentReviewExpired with authorization_id, customer_id, order_id, and review_reason.
+
+Orders Service consumes PaymentReviewExpired to request reservation release and mark the order failed. Tests covering review timeout, payment compensation, and notification of failed checkout should be selected.
+
+

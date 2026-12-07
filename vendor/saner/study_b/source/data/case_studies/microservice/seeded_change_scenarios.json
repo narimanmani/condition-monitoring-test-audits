@@ -1,0 +1,41 @@
+﻿{
+  "scenarios": [
+    {
+      "cycle": 2,
+      "name": "checkout_idempotency_and_payment_review",
+      "changed_services": ["orders", "payments"],
+      "changed_contracts": ["orders-checkout-v1", "payments-authorization-v1"],
+      "expected_impacted_services": ["orders", "inventory", "payments", "notification"]
+    },
+    {
+      "cycle": 3,
+      "name": "reservation_window_and_notification_retry",
+      "changed_services": ["inventory", "notification"],
+      "changed_contracts": ["inventory-reservation-v1", "notification-dispatch-v1"],
+      "expected_impacted_services": ["orders", "inventory", "notification"]
+    },
+    {
+      "cycle": 4,
+      "name": "profile_version_checkout_validation",
+      "changed_services": ["user", "orders"],
+      "changed_contracts": ["user-profile-v1", "orders-checkout-v1"],
+      "expected_impacted_services": ["user", "orders", "notification"]
+    },
+    {
+      "cycle": 5,
+      "name": "payment_review_payload_expansion",
+      "changed_services": ["payments", "notification"],
+      "changed_contracts": ["payments-authorization-v1", "notification-dispatch-v1"],
+      "expected_impacted_services": ["orders", "payments", "notification"]
+    },
+    {
+      "cycle": 6,
+      "name": "split_warehouse_compensation",
+      "changed_services": ["inventory", "orders"],
+      "changed_contracts": ["inventory-reservation-v1", "orders-checkout-v1"],
+      "expected_impacted_services": ["orders", "inventory", "payments", "notification"]
+    }
+  ]
+}
+
+

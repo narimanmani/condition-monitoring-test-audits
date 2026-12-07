@@ -1,0 +1,32 @@
+﻿{
+  "openapi": "3.1.0",
+  "info": {"title": "Orders Service API", "version": "1.0.0"},
+  "paths": {
+    "/orders/checkout": {
+      "post": {
+        "operationId": "checkout",
+        "parameters": [{"name": "Idempotency-Key", "in": "header", "required": true, "schema": {"type": "string"}}],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["customer_id", "cart_hash", "profile_version", "total_amount"],
+                "properties": {
+                  "customer_id": {"type": "string"},
+                  "cart_hash": {"type": "string"},
+                  "profile_version": {"type": "integer"},
+                  "warehouse_allocation_hash": {"type": "string"},
+                  "total_amount": {"type": "number"}
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+

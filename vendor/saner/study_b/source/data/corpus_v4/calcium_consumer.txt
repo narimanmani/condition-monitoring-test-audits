@@ -1,0 +1,8 @@
+﻿Title: Calcium Fact Sheet for Consumers
+Source: ICSE synthetic overlay from NIH-style consumer facts.
+
+Calcium supports bone structure, muscle contraction, nerve signaling, and blood clotting. The updated guidance highlights that calcium evidence should be interpreted with vitamin D exposure, age, pregnancy status, kidney-stone history, and medication interactions.
+
+Change scenario: tests that ask about calcium sufficiency, supplement safety, or osteoporosis prevention should revalidate citation grounding because the snapshot adds kidney-stone caution, upper-limit wording, and vitamin D cofactor language.
+
+

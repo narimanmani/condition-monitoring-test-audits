@@ -1,0 +1,13 @@
+{
+  "approved_for_heldout": true,
+  "root_authorization": "Evaluation was authorized after the independent implementation review conditions passed.",
+  "independent_reviewer": "Independent implementation review",
+  "review_result": "PASS: independent fault/mask namespaces; current impacted empty; selections before outputs; versioned oracle; development-only component; exact-budget feedback; evaluator-only intervention audit.",
+  "reviewed_runner_sha256": "6094c19a66ead0ab560ba77f854f912a57398ac945384b85f8ad911dc62f6591",
+  "serialization_correction": "NumPy vocabulary index int64 converted to native int; before any query execution; see CODE_CORRECTIONS.md",
+  "current_runner_sha256": "822bcd781ed4408b93b8981fc6a5c357399b8587d1f00634879e3a5b1fce801a",
+  "protocol_sha256": "760ed94e256958f6bbfaf52d0eccda8da36a0aa12c24472aefd83f1a8afb8e5a",
+  "amendment_sha256": "b2eab51c9503e76a6ee701d0c0114a4c41ae6246d6ac4b92fd522ceb56100af4",
+  "amendment_02_sha256": "2f6045f4888860a1fa8777ac5bb4b7967044d351f46dea2fc8c272f0a76ee5e3",
+  "recorded_utc": "2026-09-25T16:08:57.617302+00:00"
+}

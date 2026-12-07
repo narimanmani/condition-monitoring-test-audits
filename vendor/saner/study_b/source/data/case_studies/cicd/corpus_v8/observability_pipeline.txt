@@ -1,0 +1,5 @@
+﻿Observability Pipeline now marks rollback traces with release-freeze context, owner acknowledgements, and customer-impact labels. Alert events include confidence and suppression reasons.
+
+Tests covering rollback diagnosis, alert suppression, trace completeness, and release-freeze dashboards should be selected.
+
+

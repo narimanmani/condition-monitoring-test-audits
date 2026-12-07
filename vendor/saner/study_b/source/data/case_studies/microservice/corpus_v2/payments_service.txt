@@ -1,0 +1,7 @@
+﻿Payments Service owns payment authorization, capture, refund, and fraud-screening decisions. Checkout requests create an authorization hold before an order can move to PaymentAuthorized. Capture occurs only after inventory reservation succeeds.
+
+The authorization hold now expires after four hours for high-risk cards and after twenty-four hours for standard cards. High-risk authorizations require strong customer authentication before capture. Orders Service maps authentication_required to PaymentReview instead of Failed.
+
+Payment events include PaymentAuthorized, PaymentCaptured, PaymentDeclined, PaymentReviewRequired, and RefundIssued. Notification Service sends customer receipts only after PaymentCaptured and sends review instructions when PaymentReviewRequired is emitted.
+
+

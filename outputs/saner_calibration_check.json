@@ -1,0 +1,15 @@
+{
+  "archived_sha256": "d29dc222a389bf469bc662c61f406b17d8fc2da2723487cb9f97aadb271c49ab",
+  "exact_row_match": true,
+  "fresh_sha256": "d29dc222a389bf469bc662c61f406b17d8fc2da2723487cb9f97aadb271c49ab",
+  "rows": 276,
+  "validation": {
+    "all_selection_counts_exact": true,
+    "baseline_failures": 0,
+    "benign_failures": 0,
+    "cell_count": 108,
+    "heldout_cells": 54,
+    "unchanged_control_failures": 0,
+    "unrevealed_seeded_faults": 0
+  }
+}

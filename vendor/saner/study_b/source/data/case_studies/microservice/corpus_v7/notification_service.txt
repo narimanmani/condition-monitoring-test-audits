@@ -1,0 +1,5 @@
+﻿Notification Service now checks marketing_consent_version and privacy_region before dispatching templates. Messages without valid consent are routed to a suppression ledger rather than the delivery queue.
+
+NotificationQueued includes suppression_reason when consent blocks delivery. Tests covering consent propagation, deduplication, and dead-letter routing should be selected.
+
+

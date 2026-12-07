@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../corpus_v1",
+  "version_label": "cicd_corpus_v2",
+  "description": "Cycle 2 changes test selection and deployment rollout policy.",
+  "remove_documents": []
+}
+
+

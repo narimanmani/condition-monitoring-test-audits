@@ -1,0 +1,7 @@
+﻿Build Pipeline defines the checkout, lint, unit test, package, software bill of materials, and artifact-signing stages used by the platform repository. The pipeline runs lint and unit tests in parallel after checkout, builds a container image after tests pass, generates an SBOM, and signs both the image and SBOM before publishing.
+
+The cache key includes the package lockfile, operating-system image label, compiler version, and base container digest. A failed lint stage blocks packaging. A failed unit test stage blocks packaging and deployment. A failed SBOM stage blocks artifact signing.
+
+Build Pipeline publishes BuildStarted, UnitTestsPassed, PackageBuilt, SbomGenerated, and ArtifactSigned events. Downstream deployment jobs consume ArtifactSigned before canary rollout.
+
+

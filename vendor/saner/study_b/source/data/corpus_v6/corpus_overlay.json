@@ -1,0 +1,8 @@
+﻿{
+  "base_corpus": "../docs",
+  "version_label": "corpus_v6",
+  "description": "Cycle 6 snapshot with vitamin A and vitamin E updates for toxicity and antioxidant drift.",
+  "remove_documents": []
+}
+
+

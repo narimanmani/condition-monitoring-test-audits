@@ -1,0 +1,5 @@
+﻿User Service now adds marketing_consent_version and privacy_region to CustomerProfileUpdated. Profile updates must preserve previous consent when an address changes but the customer does not update consent.
+
+Orders Service consumes profile_version as before, while Notification Service consumes consent fields before sending email or SMS. Tests covering profile contracts, privacy fields, and notification consent should be selected.
+
+

@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+\caption{Distinct seeded software defects detected by the deadline, averaged over four timed repetitions. Each repetition has 216 alarm changes and 192 document changes, with 54 and 48 audit-free checkpoints.}
+\label{tab:wall}
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Alarm replay} & \multicolumn{2}{c}{Document queries}\\
+Policy & Ordinary & Checkpoint & Ordinary & Checkpoint\\
+\midrule
+Inherited ranking & 453.25 & 136.25 & 458.75 & 142.25\\
+Recent failure & 431 & 129.25 & 379.5 & 112.75\\
+Greedy artifact coverage & 494.25 & 150.25 & 420.25 & 129.75\\
+Random & 338.75 & 97.75 & 338.75 & 109.75\\
+Duration only & 431 & 133.25 & 381.75 & 114.75\\
+Full suite, fixed order & 248.25 & 70.25 & 351 & 105.25\\
+Historical score only & 344.25 & 104.5 & 344.5 & 101\\
+Selected-only feedback & 458.5 & 140.5 & 384.5 & 119.5\\
+Uniform, fixed reserve & 421.75 & 139.75 & 344 & 117.75\\
+Focused, fixed reserve & 424 & 140.25 & 353.5 & 118.75\\
+Uniform, reclaim & 439.25 & 141.5 & 391.75 & 118.5\\
+Focused, reclaim & 445.75 & 142.75 & 401.25 & 118.75\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,83 @@
+{
+  "deadline_ns": {
+    "document": 14731300,
+    "monitoring": 21300775
+  },
+  "design": {
+    "audit_caps": [
+      1,
+      2
+    ],
+    "audit_draw_seed": 839177,
+    "audit_reserves": [
+      0.05,
+      0.1,
+      0.22,
+      0.3
+    ],
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 878311,
+    "budget_fractions": [
+      0.35,
+      0.5,
+      0.75
+    ],
+    "checkpoint_strides": [
+      2,
+      4,
+      8
+    ],
+    "design": "sensors-review-extension",
+    "focus_weights": [
+      0,
+      0.5,
+      0.8,
+      1
+    ],
+    "historical_priors": [
+      0.05,
+      0.25,
+      0.5
+    ],
+    "modeled_monitor_per_cohort": 12,
+    "monitoring_cohorts": [
+      "may",
+      "june",
+      "july"
+    ],
+    "new_document_histories": 24,
+    "new_document_seed_first": 86101,
+    "old_checkpoint_stride": 4,
+    "persistence_subset_document_histories": 8,
+    "persistence_subset_monitor_per_cohort": 4,
+    "profile_probability": 0.65,
+    "profile_sensitivity": [
+      0.25,
+      0.65,
+      0.95
+    ],
+    "switching_margins": [
+      0,
+      0.025,
+      0.1
+    ],
+    "wall_monitor_per_cohort": 6,
+    "wall_repetitions": 4
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "policies": [
+    "inherited",
+    "recent",
+    "greedy",
+    "random",
+    "duration",
+    "full_suite",
+    "history_only",
+    "selected_only",
+    "fixed_uniform",
+    "fixed_focused",
+    "reclaim_uniform",
+    "reclaim_focused"
+  ],
+  "schedule_sha": "31cfb1e22c59088d3fbeb2e3744504d952c46b16769592829ae273f7d659ba30"
+}

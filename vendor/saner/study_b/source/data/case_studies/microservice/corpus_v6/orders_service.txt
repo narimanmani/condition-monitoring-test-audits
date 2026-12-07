@@ -1,0 +1,7 @@
+﻿Orders Service owns cart checkout, order creation, cancellation, and order-state transitions. Checkout validates customer profile version, reserves inventory, authorizes payment, creates an order record, and emits OrderCreated only after the inventory and payment contracts agree.
+
+The order lifecycle is Created, PaymentAuthorized, InventoryReserved, PartiallyReserved, Fulfilled, Cancelled, PaymentReview, or Failed. StockPartiallyReserved moves the order to PartiallyReserved when backorder_quantity is acceptable. If payment review expires, Orders Service emits ReservationReleaseRequested and OrderFailed.
+
+The retry window remains thirty minutes, but retries are accepted only when the Idempotency-Key, customer identifier, cart hash, profile_version, warehouse allocation hash, and total amount match the original request.
+
+

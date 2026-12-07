@@ -1,0 +1,80 @@
+[
+  {
+    "component": "structural",
+    "development_totals": {
+      "document": 42,
+      "retrieval": 24,
+      "risk": 33,
+      "semantic": 42,
+      "structural": 42
+    },
+    "frozen_before_cycle": 10,
+    "panel": 173,
+    "workload": "nutrosal_rag"
+  },
+  {
+    "component": "structural",
+    "development_totals": {
+      "document": 36,
+      "retrieval": 21,
+      "risk": 6,
+      "semantic": 36,
+      "structural": 36
+    },
+    "frozen_before_cycle": 10,
+    "panel": 173,
+    "workload": "microservice_app"
+  },
+  {
+    "component": "structural",
+    "development_totals": {
+      "document": 48,
+      "retrieval": 33,
+      "risk": 24,
+      "semantic": 48,
+      "structural": 48
+    },
+    "frozen_before_cycle": 10,
+    "panel": 173,
+    "workload": "cicd_pipeline"
+  },
+  {
+    "component": "structural",
+    "development_totals": {
+      "document": 42,
+      "retrieval": 24,
+      "risk": 33,
+      "semantic": 42,
+      "structural": 42
+    },
+    "frozen_before_cycle": 10,
+    "panel": 947,
+    "workload": "nutrosal_rag"
+  },
+  {
+    "component": "structural",
+    "development_totals": {
+      "document": 36,
+      "retrieval": 21,
+      "risk": 6,
+      "semantic": 36,
+      "structural": 36
+    },
+    "frozen_before_cycle": 10,
+    "panel": 947,
+    "workload": "microservice_app"
+  },
+  {
+    "component": "structural",
+    "development_totals": {
+      "document": 48,
+      "retrieval": 33,
+      "risk": 24,
+      "semantic": 48,
+      "structural": 48
+    },
+    "frozen_before_cycle": 10,
+    "panel": 947,
+    "workload": "cicd_pipeline"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "archived_calibration_matches": true,
+  "freeze_verified": true,
+  "guide_note": "Replay alarm counts are software conformance outputs, not estimates of equipment diagnostic accuracy.",
+  "monitoring_alarm_changing_defects": 85,
+  "monitoring_ordinary_alarm_changing_defects_caught_per_repeat": {
+    "focused_audit": 69.0,
+    "focused_stage": 69.0,
+    "greedy_artifacts": 77.0,
+    "recent_failure": 70.5,
+    "saner_scoring": 76.5,
+    "selected_only": 72.0,
+    "uniform_audit": 67.0
+  },
+  "monitoring_other_revealed_defects": 2,
+  "monitoring_unrevealed_defects": 3,
+  "raw_logs_sha256": {
+    "commits.jsonl": "3b32b80d023b34b343c50da1946ce782a2aff78184bbf9f482d408f8ac5164e8",
+    "decisions.jsonl": "cc18dba59e1f3f00f7da49137187d868d8f6e342392f40fe82f0c5f2f5a9d705",
+    "oracles.jsonl": "8ee3720148f5c322b96ed22f6c424fe1d3199eff7123e3803eeb3dfc47aeda2f",
+    "scenarios.json": "e5b8584d994b7f53182da94f4e44f9d6d1166b5959eea271744ff6dfc34bca01"
+  },
+  "regenerated_artifacts_identical": {
+    "method_summary.csv": true,
+    "report.json": true
+  },
+  "result_artifacts_sha256": {
+    "method_summary.csv": "e5334912f17c09cbf3b221a1e6b5b319866bb549392fdd19376bf6a1477f5969",
+    "report.json": "e1a8eae176d43b20bd57d5d4e2435518f76eb8afaeaf0e851b7592c476c84917"
+  },
+  "saved_decisions_checked": 3990
+}

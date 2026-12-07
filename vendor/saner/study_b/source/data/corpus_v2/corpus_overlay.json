@@ -1,0 +1,7 @@
+﻿{
+  "base_corpus": "../docs",
+  "version_label": "corpus_v2",
+  "description": "Cycle 2 snapshot with intentional updates to Vitamin D and Magnesium guidance to force measurable index drift.",
+  "remove_documents": []
+}
+

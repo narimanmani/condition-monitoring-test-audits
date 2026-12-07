@@ -1,0 +1,687 @@
+{
+  "checkpoint_contrasts": {
+    "document": {
+      "reclaim_focused_vs_reclaim_uniform": {
+        "by_cohort": {},
+        "histories": 12,
+        "interval_95": [
+          -0.25,
+          0.3125
+        ],
+        "mean": 0.020833333333333332
+      },
+      "reclaim_focused_vs_selected_only": {
+        "by_cohort": {},
+        "histories": 12,
+        "interval_95": [
+          -0.4166666666666667,
+          0.2916666666666667
+        ],
+        "mean": -0.0625
+      },
+      "reclaim_uniform_vs_selected_only": {
+        "by_cohort": {},
+        "histories": 12,
+        "interval_95": [
+          -0.3125,
+          0.14583333333333334
+        ],
+        "mean": -0.08333333333333333
+      }
+    },
+    "monitoring": {
+      "reclaim_focused_vs_reclaim_uniform": {
+        "by_cohort": {
+          "july": 0.08333333333333333,
+          "june": 0.20833333333333334,
+          "may": -0.08333333333333333
+        },
+        "histories": 18,
+        "interval_95": [
+          -0.1111111111111111,
+          0.25
+        ],
+        "mean": 0.06944444444444445
+      },
+      "reclaim_focused_vs_selected_only": {
+        "by_cohort": {
+          "july": 0.2916666666666667,
+          "june": 0.20833333333333334,
+          "may": -0.125
+        },
+        "histories": 18,
+        "interval_95": [
+          -0.027777777777777776,
+          0.2916666666666667
+        ],
+        "mean": 0.125
+      },
+      "reclaim_uniform_vs_selected_only": {
+        "by_cohort": {
+          "july": 0.20833333333333334,
+          "june": 0.0,
+          "may": -0.041666666666666664
+        },
+        "histories": 18,
+        "interval_95": [
+          -0.1388888888888889,
+          0.2361111111111111
+        ],
+        "mean": 0.05555555555555555
+      }
+    }
+  },
+  "checkpoint_ties": {
+    "document": {
+      "different_tests_same_defects": 139,
+      "different_tests_same_nonempty_defects": 138,
+      "focused_losses": 18,
+      "focused_wins": 15,
+      "identical_tests": 20,
+      "pairs": 192
+    },
+    "monitoring": {
+      "different_tests_same_defects": 131,
+      "different_tests_same_nonempty_defects": 131,
+      "focused_losses": 9,
+      "focused_wins": 13,
+      "identical_tests": 63,
+      "pairs": 216
+    }
+  },
+  "feedback_diagnostics": {
+    "document": {
+      "reclaim_focused": {
+        "audit_defects_already_found_by_primary": 0,
+        "audit_only_defects": 69,
+        "changed_choice_without_audit": 12,
+        "checkpoint": 192,
+        "completed_audits": 762,
+        "failing_audits": 69,
+        "predicted_vs_distinct_spearman": -0.08879861547870045,
+        "predictions": {
+          "all": {
+            "brier": 0.09585949340802342,
+            "development_constant_brier": 0.06312692901234959,
+            "mean_prediction": 0.1816954179776632,
+            "n": 27648,
+            "positive_fraction": 0.06770833333333333
+          },
+          "bins": [
+            {
+              "high": 0.05,
+              "low": 0,
+              "mean_prediction": 0.029997267558707227,
+              "n": 4770,
+              "positive_fraction": 0.060167714884696015
+            },
+            {
+              "high": 0.15,
+              "low": 0.05,
+              "mean_prediction": 0.09035870168586099,
+              "n": 8774,
+              "positive_fraction": 0.0627991793936631
+            },
+            {
+              "high": 0.3,
+              "low": 0.15,
+              "mean_prediction": 0.2199092564453909,
+              "n": 9925,
+              "positive_fraction": 0.07324937027707809
+            },
+            {
+              "high": 0.5,
+              "low": 0.3,
+              "mean_prediction": 0.36923222762558267,
+              "n": 2363,
+              "positive_fraction": 0.07405840033855268
+            },
+            {
+              "high": 1,
+              "low": 0.5,
+              "mean_prediction": 0.5685713531385927,
+              "n": 1816,
+              "positive_fraction": 0.07268722466960352
+            }
+          ],
+          "executed": {
+            "brier": 0.12227534699389074,
+            "development_constant_brier": 0.10526463357737872,
+            "mean_prediction": 0.16907603104946506,
+            "n": 13760,
+            "positive_fraction": 0.11664244186046512
+          },
+          "unobserved": {
+            "brier": 0.06968710391050595,
+            "development_constant_brier": 0.021377590388011167,
+            "mean_prediction": 0.1941984971922233,
+            "n": 13888,
+            "positive_fraction": 0.019225230414746542
+          }
+        }
+      },
+      "reclaim_uniform": {
+        "audit_defects_already_found_by_primary": 0,
+        "audit_only_defects": 26,
+        "changed_choice_without_audit": 7,
+        "checkpoint": 192,
+        "completed_audits": 759,
+        "failing_audits": 26,
+        "predicted_vs_distinct_spearman": -0.08071403890568386,
+        "predictions": {
+          "all": {
+            "brier": 0.09332663635976922,
+            "development_constant_brier": 0.06312692901234959,
+            "mean_prediction": 0.17674551276587439,
+            "n": 27648,
+            "positive_fraction": 0.06770833333333333
+          },
+          "bins": [
+            {
+              "high": 0.05,
+              "low": 0,
+              "mean_prediction": 0.030324527014860273,
+              "n": 4821,
+              "positive_fraction": 0.0607757726612736
+            },
+            {
+              "high": 0.15,
+              "low": 0.05,
+              "mean_prediction": 0.09046917838504527,
+              "n": 9058,
+              "positive_fraction": 0.061382203576948555
+            },
+            {
+              "high": 0.3,
+              "low": 0.15,
+              "mean_prediction": 0.21822462666718911,
+              "n": 9804,
+              "positive_fraction": 0.07486740106079151
+            },
+            {
+              "high": 0.5,
+              "low": 0.3,
+              "mean_prediction": 0.36874143109608276,
+              "n": 2352,
+              "positive_fraction": 0.07397959183673469
+            },
+            {
+              "high": 1,
+              "low": 0.5,
+              "mean_prediction": 0.5667957151997538,
+              "n": 1613,
+              "positive_fraction": 0.0712957222566646
+            }
+          ],
+          "executed": {
+            "brier": 0.1222937920519632,
+            "development_constant_brier": 0.1038291425826766,
+            "mean_prediction": 0.1698710464696841,
+            "n": 13629,
+            "positive_fraction": 0.11497542006016583
+          },
+          "unobserved": {
+            "brier": 0.06516532921026554,
+            "development_constant_brier": 0.0235570261127137,
+            "mean_prediction": 0.18342873561704712,
+            "n": 14019,
+            "positive_fraction": 0.021756188030529994
+          }
+        }
+      },
+      "selected_only": {
+        "audit_defects_already_found_by_primary": 0,
+        "audit_only_defects": 0,
+        "changed_choice_without_audit": 0,
+        "checkpoint": 192,
+        "completed_audits": 0,
+        "failing_audits": 0,
+        "predicted_vs_distinct_spearman": -0.1047607525694454,
+        "predictions": {
+          "all": {
+            "brier": 0.093096687586051,
+            "development_constant_brier": 0.06312692901234959,
+            "mean_prediction": 0.17624227895899483,
+            "n": 27648,
+            "positive_fraction": 0.06770833333333333
+          },
+          "bins": [
+            {
+              "high": 0.05,
+              "low": 0,
+              "mean_prediction": 0.029637616302612607,
+              "n": 4903,
+              "positive_fraction": 0.06159494187232307
+            },
+            {
+              "high": 0.15,
+              "low": 0.05,
+              "mean_prediction": 0.09036589361186376,
+              "n": 8864,
+              "positive_fraction": 0.06080776173285198
+            },
+            {
+              "high": 0.3,
+              "low": 0.15,
+              "mean_prediction": 0.21863696818795011,
+              "n": 10056,
+              "positive_fraction": 0.07428400954653938
+            },
+            {
+              "high": 0.5,
+              "low": 0.3,
+              "mean_prediction": 0.37068676393920286,
+              "n": 2262,
+              "positive_fraction": 0.07382847038019452
+            },
+            {
+              "high": 1,
+              "low": 0.5,
+              "mean_prediction": 0.5689847746783813,
+              "n": 1563,
+              "positive_fraction": 0.07485604606525911
+            }
+          ],
+          "executed": {
+            "brier": 0.11767419207272671,
+            "development_constant_brier": 0.09947582480994735,
+            "mean_prediction": 0.16662849506038196,
+            "n": 13992,
+            "positive_fraction": 0.1099199542595769
+          },
+          "unobserved": {
+            "brier": 0.0679144641840622,
+            "development_constant_brier": 0.025883684284757597,
+            "mean_prediction": 0.18609260587091597,
+            "n": 13656,
+            "positive_fraction": 0.024458113649677798
+          }
+        }
+      }
+    },
+    "monitoring": {
+      "reclaim_focused": {
+        "audit_defects_already_found_by_primary": 183,
+        "audit_only_defects": 15,
+        "changed_choice_without_audit": 0,
+        "checkpoint": 216,
+        "completed_audits": 849,
+        "failing_audits": 200,
+        "predicted_vs_distinct_spearman": -0.17004952368287005,
+        "predictions": {
+          "all": {
+            "brier": 0.1509124782236695,
+            "development_constant_brier": 0.11096107681757282,
+            "mean_prediction": 0.25740578998663205,
+            "n": 31104,
+            "positive_fraction": 0.12692901234567902
+          },
+          "bins": [
+            {
+              "high": 0.05,
+              "low": 0,
+              "mean_prediction": 0.03563549590780562,
+              "n": 762,
+              "positive_fraction": 0.16141732283464566
+            },
+            {
+              "high": 0.15,
+              "low": 0.05,
+              "mean_prediction": 0.09922226196445359,
+              "n": 5667,
+              "positive_fraction": 0.1300511734603847
+            },
+            {
+              "high": 0.3,
+              "low": 0.15,
+              "mean_prediction": 0.22902578705770196,
+              "n": 18236,
+              "positive_fraction": 0.12404035972801053
+            },
+            {
+              "high": 0.5,
+              "low": 0.3,
+              "mean_prediction": 0.37224194113357484,
+              "n": 2277,
+              "positive_fraction": 0.12692138779095302
+            },
+            {
+              "high": 1,
+              "low": 0.5,
+              "mean_prediction": 0.5749143999432322,
+              "n": 4162,
+              "positive_fraction": 0.12902450744834215
+            }
+          ],
+          "executed": {
+            "brier": 0.20765605380257202,
+            "development_constant_brier": 0.19209784363836022,
+            "mean_prediction": 0.24720450378663622,
+            "n": 8739,
+            "positive_fraction": 0.23927222794370065
+          },
+          "unobserved": {
+            "brier": 0.1287402400397248,
+            "development_constant_brier": 0.07925733412824112,
+            "mean_prediction": 0.2613918861235143,
+            "n": 22365,
+            "positive_fraction": 0.08303152246814219
+          }
+        }
+      },
+      "reclaim_uniform": {
+        "audit_defects_already_found_by_primary": 52,
+        "audit_only_defects": 12,
+        "changed_choice_without_audit": 0,
+        "checkpoint": 216,
+        "completed_audits": 851,
+        "failing_audits": 67,
+        "predicted_vs_distinct_spearman": -0.08957100930844665,
+        "predictions": {
+          "all": {
+            "brier": 0.1476634295078609,
+            "development_constant_brier": 0.11096107681757282,
+            "mean_prediction": 0.24964485860382116,
+            "n": 31104,
+            "positive_fraction": 0.12692901234567902
+          },
+          "bins": [
+            {
+              "high": 0.05,
+              "low": 0,
+              "mean_prediction": 0.03560853595097859,
+              "n": 741,
+              "positive_fraction": 0.15789473684210525
+            },
+            {
+              "high": 0.15,
+              "low": 0.05,
+              "mean_prediction": 0.09913005237604704,
+              "n": 5992,
+              "positive_fraction": 0.130173564753004
+            },
+            {
+              "high": 0.3,
+              "low": 0.15,
+              "mean_prediction": 0.22757084039559994,
+              "n": 18506,
+              "positive_fraction": 0.12439208905219928
+            },
+            {
+              "high": 0.5,
+              "low": 0.3,
+              "mean_prediction": 0.37113414964970104,
+              "n": 2122,
+              "positive_fraction": 0.13195098963242224
+            },
+            {
+              "high": 1,
+              "low": 0.5,
+              "mean_prediction": 0.5732321253320452,
+              "n": 3743,
+              "positive_fraction": 0.12530056104728826
+            }
+          ],
+          "executed": {
+            "brier": 0.19766226573578802,
+            "development_constant_brier": 0.17931945123329063,
+            "mean_prediction": 0.24302272857595286,
+            "n": 8638,
+            "positive_fraction": 0.22157906922898818
+          },
+          "unobserved": {
+            "brier": 0.12843927089766285,
+            "development_constant_brier": 0.0846778204211066,
+            "mean_prediction": 0.25219101542658545,
+            "n": 22466,
+            "positive_fraction": 0.09053681118134069
+          }
+        }
+      },
+      "selected_only": {
+        "audit_defects_already_found_by_primary": 0,
+        "audit_only_defects": 0,
+        "changed_choice_without_audit": 0,
+        "checkpoint": 216,
+        "completed_audits": 0,
+        "failing_audits": 0,
+        "predicted_vs_distinct_spearman": -0.1605452389733138,
+        "predictions": {
+          "all": {
+            "brier": 0.147286317779646,
+            "development_constant_brier": 0.11096107681757282,
+            "mean_prediction": 0.25317417410373744,
+            "n": 31104,
+            "positive_fraction": 0.12692901234567902
+          },
+          "bins": [
+            {
+              "high": 0.05,
+              "low": 0,
+              "mean_prediction": 0.03353638497777254,
+              "n": 1045,
+              "positive_fraction": 0.15023923444976076
+            },
+            {
+              "high": 0.15,
+              "low": 0.05,
+              "mean_prediction": 0.09681781673102148,
+              "n": 5055,
+              "positive_fraction": 0.12937685459940654
+            },
+            {
+              "high": 0.3,
+              "low": 0.15,
+              "mean_prediction": 0.23361123537084083,
+              "n": 19390,
+              "positive_fraction": 0.12408457968024755
+            },
+            {
+              "high": 0.5,
+              "low": 0.3,
+              "mean_prediction": 0.37276163855942474,
+              "n": 1852,
+              "positive_fraction": 0.13876889848812096
+            },
+            {
+              "high": 1,
+              "low": 0.5,
+              "mean_prediction": 0.5662396376906611,
+              "n": 3762,
+              "positive_fraction": 0.12599681020733652
+            }
+          ],
+          "executed": {
+            "brier": 0.19026384241115685,
+            "development_constant_brier": 0.17242248558959447,
+            "mean_prediction": 0.2279717648260751,
+            "n": 9244,
+            "positive_fraction": 0.2120294244915621
+          },
+          "unobserved": {
+            "brier": 0.12911229043776043,
+            "development_constant_brier": 0.0849707171337389,
+            "mean_prediction": 0.2638315881642292,
+            "n": 21860,
+            "positive_fraction": 0.0909423604757548
+          }
+        }
+      }
+    }
+  },
+  "missed_persistence_faults": [
+    {
+      "case": "monitoring-review-july-01-03",
+      "changed_samples": 4,
+      "channel": "DV_pressure",
+      "cohort": "july",
+      "intended_samples": 2,
+      "item": "rulecb",
+      "trace_tests": {
+        "rulecb-0": {
+          "changed_onsets": 0,
+          "longest_qualifying_run": 0,
+          "reference_onsets": 0
+        },
+        "rulecb-1": {
+          "changed_onsets": 0,
+          "longest_qualifying_run": 1,
+          "reference_onsets": 0
+        }
+      }
+    },
+    {
+      "case": "monitoring-review-july-01-04",
+      "changed_samples": 4,
+      "channel": "DV_pressure",
+      "cohort": "july",
+      "intended_samples": 2,
+      "item": "rulecb",
+      "trace_tests": {
+        "rulecb-0": {
+          "changed_onsets": 0,
+          "longest_qualifying_run": 0,
+          "reference_onsets": 0
+        },
+        "rulecb-1": {
+          "changed_onsets": 0,
+          "longest_qualifying_run": 1,
+          "reference_onsets": 0
+        }
+      }
+    },
+    {
+      "case": "monitoring-review-july-01-04",
+      "changed_samples": 5,
+      "channel": "DV_pressure",
+      "cohort": "july",
+      "intended_samples": 3,
+      "item": "rulecc",
+      "trace_tests": {
+        "rulecc-0": {
+          "changed_onsets": 0,
+          "longest_qualifying_run": 0,
+          "reference_onsets": 0
+        },
+        "rulecc-1": {
+          "changed_onsets": 0,
+          "longest_qualifying_run": 1,
+          "reference_onsets": 0
+        }
+      }
+    },
+    {
+      "case": "monitoring-review-july-05-02",
+      "changed_samples": 4,
+      "channel": "DV_pressure",
+      "cohort": "july",
+      "intended_samples": 2,
+      "item": "rulecb",
+      "trace_tests": {
+        "rulecb-0": {
+          "changed_onsets": 0,
+          "longest_qualifying_run": 0,
+          "reference_onsets": 0
+        },
+        "rulecb-1": {
+          "changed_onsets": 0,
+          "longest_qualifying_run": 1,
+          "reference_onsets": 0
+        }
+      }
+    },
+    {
+      "case": "monitoring-review-july-06-03",
+      "changed_samples": 4,
+      "channel": "DV_pressure",
+      "cohort": "july",
+      "intended_samples": 2,
+      "item": "rulecb",
+      "trace_tests": {
+        "rulecb-0": {
+          "changed_onsets": 0,
+          "longest_qualifying_run": 0,
+          "reference_onsets": 0
+        },
+        "rulecb-1": {
+          "changed_onsets": 0,
+          "longest_qualifying_run": 1,
+          "reference_onsets": 0
+        }
+      }
+    }
+  ],
+  "modeled_checkpoint_contrasts": {
+    "document": {
+      "reclaim_focused_vs_reclaim_uniform": {
+        "by_cohort": {},
+        "histories": 24,
+        "interval_95": [
+          -0.25,
+          0.3333333333333333
+        ],
+        "mean": 0.041666666666666664
+      },
+      "reclaim_focused_vs_selected_only": {
+        "by_cohort": {},
+        "histories": 24,
+        "interval_95": [
+          -0.16666666666666666,
+          0.6666666666666666
+        ],
+        "mean": 0.25
+      },
+      "reclaim_uniform_vs_selected_only": {
+        "by_cohort": {},
+        "histories": 24,
+        "interval_95": [
+          -0.25,
+          0.6666666666666666
+        ],
+        "mean": 0.20833333333333334
+      }
+    },
+    "monitoring": {
+      "reclaim_focused_vs_reclaim_uniform": {
+        "by_cohort": {
+          "july": 0.0,
+          "june": 0.0,
+          "may": 0.0
+        },
+        "histories": 36,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0
+      },
+      "reclaim_focused_vs_selected_only": {
+        "by_cohort": {
+          "july": 0.0,
+          "june": -0.16666666666666666,
+          "may": 0.0
+        },
+        "histories": 36,
+        "interval_95": [
+          -0.16666666666666666,
+          0.0
+        ],
+        "mean": -0.05555555555555555
+      },
+      "reclaim_uniform_vs_selected_only": {
+        "by_cohort": {
+          "july": 0.0,
+          "june": -0.16666666666666666,
+          "may": 0.0
+        },
+        "histories": 36,
+        "interval_95": [
+          -0.16666666666666666,
+          0.0
+        ],
+        "mean": -0.05555555555555555
+      }
+    }
+  },
+  "timed_decision_records_reviewed": 6120
+}

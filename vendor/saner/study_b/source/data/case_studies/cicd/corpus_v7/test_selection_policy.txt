@@ -1,0 +1,5 @@
+﻿Test Selection Policy now reserves part of the CI budget for changed deployment workflows and high-risk rollback tests. It records candidate scores, selected-set overlap, and missed impacted tests for later audits.
+
+Tests covering budget allocation, changed workflow prioritization, and false-negative reporting should be selected because the policy changes the order of execution.
+
+

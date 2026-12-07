@@ -1,0 +1,15 @@
+subject,method,checkpoint_defects,trajectory_defects,trajectory_primary_defects,audits_evaluated,audit_failure_detections,median_ms,mean_audit_ms_per_change,overruns,rankings_disagreed,alternative_runs,stage_blocks
+document,saner_scoring,137.0,452.0,452.0,0.0,0.0,14.58945,0.0,37.0,0.0,0.0,0.0
+document,recent_failure,113.0,373.0,373.0,0.0,0.0,14.3824,0.0,26.0,0.0,0.0,0.0
+document,greedy_artifacts,130.0,415.5,415.5,0.0,0.0,14.35345,0.0,26.0,0.0,0.0,0.0
+document,selected_only,118.0,386.0,386.0,0.0,0.0,14.5508,0.0,34.0,191.5,129.5,0.0
+document,uniform_audit,115.0,349.0,343.0,190.0,6.0,12.0055,0.7011700520833334,2.0,190.5,126.5,0.0
+document,focused_audit,118.0,359.0,338.5,189.5,20.5,11.9094,0.6061861979166666,2.5,188.5,123.5,0.0
+document,focused_stage,116.5,351.0,329.0,190.0,22.0,11.87265,0.5996536458333334,2.0,189.5,118.5,0.0
+monitoring,saner_scoring,22.5,78.0,78.0,0.0,0.0,21.2545,0.0,15.0,0.0,0.0,0.0
+monitoring,recent_failure,22.0,71.5,71.5,0.0,0.0,21.2265,0.0,15.5,0.0,0.0,0.0
+monitoring,greedy_artifacts,23.0,79.0,79.0,0.0,0.0,21.1874,0.0,14.0,0.0,0.0,0.0
+monitoring,selected_only,22.0,74.0,74.0,0.0,0.0,21.2109,0.0,15.5,36.0,32.5,0.0
+monitoring,uniform_audit,22.5,68.5,68.0,36.0,4.5,18.29255,1.4661722222222222,0.0,36.0,33.0,0.0
+monitoring,focused_audit,22.0,71.0,71.0,36.0,7.0,18.3582,1.5857958333333333,0.0,36.0,33.0,0.0
+monitoring,focused_stage,22.0,71.0,70.5,35.5,6.5,18.40715,1.5031555555555556,0.5,36.0,33.0,0.0

@@ -1,0 +1,61 @@
+{
+  "design": "sensors-review-extension",
+  "old_checkpoint_stride": 4,
+  "wall_repetitions": 4,
+  "audit_draw_seed": 839177,
+  "wall_monitor_per_cohort": 6,
+  "modeled_monitor_per_cohort": 12,
+  "new_document_histories": 24,
+  "persistence_subset_document_histories": 8,
+  "persistence_subset_monitor_per_cohort": 4,
+  "new_document_seed_first": 86101,
+  "monitoring_cohorts": [
+    "may",
+    "june",
+    "july"
+  ],
+  "profile_probability": 0.65,
+  "profile_sensitivity": [
+    0.25,
+    0.65,
+    0.95
+  ],
+  "budget_fractions": [
+    0.35,
+    0.5,
+    0.75
+  ],
+  "audit_reserves": [
+    0.05,
+    0.1,
+    0.22,
+    0.3
+  ],
+  "focus_weights": [
+    0,
+    0.5,
+    0.8,
+    1
+  ],
+  "historical_priors": [
+    0.05,
+    0.25,
+    0.5
+  ],
+  "switching_margins": [
+    0,
+    0.025,
+    0.1
+  ],
+  "audit_caps": [
+    1,
+    2
+  ],
+  "checkpoint_strides": [
+    2,
+    4,
+    8
+  ],
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 878311
+}

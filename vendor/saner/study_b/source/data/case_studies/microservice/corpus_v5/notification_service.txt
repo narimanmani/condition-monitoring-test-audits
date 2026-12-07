@@ -1,0 +1,7 @@
+﻿Notification Service owns customer email, SMS, and webhook delivery. It consumes order, payment, inventory, and customer-profile events and renders templates based on locale, event type, channel preference, profile version, and risk-review status.
+
+The retry policy attempts delivery five times with jittered exponential backoff. Review-instruction messages must include challenge_url and expires_at from PaymentReviewRequired. Messages that still fail are moved to a dead-letter queue with the event identifier, template name, channel, profile version, and failure reason.
+
+Notification Service must not send an order confirmation before PaymentAuthorized and InventoryReserved are both observed. It must send a payment-review instruction when PaymentReviewRequired is observed and deduplicate duplicate event identifiers for forty-eight hours.
+
+

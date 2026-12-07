@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\caption{Brier scores for predictions before original ordinary runs. The constant uses failure prevalence on development tests. Spearman's correlation compares predicted test-yield differences with reference differences in distinct defect yield at checkpoints.}
+\label{tab:calibration}
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Subject & Feedback & Executed & Unobserved & All & Constant & $\rho$\\
+\midrule
+Alarm replay & Selected-only & 0.187 & 0.129 & 0.147 & 0.107 & $-0.48$\\
+Alarm replay & Uniform & 0.217 & 0.127 & 0.148 & 0.107 & $-0.04$\\
+Alarm replay & Focused & 0.224 & 0.129 & 0.152 & 0.107 & $-0.55$\\
+Document queries & Selected-only & 0.118 & 0.068 & 0.093 & 0.063 & $-0.09$\\
+Document queries & Uniform & 0.146 & 0.078 & 0.102 & 0.063 & $-0.01$\\
+Document queries & Focused & 0.148 & 0.083 & 0.106 & 0.063 & $0.04$\\
+\bottomrule
+\end{tabular}
+\end{table}

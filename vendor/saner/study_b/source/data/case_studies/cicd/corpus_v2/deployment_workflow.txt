@@ -1,0 +1,7 @@
+﻿Deployment Workflow owns canary rollout, health checks, rollback, and production promotion. The workflow now deploys traffic in progressive stages of ten percent, twenty-five percent, fifty percent, and one hundred percent.
+
+Rollback is automatic when the canary error rate exceeds one and a half percent, when p95 latency exceeds the configured service objective for five minutes, or when synthetic checkout probes fail twice in a row. Rollback emits DeploymentRolledBack and opens an incident task.
+
+The workflow depends on signed build artifacts, environment configuration, secrets availability, observability metrics, and synthetic probe results.
+
+

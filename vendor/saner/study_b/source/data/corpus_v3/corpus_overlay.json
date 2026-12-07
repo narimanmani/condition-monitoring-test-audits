@@ -1,0 +1,7 @@
+﻿{
+  "base_corpus": "../docs",
+  "version_label": "corpus_v3",
+  "description": "Cycle 3 snapshot with a different pair of intentional document edits so later cycles still produce non-zero drift without changing every test.",
+  "remove_documents": []
+}
+

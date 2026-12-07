@@ -1,0 +1,47 @@
+# Auditing Skipped Regression Tests in Condition-Monitoring Software
+
+Reproducibility artifact for the *Sensors* manuscript by Nariman Mani, Xiaozhou Li, Shakthi Yasas Weerasinghe, Amr S. Abdelfattah, and Tomas Cerny.
+
+The study measures which seeded software defects deadline-limited regression tests detect when the scheduler audits some skipped tests. It compares immediate detections with detections at later checkpoints that use only primary tests. The alarm workflow replays recorded MetroPT-3 compressor readings. The document-query subject uses generated requirement changes and a reused local backend.
+
+## Rebuild the manuscript results
+
+The reference environment is Windows 11 with Python 3.13.13. Use GitHub CLI authenticated as an account with access to this repository. Run the following in PowerShell.
+
+```powershell
+gh repo clone narimanmani/condition-monitoring-test-audits -- --branch v1.0.0
+Set-Location condition-monitoring-test-audits
+gh release download v1.0.0 --repo narimanmani/condition-monitoring-test-audits --dir inputs --pattern metropt3.zip --pattern SANER2027_Anonymous_Reproducibility.zip
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -B scripts/reproduce.py
+```
+
+The runner rebuilds the MetroPT-3 windows from the frozen download, checks both test suites and the recorded execution evidence, and compares the regenerated analyses and all 11 LaTeX tables with the archived files. It puts the tables, analyses, and rebuilt alarm replay figure in `reproduced/`. Use `--out PATH` to choose a new output directory. The runner works from a temporary copy and leaves the archived evidence in place.
+
+The checks cover 3,990 saved decisions from the original timed experiment, 24,480 saved decisions from the expanded timed experiment, and 7,680 history-by-setting records from the fixed-cost study. These counts include repeated decisions and settings. The study compares results at the history or version-pair level, as specified in the respective protocols. The alarm walkthrough shows how a seeded software defect changes alarm outputs. Its timings and counts describe software conformance on the replay inputs.
+
+## Find the evidence
+
+| Manuscript evidence | Saved evidence | Analysis |
+| --- | --- | --- |
+| Ordinary runs, audit-free checkpoints, and measured timing | [Revised timed decisions, commitments, and oracle verdicts](review_revision/outputs/wall/) | [Paired estimates](review_revision/outputs/review_results.json), [timing CSV](review_revision/outputs/wall_timing.csv), and [checkpoint contrasts](review_revision/outputs/rq_feedback_diagnostics.json) |
+| Audit failure yield, unique detections, and changes in ranking | [Original executions](outputs/evaluation/) and [revised executions](review_revision/outputs/wall/) | [Original audit and calibration diagnostics](review_revision/outputs/archive_diagnosis.json) and [expanded audit diagnostics](review_revision/outputs/rq_feedback_diagnostics.json) |
+| Fixed-cost default and sensitivity analyses | [Modeled decisions and per-history results](review_revision/outputs/model/) | [Fixed-cost results](review_revision/outputs/review_results.json) |
+| Alarm replay, fault families, and persistence-boundary checks | [Replay windows](inputs/metropt3-windows.json) and [saved oracle verdicts](outputs/evaluation/oracles.jsonl) | [Case study](outputs/report/CASE_STUDY.md), [fault table](paper/tables/faults.tex), and [alarm replay figure](paper/figures/alarm-replay.pdf) |
+| Reused document-query calibration | [Saved calibration summaries](outputs/saner_calibration/) and [archived Study C comparison data](vendor/saner/study_c/expected_execution/) | [276-row calibration check](outputs/saner_calibration_check.json) |
+
+[Original protocol](PROTOCOL.md), [original configuration](experiment.json), [revision protocol](review_revision/PROTOCOL.md), and [revision configuration](review_revision/design.json) describe the comparisons, inputs, and measures. [Original freeze](outputs/freeze.json), [revision freeze](review_revision/outputs/wall/freeze.json), and [completion manifests](review_revision/outputs/) preserve checksums for inputs and recorded evidence. [Paper tables](paper/tables/) and the [figure script](scripts/make_alarm_figure.py) let readers trace the manuscript outputs to the analytical inputs.
+
+## Run the experiments again
+
+The commands below create new run directories using the frozen study design and development-time estimates. Run them from the repository root with the dependencies installed. Wall-clock verdict availability can change with the machine and operating-system scheduling. Use the archived reconstruction above to check the values printed in the manuscript.
+
+```powershell
+.\.venv\Scripts\python.exe -B src/run.py evaluate --output runs/original
+.\.venv\Scripts\python.exe -B src/analyze.py --run runs/original --out runs/original-report
+.\.venv\Scripts\python.exe -B review_revision/run_revision.py --output runs/wall
+.\.venv\Scripts\python.exe -B review_revision/run_model.py --wall runs/wall --output runs/model
+```
+
+See [data and code provenance](PROVENANCE.md) for the release archives, input checksums, authorship, and reuse terms.
