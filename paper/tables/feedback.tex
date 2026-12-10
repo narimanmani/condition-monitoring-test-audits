@@ -1,12 +1,12 @@
 \begin{table}[!htbp]
-\caption{Audit diagnostics from the original two timed repetitions. Disagree is the median size of the ordinary ranking disagreement. Eligible counts ordinary runs with an affordable omitted disagreement. Failures gives failing per completed audits. Unique counts audit defects absent from the same run's primary detections. Switches counts alternative rankings at checkpoints. Prior is the number of checkpoints with an earlier audited test in the disagreement. Changed counts choices that differ after removing these audit observations.}
+\caption{Audit diagnostics pooled across the two original timed repetitions. Disagree gives the median size of the symmetric difference of the packed test sets. Eligible counts runs with an affordable omitted test in that difference. Failures gives failing out of completed audits. Audit only counts distinct detections credited only to audits. Switches counts choices of the alternative ranking at checkpoints. Prior counts checkpoints with an earlier audited test in the disagreement set. Changed counts choices that differ after removing earlier audit verdicts.}
 \label{tab:feedback}
 \centering
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
 \begin{tabular}{@{}llrrrrrrr@{}}
 \toprule
-Subject & Audit & Disagree & Eligible & Failures & Unique & Switches & Prior & Changed\\
+Subject & Audit & Disagree & Eligible & Failures & Audit only & Switches & Prior & Changed\\
 \midrule
 Alarm replay & Uniform & 17 & 72/72 & 9/72 & 1 & 18/18 & 17 & 0\\
 Alarm replay & Focused & 17 & 72/72 & 14/72 & 0 & 18/18 & 16 & 0\\

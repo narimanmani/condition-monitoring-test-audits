@@ -20,3 +20,9 @@ Download these two [v1.0.0 release assets](https://github.com/narimanmani/condit
 The calibration directory in this repository contains the run-level summaries used for the 276-row comparison. The supplied archive retains the historical cell-level execution records. The [UCI download](https://archive.ics.uci.edu/static/public/791/metropt%2B3%2Bdataset.zip) is the source of the frozen MetroPT-3 ZIP.
 
 Study code and outputs carry the authors' rights. MetroPT-3, third-party source material, and installed dependencies retain their respective terms. The authors have not assigned a repository-wide redistribution license.
+
+## Reviewer archive for v1.1.0
+
+The supplementary reviewer ZIP contains saved experiment evidence, the scripts that reconstruct the manuscript analyses, and the subset of the earlier software runtime needed to execute them. The document-query fixtures are generated for this study. The ZIP excludes the older full research archive, its manuscript and third-party source corpus, and the full UCI download. The retained MetroPT-3 slices are attributed above and remain under CC BY 4.0. The archived software carries the authors' rights and is supplied here for peer review. Installed dependencies remain under their own terms.
+
+The prior v1.0.0 assets retain their original hashes and access conditions. The full reconstruction can use them to verify the original handoff, alongside v1.1.0 for the revised analysis. The reviewer ZIP reconstructs the reported figure, tables, and revised calculations from the saved decisions and retained inputs without those older ZIPs.

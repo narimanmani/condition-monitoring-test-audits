@@ -3,7 +3,7 @@
 import argparse
 from pathlib import Path
 
-from revision_data import OUTPUT
+from revision_data import OUTPUT, ROOT
 from common import read_json
 
 SUBJECTS = ("monitoring", "document")
@@ -14,15 +14,15 @@ POLICIES = {
     "greedy": "Greedy artifact coverage",
     "random": "Random",
     "duration": "Duration only",
-    "full_suite": "Full suite, fixed order",
+    "full_suite": "Fixed-order suite",
     "history_only": "Historical score only",
-    "selected_only": "Selected-only feedback",
+    "selected_only": "Primary-only",
     "fixed_uniform": "Uniform, fixed reserve",
     "fixed_focused": "Focused, fixed reserve",
-    "reclaim_uniform": "Uniform, reclaim",
-    "reclaim_focused": "Focused, reclaim",
+    "reclaim_uniform": "Uniform, time returned",
+    "reclaim_focused": "Focused, time returned",
 }
-OLD = {"selected_only": "Selected-only", "uniform_audit": "Uniform", "focused_audit": "Focused"}
+OLD = {"selected_only": "Primary-only", "uniform_audit": "Uniform", "focused_audit": "Focused"}
 
 
 def num(value, digits=2):
@@ -59,11 +59,13 @@ def table(out, name, caption, spec, header, rows, size=r"\small", wide=False, po
     )
 
 
-def wall_tables(out, wall):
+def wall_tables(out, wall, deadline):
     table(
         out, "wall",
-        "Distinct seeded software defects detected by the deadline, averaged over four timed repetitions. "
-        "Each repetition has 216 alarm changes and 192 document changes, with 54 and 48 audit-free checkpoints.",
+        "Phase-qualified distinct-defect detections, averaged over four timed repetitions. "
+        "Each repetition has 216 alarm changes with 54 audit-free checkpoints and 192 document changes "
+        "with 48 audit-free checkpoints. At checkpoints and for the fixed-order suite, the phase cutoff "
+        "is the overall deadline.",
         "@{}lrrrr@{}",
         [" & \\multicolumn{2}{c}{Alarm replay} & \\multicolumn{2}{c}{Document queries}",
          "Policy & Ordinary & Checkpoint & Ordinary & Checkpoint"],
@@ -76,16 +78,23 @@ def wall_tables(out, wall):
     effects = [
         ("reclaim_focused_vs_selected_only", "Focused audit vs. primary-only"),
         ("reclaim_uniform_vs_selected_only", "Uniform audit vs. primary-only"),
-        ("reclaim_focused_vs_fixed_focused", "Reclaim vs. fixed, focused"),
-        ("reclaim_uniform_vs_fixed_uniform", "Reclaim vs. fixed, uniform"),
+        ("reclaim_focused_vs_reclaim_uniform", "Focused vs. uniform audit"),
+        ("reclaim_focused_vs_fixed_focused", "Time returned vs. fixed, focused"),
+        ("reclaim_uniform_vs_fixed_uniform", "Time returned vs. fixed, uniform"),
     ]
+    combined = deadline["rescore"]["combined"]
     table(
         out, "effects",
-        "Paired differences in ordinary-run detections per history under shared deadlines, with "
-        "95\\% block-bootstrap intervals. The first two rows compare audits that return unused time "
-        "with primary-only testing. The remaining rows compare returning unused time with a fixed reserve.",
-        "@{}lrr@{}", ["Contrast & Alarm replay & Document queries"],
-        [[label] + [interval(wall["paired"][s][key]["ordinary"]) for s in SUBJECTS] for key, label in effects],
+        "Paired differences in ordinary-run distinct defects per change sequence, with 95\\% bootstrap "
+        "intervals over whole sequences. Phase counts verdicts meeting their execution-phase cutoff. "
+        "Overall re-scores the same executions against the overall deadline. Audits in the first three rows "
+        "return unused time. The last two rows compare reserve schedules within each audit policy.",
+        "@{}lrrrr@{}",
+        [r" & \multicolumn{2}{c}{Alarm replay} & \multicolumn{2}{c}{Document queries}",
+         "Contrast & Phase & Overall & Phase & Overall"],
+        [[label] + [interval(combined[cutoff]["paired"][subject][key]["ordinary"], 3)
+                    for subject in SUBJECTS for cutoff in ("phase", "overall")] for key, label in effects],
+        r"\scriptsize", wide=True,
     )
     for subject in SUBJECTS:
         rows = []
@@ -97,8 +106,9 @@ def wall_tables(out, wall):
             rows.append([label, *elapsed, f"{stats['overrun_runs']}/{stats['runs']}", counts])
         table(
             out, f"timing-{subject}",
-            f"{NAMES[subject]} timing in ordinary runs. Times show the 10th/50th/90th percentiles in ms. "
-            "Test times pool attempted executions. Tests gives mean planned primary/planned audit/on-time tests.",
+            f"Ordinary-run timing for {NAMES[subject].lower()}. Times give the 10th, 50th, and 90th percentiles "
+            "in milliseconds. Test times pool attempted executions. Overruns counts stages exceeding the overall "
+            "deadline. Tests gives mean counts of planned primary, planned audit, and phase-qualified tests.",
             "@{}lrrrrrr@{}", ["Policy & Ranking & Planning & Test & Stage & Overruns & Tests"], rows, r"\scriptsize", wide=True,
         )
 
@@ -120,10 +130,11 @@ def revised_checkpoint_table(out, feedback):
             rows.append([label if index == 0 else "", desc, *estimates])
     table(
         out, "checkpoint-effects",
-        "Paired differences in distinct defects per history at audit-free checkpoints, with "
-        "95\\% block-bootstrap intervals. The audited histories were acquired using a scheduler "
-        "that returned unused audit time. The comparison runs themselves use the full deadline "
-        "for primary testing. The fixed-cost rows use the default model setting.",
+        "Paired differences in distinct defects per sequence at audit-free checkpoints, with 95\\% bootstrap "
+        "intervals over whole sequences. The selector used the full deadline and each policy's complete acquired "
+        "history. The timed alarm and document panels have 18 sequences with three checkpoints and 12 sequences "
+        "with four checkpoints, respectively. At default fixed costs, the corresponding panels have 36 and 24 "
+        "sequences with the same checkpoints per sequence.",
         "@{}llrr@{}", ["Experiment & Earlier feedback & Alarm replay & Document queries"], rows,
     )
 
@@ -140,25 +151,24 @@ def revised_feedback_table(out, feedback):
             ])
     table(
         out, "revised-feedback",
-        "Audit failures and their contribution to distinct defect detection in the revised timed experiment. "
-        "Counts pool four timing repetitions. Primary counts audited defects already exposed by primary tests "
-        "before the audit. Audit only counts defects that were absent from both primary and continuation results "
-        "in the same run. The last column counts checkpoint ranking choices that change if earlier audit "
-        "verdicts are removed while keeping the logged candidate sets and the other verdicts.",
+        "Phase-qualified audit outcomes for schedules that returned unused time, pooled over four timed repetitions. "
+        "Primary counts audited defects also exposed by the initial primary tests. Audit only counts detections "
+        "missed by all other phase-qualified tests in the run. Changed choice counts checkpoint ranking choices "
+        "that change when earlier audit verdicts are removed while candidate sets and other verdicts are held fixed.",
         "@{}llrrrrr@{}",
         ["Subject & Audit & Completed & Failing & Primary & Audit only & Changed choice"],
         rows,
     )
 
 
-def diagnostics_tables(out, archived, wall):
+def diagnostics_tables(out, archived, wall, feedback, deadline):
     learning, scores = [], []
     for subject in SUBJECTS:
         for policy, label in OLD.items():
             entry = archived["learners"][subject][policy]
             predictions = entry["predictions"]
             scores.append([
-                NAMES[subject], label,
+                f"Original {NAMES[subject].lower()}", label,
                 *(num(predictions[k]["brier"], 3) for k in ("executed", "unobserved", "all")),
                 num(predictions["all"]["development_constant_brier"], 3),
                 signed(entry["paired_checkpoint_yield_spearman"]),
@@ -173,19 +183,31 @@ def diagnostics_tables(out, archived, wall):
                 ])
     table(
         out, "feedback",
-        "Audit diagnostics from the original two timed repetitions. Disagree is the median size of the ordinary "
-        "ranking disagreement. Eligible counts ordinary runs with an affordable omitted disagreement. Failures gives "
-        "failing per completed audits. Unique counts audit defects absent from the same run's primary detections. "
-        "Switches counts alternative rankings at checkpoints. Prior is the number of checkpoints with an earlier "
-        "audited test in the disagreement. Changed counts choices that differ after removing these audit observations.",
-        "@{}llrrrrrrr@{}", ["Subject & Audit & Disagree & Eligible & Failures & Unique & Switches & Prior & Changed"],
+        "Audit diagnostics pooled across the two original timed repetitions. Disagree gives the median size of the "
+        "symmetric difference of the packed test sets. Eligible counts runs with an affordable omitted test in that "
+        "difference. Failures gives failing out of completed audits. Audit only counts distinct detections credited "
+        "only to audits. Switches counts choices of the alternative ranking at checkpoints. Prior counts checkpoints "
+        "with an earlier audited test in the disagreement set. Changed counts choices that differ after removing "
+        "earlier audit verdicts.",
+        "@{}llrrrrrrr@{}", ["Subject & Audit & Disagree & Eligible & Failures & Audit only & Switches & Prior & Changed"],
         learning, r"\scriptsize",
     )
+    for subject in SUBJECTS:
+        revised = feedback["feedback_diagnostics"][subject]["reclaim_focused"]
+        predictions = revised["predictions"]
+        scores.append([
+            f"Revised {NAMES[subject].lower()}", "Focused",
+            *(f"{predictions[key]['brier']:.3f}" for key in ("executed", "unobserved", "all")),
+            f"{predictions['all']['development_constant_brier']:.3f}",
+            signed(revised["predicted_vs_distinct_spearman"]),
+        ])
     table(
         out, "calibration",
-        "Brier scores for predictions before original ordinary runs. The constant uses failure prevalence "
-        "on development tests. Spearman's correlation compares predicted test-yield differences with reference "
-        "differences in distinct defect yield at checkpoints.",
+        "Prediction error and ranking diagnostics. Original rows cover two timed repetitions. Revised rows "
+        "cover four repetitions of focused auditing with unused time returned. Brier scores use predictions "
+        "before ordinary runs and a constant forecast based on development failure prevalence. Executed denotes "
+        "phase-qualified tests. At checkpoints, the Spearman correlation relates predicted differences in failing "
+        "tests to reference differences in distinct defects.",
         "@{}llrrrrr@{}", [r"Subject & Feedback & Executed & Unobserved & All & Constant & $\rho$"], scores,
     )
     rows = []
@@ -197,28 +219,49 @@ def diagnostics_tables(out, archived, wall):
         revised = wall["monitoring_families"][family]
         rows.append([
             label, f"{original['revealed']}/{original['seeded']}", original["alarm_changing"],
-            f"{revised['revealed']}/{revised['seeded']}",
+            f"{revised['revealed']}/{revised['seeded']}", deadline["alarm_fault_outcomes"][family]["alarm_output"],
             *(num(revised["ordinary_per_repeat"][p]) for p in ("selected_only", "reclaim_uniform","reclaim_focused")),
         ])
     table(
         out, "faults",
-        "Seeded replay faults by family. Original and revised columns give full-suite detections out of seeded "
-        "faults. Alarm counts original faults that changed alarm timestamps or counts. "
-        "The revised ordinary counts are means over four timing repetitions.",
-        "@{}lrrr|rrr@{}", [
-            r" & \multicolumn{3}{c|}{Reference} & \multicolumn{3}{c}{Revised ordinary}",
-            "Software defect & Original & Alarm & Revised & Selected-only & Uniform & Focused",
+        "Seeded software defects by family. Combined gives full-suite detections out of all seeded defects. "
+        "Onset counts defects that changed the alarm onset list. Revised ordinary columns give phase-qualified "
+        "combined detections averaged over four repetitions. Both audit policies return unused time.",
+        "@{}lrr|rr|rrr@{}", [
+            r" & \multicolumn{2}{c|}{Original suite} & \multicolumn{2}{c|}{Revised suite}"
+            r" & \multicolumn{3}{c}{Revised ordinary}",
+            "Software defect & Combined & Onset & Combined & Onset & Primary-only & Uniform & Focused",
         ], rows, r"\scriptsize",
     )
 
 
-def model_tables(out, model):
+def replay_table(out, windows):
+    rows = []
+    for cohort in ("april", "may", "june", "july"):
+        for kind in ("recorded", "comparison"):
+            entry = windows[f"{cohort}/{kind}"]
+            rows.append([cohort.title(), "Event" if kind == "recorded" else "Comparison",
+                         entry["rows"], entry["first"], entry["last"],
+                         num(entry["median_gap_seconds"]), num(entry["max_gap_seconds"])])
+    table(
+        out, "replay-windows",
+        "Retained MetroPT-3 rows in the planned five-hour windows. Times use the timestamps as stored. "
+        "April supplies development data. The May, June, and July cohorts are held out from development. "
+        "Median and maximum gaps are seconds between adjacent rows within the retained window.",
+        "@{}llrllrr@{}",
+        ["Cohort & Window & Rows & First timestamp & Last timestamp & Median gap & Max. gap"],
+        rows, r"\scriptsize", wide=True,
+    )
+
+
+def model_tables(out, model, alarm_steps, document_steps):
     lookup = {(r["parameter"], r["value"], r["subject"]): r for r in model["settings"]}
     by_subject = {s: lookup["main","default",s]["policy_means"] for s in SUBJECTS}
     table(
         out, "modeled",
-        "Mean detections per generated history under the fixed costs at the default setting. Alarm and document "
-        "histories contain 12 and 16 changes, respectively. The ceiling has full current verdicts and zero ranking cost.",
+        "Mean distinct defects per change sequence at the default fixed costs. Alarm sequences have 12 changes "
+        "and document sequences have 16. The fixed-order suite row counts detections by the deadline. "
+        "The retrospective ceiling uses all current verdicts and charges no ranking cost.",
         "@{}lrrrr@{}", [
             r" & \multicolumn{2}{c}{Alarm replay} & \multicolumn{2}{c}{Document queries}",
             "Policy & Ordinary & Checkpoint & Ordinary & Checkpoint",
@@ -230,7 +273,7 @@ def model_tables(out, model):
     rows = []
     for param, label in (
         ("reserve","Reserve"), ("focus","Focused draw weight"), ("prior","Prior mean"),
-        ("margin","Switch margin"), ("cap","Audit cap"), ("stride","Checkpoint spacing"),
+        ("margin","Switch margin"), ("cap","Audit cap"),
         ("budget_fraction","Test-cost fraction"), ("profile_probability","Profile probability"),
     ):
         levels = sorted({val for name, val, _ in lookup if name == param})
@@ -243,13 +286,34 @@ def model_tables(out, model):
             rows.append([label if val == levels[0] else "", value, *cells])
     table(
         out, "sensitivity",
-        "One-factor sensitivity of detection under fixed costs. Ordinary is focused reclamation minus selected-only "
-        "feedback. Later is focused minus uniform reclamation at checkpoints. Values are mean defects per history. "
-        "The profile experiment uses the fixed smaller panel. Checkpoint spacing changes the number of checkpoints.",
+        "One-factor sensitivity of distinct-defect detection at fixed costs. Ordinary compares focused auditing with "
+        "primary-only testing. Later compares focused with uniform auditing at checkpoints. Both audit policies return "
+        "unused time. Values are mean differences per sequence. Profile probability uses the smaller matched panel.",
         "@{}llrrrr@{}", [
             r" & & \multicolumn{2}{c}{Alarm replay} & \multicolumn{2}{c}{Document queries}",
             "Parameter & Setting & Ordinary & Later & Ordinary & Later",
         ], rows, r"\scriptsize", position="H",
+    )
+    spacing_rows = []
+    for stride in sorted(v for p, v, s in lookup if p == "stride" and s == "monitoring"):
+        cells = [stride]
+        for subject, steps in zip(SUBJECTS, (alarm_steps, document_steps), strict=True):
+            count = steps // stride
+            entry = lookup["stride", stride, subject]
+            later = entry["checkpoint_focused_minus_uniform"]
+            cells.extend([count, signed(entry["ordinary_focused_minus_selected"]),
+                          signed(later, 3), signed(later / count, 3)])
+        spacing_rows.append(cells)
+    table(
+        out, "checkpoint-spacing",
+        "Fixed-cost sensitivity to checkpoint spacing. Checkpoints gives the number per sequence. "
+        "Ordinary compares focused auditing with primary-only testing per sequence. The other two contrasts "
+        "compare focused with uniform auditing at checkpoints, first per sequence and then per checkpoint. "
+        "Both audit policies return unused time.",
+        "@{}lrrrrrrrr@{}",
+        [r" & \multicolumn{4}{c}{Alarm replay} & \multicolumn{4}{c}{Document queries}",
+         "Spacing & Checkpoints & Ordinary & Per seq. & Per check & Checkpoints & Ordinary & Per seq. & Per check"],
+        spacing_rows, r"\scriptsize", wide=True, position="H",
     )
 
 
@@ -261,11 +325,14 @@ def main():
     result = read_json(OUTPUT / "review_results.json")
     archived = read_json(OUTPUT / "archive_diagnosis.json")
     feedback = read_json(OUTPUT / "rq_feedback_diagnostics.json")
-    wall_tables(args.out, result["wall"])
+    deadline = read_json(OUTPUT / "deadline_sensitivity.json")
+    config = read_json(ROOT / "experiment.json")
+    wall_tables(args.out, result["wall"], deadline)
     revised_checkpoint_table(args.out, feedback)
     revised_feedback_table(args.out, feedback)
-    diagnostics_tables(args.out, archived, result["wall"])
-    model_tables(args.out, result["model"])
+    diagnostics_tables(args.out, archived, result["wall"], feedback, deadline)
+    replay_table(args.out, deadline["replay_windows"])
+    model_tables(args.out, result["model"], config["monitoring_steps"], config["document_steps"])
 
 
 if __name__ == "__main__":

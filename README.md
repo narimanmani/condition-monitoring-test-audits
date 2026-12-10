@@ -4,12 +4,24 @@ Reproducibility artifact for the *Sensors* manuscript by Nariman Mani, Xiaozhou 
 
 The study measures which seeded software defects deadline-limited regression tests detect when the scheduler audits some skipped tests. It compares immediate detections with detections at later checkpoints that use only primary tests. The alarm workflow replays recorded MetroPT-3 compressor readings. The document-query subject uses generated requirement changes and a reused local backend.
 
-## Rebuild the manuscript results
+## Reviewer reconstruction
+
+Extract `sensors-reviewer-artifact-v1.1.0.zip` and run these commands from the extracted directory. The reference environment is Windows 11 with Python 3.13.13.
+
+~~~powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -B scripts/reproduce.py --reviewer
+~~~
+
+The archive includes the retained MetroPT-3 replay windows, saved execution decisions, oracle verdicts, the historical ranking code used by the study, and the revised analyses. It needs no GitHub account or legacy archive. The runner reconstructs the deadline availability analysis, alarm-onset and gap checks, feedback calibration, fixed-cost results, all 13 manuscript tables, and the alarm replay figure. It checks the frozen inputs and saved decision hashes and matches five reports against the versioned results. It reconstructs from archived runs. See [provenance and terms](PROVENANCE.md) for the files distributed to reviewers.
+
+## Full reconstruction
 
 The reference environment is Windows 11 with Python 3.13.13. Use GitHub CLI authenticated as an account with access to this repository. Run the following in PowerShell.
 
 ```powershell
-gh repo clone narimanmani/condition-monitoring-test-audits -- --branch v1.0.0
+gh repo clone narimanmani/condition-monitoring-test-audits -- --branch v1.1.0
 Set-Location condition-monitoring-test-audits
 gh release download v1.0.0 --repo narimanmani/condition-monitoring-test-audits --dir inputs --pattern metropt3.zip --pattern SANER2027_Anonymous_Reproducibility.zip
 python -m venv .venv
@@ -17,7 +29,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -B scripts/reproduce.py
 ```
 
-The runner rebuilds the MetroPT-3 windows from the frozen download, checks both test suites and the recorded execution evidence, and compares the regenerated analyses and all 11 LaTeX tables with the archived files. It puts the tables, analyses, and rebuilt alarm replay figure in `reproduced/`. Use `--out PATH` to choose a new output directory. The runner works from a temporary copy and leaves the archived evidence in place.
+The full runner also rebuilds the MetroPT-3 windows from the frozen download and checks the original archive and 276-row calibration handoff. It matches nine reports and the 13 LaTeX tables. The runner writes the tables, reports, and alarm replay figure to `reproduced/`. Use `--out PATH` to choose a new output directory. Both modes work in temporary copies of the inputs.
 
 The checks cover 3,990 saved decisions from the original timed experiment, 24,480 saved decisions from the expanded timed experiment, and 7,680 history-by-setting records from the fixed-cost study. These counts include repeated decisions and settings. The study compares results at the history or version-pair level, as specified in the respective protocols. The alarm walkthrough shows how a seeded software defect changes alarm outputs. Its timings and counts describe software conformance on the replay inputs.
 
@@ -26,6 +38,7 @@ The checks cover 3,990 saved decisions from the original timed experiment, 24,48
 | Manuscript evidence | Saved evidence | Analysis |
 | --- | --- | --- |
 | Ordinary runs, audit-free checkpoints, and measured timing | [Revised timed decisions, commitments, and oracle verdicts](review_revision/outputs/wall/) | [Paired estimates](review_revision/outputs/review_results.json), [timing CSV](review_revision/outputs/wall_timing.csv), and [checkpoint contrasts](review_revision/outputs/rq_feedback_diagnostics.json) |
+| Phase and overall cutoffs, alarm-onset endpoint, and gaps | [Revised executions and oracle verdicts](review_revision/outputs/wall/) and [retained windows](inputs/metropt3-windows.json) | [Deadline and gap sensitivity](review_revision/outputs/deadline_sensitivity.json) and [reconstruction](review_revision/analyze_deadlines.py) |
 | Audit failure yield, unique detections, and changes in ranking | [Original executions](outputs/evaluation/) and [revised executions](review_revision/outputs/wall/) | [Original audit and calibration diagnostics](review_revision/outputs/archive_diagnosis.json) and [expanded audit diagnostics](review_revision/outputs/rq_feedback_diagnostics.json) |
 | Fixed-cost default and sensitivity analyses | [Modeled decisions and per-history results](review_revision/outputs/model/) | [Fixed-cost results](review_revision/outputs/review_results.json) |
 | Alarm replay, fault families, and persistence-boundary checks | [Replay windows](inputs/metropt3-windows.json) and [saved oracle verdicts](outputs/evaluation/oracles.jsonl) | [Case study](outputs/report/CASE_STUDY.md), [fault table](paper/tables/faults.tex), and [alarm replay figure](paper/figures/alarm-replay.pdf) |

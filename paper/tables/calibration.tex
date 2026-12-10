@@ -1,5 +1,5 @@
 \begin{table}[!htbp]
-\caption{Brier scores for predictions before original ordinary runs. The constant uses failure prevalence on development tests. Spearman's correlation compares predicted test-yield differences with reference differences in distinct defect yield at checkpoints.}
+\caption{Prediction error and ranking diagnostics. Original rows cover two timed repetitions. Revised rows cover four repetitions of focused auditing with unused time returned. Brier scores use predictions before ordinary runs and a constant forecast based on development failure prevalence. Executed denotes phase-qualified tests. At checkpoints, the Spearman correlation relates predicted differences in failing tests to reference differences in distinct defects.}
 \label{tab:calibration}
 \centering
 \small
@@ -8,12 +8,14 @@
 \toprule
 Subject & Feedback & Executed & Unobserved & All & Constant & $\rho$\\
 \midrule
-Alarm replay & Selected-only & 0.187 & 0.129 & 0.147 & 0.107 & $-0.48$\\
-Alarm replay & Uniform & 0.217 & 0.127 & 0.148 & 0.107 & $-0.04$\\
-Alarm replay & Focused & 0.224 & 0.129 & 0.152 & 0.107 & $-0.55$\\
-Document queries & Selected-only & 0.118 & 0.068 & 0.093 & 0.063 & $-0.09$\\
-Document queries & Uniform & 0.146 & 0.078 & 0.102 & 0.063 & $-0.01$\\
-Document queries & Focused & 0.148 & 0.083 & 0.106 & 0.063 & $0.04$\\
+Original alarm replay & Primary-only & 0.187 & 0.129 & 0.147 & 0.107 & $-0.48$\\
+Original alarm replay & Uniform & 0.217 & 0.127 & 0.148 & 0.107 & $-0.04$\\
+Original alarm replay & Focused & 0.224 & 0.129 & 0.152 & 0.107 & $-0.55$\\
+Original document queries & Primary-only & 0.118 & 0.068 & 0.093 & 0.063 & $-0.09$\\
+Original document queries & Uniform & 0.146 & 0.078 & 0.102 & 0.063 & $-0.01$\\
+Original document queries & Focused & 0.148 & 0.083 & 0.106 & 0.063 & $0.04$\\
+Revised alarm replay & Focused & 0.208 & 0.129 & 0.151 & 0.111 & $-0.17$\\
+Revised document queries & Focused & 0.122 & 0.070 & 0.096 & 0.063 & $-0.09$\\
 \bottomrule
 \end{tabular}
 \end{table}

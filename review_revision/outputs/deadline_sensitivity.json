@@ -1,0 +1,1545 @@
+{
+  "additional_by_overall_cutoff": {
+    "document": {
+      "duration": {
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      },
+      "fixed_focused": {
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_combined_detections": 15,
+        "extra_ordinary_primary_tests": 113
+      },
+      "fixed_uniform": {
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_combined_detections": 10,
+        "extra_ordinary_primary_tests": 130
+      },
+      "full_suite": {
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      },
+      "greedy": {
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      },
+      "history_only": {
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      },
+      "inherited": {
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      },
+      "random": {
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      },
+      "recent": {
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      },
+      "reclaim_focused": {
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_combined_detections": 12,
+        "extra_ordinary_primary_tests": 104
+      },
+      "reclaim_uniform": {
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_audit_tests": 1,
+        "extra_ordinary_combined_detections": 10,
+        "extra_ordinary_primary_tests": 129
+      },
+      "selected_only": {
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      }
+    },
+    "monitoring": {
+      "duration": {
+        "extra_checkpoint_alarm_only_detections": 0,
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_alarm_only_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      },
+      "fixed_focused": {
+        "extra_checkpoint_alarm_only_detections": 0,
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_alarm_only_detections": 36,
+        "extra_ordinary_combined_detections": 39,
+        "extra_ordinary_primary_tests": 523
+      },
+      "fixed_uniform": {
+        "extra_checkpoint_alarm_only_detections": 0,
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_alarm_only_detections": 28,
+        "extra_ordinary_combined_detections": 26,
+        "extra_ordinary_primary_tests": 497
+      },
+      "full_suite": {
+        "extra_checkpoint_alarm_only_detections": 0,
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_alarm_only_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      },
+      "greedy": {
+        "extra_checkpoint_alarm_only_detections": 0,
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_alarm_only_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      },
+      "history_only": {
+        "extra_checkpoint_alarm_only_detections": 0,
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_alarm_only_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      },
+      "inherited": {
+        "extra_checkpoint_alarm_only_detections": 0,
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_alarm_only_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      },
+      "random": {
+        "extra_checkpoint_alarm_only_detections": 0,
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_alarm_only_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      },
+      "recent": {
+        "extra_checkpoint_alarm_only_detections": 0,
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_alarm_only_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      },
+      "reclaim_focused": {
+        "extra_checkpoint_alarm_only_detections": 0,
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_alarm_only_detections": 41,
+        "extra_ordinary_combined_detections": 36,
+        "extra_ordinary_primary_tests": 510
+      },
+      "reclaim_uniform": {
+        "extra_checkpoint_alarm_only_detections": 0,
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_alarm_only_detections": 44,
+        "extra_ordinary_combined_detections": 47,
+        "extra_ordinary_primary_tests": 494
+      },
+      "selected_only": {
+        "extra_checkpoint_alarm_only_detections": 0,
+        "extra_checkpoint_combined_detections": 0,
+        "extra_ordinary_alarm_only_detections": 0,
+        "extra_ordinary_combined_detections": 0
+      }
+    }
+  },
+  "alarm_fault_outcomes": {
+    "channel_mapping": {
+      "alarm_output": 189,
+      "missed": 0,
+      "numeric_only": 0
+    },
+    "normalization": {
+      "alarm_output": 167,
+      "missed": 0,
+      "numeric_only": 16
+    },
+    "persistence": {
+      "alarm_output": 163,
+      "missed": 5,
+      "numeric_only": 0
+    }
+  },
+  "gap_reset_seconds": 60,
+  "gap_sensitivity_by_cohort": {
+    "july": {
+      "different_onset_lists": 258,
+      "different_onset_verdicts": 0,
+      "different_seeded_onset_lists": 52,
+      "seeded_tests": 360,
+      "tests": 2592,
+      "tests_with_gap": 774
+    },
+    "june": {
+      "seeded_tests": 360,
+      "tests": 2592
+    },
+    "may": {
+      "different_onset_lists": 1,
+      "different_onset_verdicts": 0,
+      "different_seeded_onset_lists": 0,
+      "seeded_tests": 360,
+      "tests": 2592,
+      "tests_with_gap": 18
+    }
+  },
+  "replay_windows": {
+    "april/comparison": {
+      "content_sha256": "9286d9146deaea6f8c61d6131fcdeef71b6c8c84ce45177faab3e260d9f1c134",
+      "duplicate_timestamps": 0,
+      "first": "2020-04-11 00:00:00",
+      "gaps_over_30_seconds": 2,
+      "last": "2020-04-11 04:59:58",
+      "max_gap_seconds": 13509.0,
+      "median_gap_seconds": 10.0,
+      "planned_range": [
+        "2020-04-11 00:00:00",
+        "2020-04-11 05:00:00"
+      ],
+      "rows": 329
+    },
+    "april/recorded": {
+      "content_sha256": "b1873945b884ed78a18342c35f27854ab0dab935cbc047862d609418a1679ac5",
+      "duplicate_timestamps": 0,
+      "first": "2020-04-18 00:00:01",
+      "gaps_over_30_seconds": 1,
+      "last": "2020-04-18 04:59:53",
+      "max_gap_seconds": 352.0,
+      "median_gap_seconds": 10.0,
+      "planned_range": [
+        "2020-04-18 00:00:00",
+        "2020-04-18 05:00:00"
+      ],
+      "rows": 1762
+    },
+    "july/comparison": {
+      "content_sha256": "a087fb2eefd89367b1cdb7a9a2570399eaa2ed0b8f6cd66fedf41a1ccb3e468d",
+      "duplicate_timestamps": 0,
+      "first": "2020-07-08 15:20:51",
+      "gaps_over_30_seconds": 0,
+      "last": "2020-07-08 19:29:50",
+      "max_gap_seconds": 10.0,
+      "median_gap_seconds": 10.0,
+      "planned_range": [
+        "2020-07-08 14:30:00",
+        "2020-07-08 19:30:00"
+      ],
+      "rows": 1508
+    },
+    "july/recorded": {
+      "content_sha256": "4ac1d0101e2b1172da2784259929108ec565521a8fb31aff0488feac7910a2e8",
+      "duplicate_timestamps": 0,
+      "first": "2020-07-15 14:30:00",
+      "gaps_over_30_seconds": 1,
+      "last": "2020-07-15 19:29:54",
+      "max_gap_seconds": 139.0,
+      "median_gap_seconds": 10.0,
+      "planned_range": [
+        "2020-07-15 14:30:00",
+        "2020-07-15 19:30:00"
+      ],
+      "rows": 1803
+    },
+    "june/comparison": {
+      "content_sha256": "1ad799cdfe8a31a4f26f0917f7d5698e42cc26fe469f070bda2ad939545705d8",
+      "duplicate_timestamps": 0,
+      "first": "2020-05-29 10:00:06",
+      "gaps_over_30_seconds": 0,
+      "last": "2020-05-29 14:59:58",
+      "max_gap_seconds": 10.0,
+      "median_gap_seconds": 10.0,
+      "planned_range": [
+        "2020-05-29 10:00:00",
+        "2020-05-29 15:00:00"
+      ],
+      "rows": 1816
+    },
+    "june/recorded": {
+      "content_sha256": "cfbfe0e0e446001a6ba00e29a75f168838cf83813166eefae853f09228183f76",
+      "duplicate_timestamps": 0,
+      "first": "2020-06-05 10:00:04",
+      "gaps_over_30_seconds": 0,
+      "last": "2020-06-05 14:59:57",
+      "max_gap_seconds": 10.0,
+      "median_gap_seconds": 10.0,
+      "planned_range": [
+        "2020-06-05 10:00:00",
+        "2020-06-05 15:00:00"
+      ],
+      "rows": 1816
+    },
+    "may/comparison": {
+      "content_sha256": "2637ce62968dd0335c785a23de8cd80a920ca9c2a1de00829cd099390617a3f4",
+      "duplicate_timestamps": 0,
+      "first": "2020-05-23 00:05:05",
+      "gaps_over_30_seconds": 1,
+      "last": "2020-05-23 04:29:56",
+      "max_gap_seconds": 1837.0,
+      "median_gap_seconds": 10.0,
+      "planned_range": [
+        "2020-05-22 23:30:00",
+        "2020-05-23 04:30:00"
+      ],
+      "rows": 1420
+    },
+    "may/recorded": {
+      "content_sha256": "066925b4e22ea4c7e5e4a22c406fbc42c3fd0bab75eae69c85a39b096cc944e5",
+      "duplicate_timestamps": 0,
+      "first": "2020-05-29 23:30:08",
+      "gaps_over_30_seconds": 0,
+      "last": "2020-05-30 04:29:52",
+      "max_gap_seconds": 12.0,
+      "median_gap_seconds": 10.0,
+      "planned_range": [
+        "2020-05-29 23:30:00",
+        "2020-05-30 04:30:00"
+      ],
+      "rows": 1815
+    }
+  },
+  "rescore": {
+    "alarm_only": {
+      "overall": {
+        "paired": {
+          "monitoring": {
+            "greedy_vs_reclaim_focused": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.3333333333333333,
+                  "june": 0.20833333333333334,
+                  "may": 0.4583333333333333
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.20833333333333334,
+                  0.4722222222222222
+                ],
+                "mean": 0.3333333333333333
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 2.2916666666666665,
+                  "june": 1.4166666666666667,
+                  "may": 0.625
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.8607638888888892,
+                  2.013888888888889
+                ],
+                "mean": 1.4444444444444444
+              }
+            },
+            "reclaim_focused_vs_fixed_focused": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.16666666666666666,
+                  "june": 0.041666666666666664,
+                  "may": 0.125
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.027777777777777776,
+                  0.23645833333332827
+                ],
+                "mean": 0.1111111111111111
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 0.75,
+                  "june": 1.1666666666666667,
+                  "may": 1.3333333333333333
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.6944444444444444,
+                  1.4583333333333333
+                ],
+                "mean": 1.0833333333333333
+              }
+            },
+            "reclaim_focused_vs_reclaim_uniform": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.08333333333333333,
+                  "june": 0.16666666666666666,
+                  "may": -0.08333333333333333
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.09722222222222222,
+                  0.2222222222222222
+                ],
+                "mean": 0.05555555555555555
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 0.125,
+                  "june": 0.2916666666666667,
+                  "may": 0.875
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.06944444444444445,
+                  0.8055555555555556
+                ],
+                "mean": 0.4305555555555556
+              }
+            },
+            "reclaim_focused_vs_selected_only": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.2916666666666667,
+                  "june": 0.20833333333333334,
+                  "may": -0.125
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.027777777777777776,
+                  0.2777777777777778
+                ],
+                "mean": 0.125
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": -0.25,
+                  "june": 0.041666666666666664,
+                  "may": 0.7916666666666666
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.18055555555555555,
+                  0.5972222222222222
+                ],
+                "mean": 0.19444444444444445
+              }
+            },
+            "reclaim_uniform_vs_fixed_uniform": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.20833333333333334,
+                  "june": 0.041666666666666664,
+                  "may": 0.041666666666666664
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.041666666666666664,
+                  0.25
+                ],
+                "mean": 0.09722222222222222
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 0.5416666666666666,
+                  "june": 1.2083333333333333,
+                  "may": 1.7083333333333333
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.8194444444444444,
+                  1.5
+                ],
+                "mean": 1.1527777777777777
+              }
+            },
+            "reclaim_uniform_vs_selected_only": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.20833333333333334,
+                  "june": 0.041666666666666664,
+                  "may": -0.041666666666666664
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.125,
+                  0.25
+                ],
+                "mean": 0.06944444444444445
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": -0.375,
+                  "june": -0.25,
+                  "may": -0.08333333333333333
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.6111111111111112,
+                  0.09722222222222222
+                ],
+                "mean": -0.2361111111111111
+              }
+            }
+          }
+        },
+        "totals_per_repeat": {
+          "monitoring": {
+            "duration": {
+              "checkpoint": 113,
+              "ordinary": 375
+            },
+            "fixed_focused": {
+              "checkpoint": 117.75,
+              "ordinary": 381.5
+            },
+            "fixed_uniform": {
+              "checkpoint": 117,
+              "ordinary": 372.5
+            },
+            "full_suite": {
+              "checkpoint": 65.25,
+              "ordinary": 228.75
+            },
+            "greedy": {
+              "checkpoint": 125.75,
+              "ordinary": 427
+            },
+            "history_only": {
+              "checkpoint": 88.75,
+              "ordinary": 293.25
+            },
+            "inherited": {
+              "checkpoint": 128.25,
+              "ordinary": 426.5
+            },
+            "random": {
+              "checkpoint": 81,
+              "ordinary": 281.5
+            },
+            "recent": {
+              "checkpoint": 108.75,
+              "ordinary": 375.75
+            },
+            "reclaim_focused": {
+              "checkpoint": 119.75,
+              "ordinary": 401
+            },
+            "reclaim_uniform": {
+              "checkpoint": 118.75,
+              "ordinary": 393.25
+            },
+            "selected_only": {
+              "checkpoint": 117.5,
+              "ordinary": 397.5
+            }
+          }
+        }
+      },
+      "phase": {
+        "paired": {
+          "monitoring": {
+            "greedy_vs_reclaim_focused": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.3333333333333333,
+                  "june": 0.20833333333333334,
+                  "may": 0.4583333333333333
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.20833333333333334,
+                  0.4722222222222222
+                ],
+                "mean": 0.3333333333333333
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 2.625,
+                  "june": 2.1666666666666665,
+                  "may": 1.25
+                },
+                "histories": 18,
+                "interval_95": [
+                  1.3472222222222223,
+                  2.6805555555555554
+                ],
+                "mean": 2.013888888888889
+              }
+            },
+            "reclaim_focused_vs_fixed_focused": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.16666666666666666,
+                  "june": 0.041666666666666664,
+                  "may": 0.125
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.027777777777777776,
+                  0.23645833333332827
+                ],
+                "mean": 0.1111111111111111
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 0.9166666666666666,
+                  "june": 0.9583333333333334,
+                  "may": 1.1666666666666667
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.5833333333333334,
+                  1.4305555555555556
+                ],
+                "mean": 1.0138888888888888
+              }
+            },
+            "reclaim_focused_vs_reclaim_uniform": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.08333333333333333,
+                  "june": 0.16666666666666666,
+                  "may": -0.08333333333333333
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.09722222222222222,
+                  0.2222222222222222
+                ],
+                "mean": 0.05555555555555555
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 0.4583333333333333,
+                  "june": 0.25,
+                  "may": 0.7083333333333334
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.027777777777777776,
+                  0.9861111111111112
+                ],
+                "mean": 0.4722222222222222
+              }
+            },
+            "reclaim_focused_vs_selected_only": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.2916666666666667,
+                  "june": 0.20833333333333334,
+                  "may": -0.125
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.027777777777777776,
+                  0.2777777777777778
+                ],
+                "mean": 0.125
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": -0.5833333333333334,
+                  "june": -0.7083333333333334,
+                  "may": 0.16666666666666666
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.8611111111111112,
+                  0.09722222222222222
+                ],
+                "mean": -0.375
+              }
+            },
+            "reclaim_uniform_vs_fixed_uniform": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.20833333333333334,
+                  "june": 0.041666666666666664,
+                  "may": 0.041666666666666664
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.041666666666666664,
+                  0.25
+                ],
+                "mean": 0.09722222222222222
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 0.08333333333333333,
+                  "june": 0.9583333333333334,
+                  "may": 1.75
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.5277777777777778,
+                  1.375
+                ],
+                "mean": 0.9305555555555556
+              }
+            },
+            "reclaim_uniform_vs_selected_only": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.20833333333333334,
+                  "june": 0.041666666666666664,
+                  "may": -0.041666666666666664
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.125,
+                  0.25
+                ],
+                "mean": 0.06944444444444445
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": -1.0416666666666667,
+                  "june": -0.9583333333333334,
+                  "may": -0.5416666666666666
+                },
+                "histories": 18,
+                "interval_95": [
+                  -1.3472222222222223,
+                  -0.4166666666666667
+                ],
+                "mean": -0.8472222222222222
+              }
+            }
+          }
+        },
+        "totals_per_repeat": {
+          "monitoring": {
+            "duration": {
+              "checkpoint": 113,
+              "ordinary": 375
+            },
+            "fixed_focused": {
+              "checkpoint": 117.75,
+              "ordinary": 372.5
+            },
+            "fixed_uniform": {
+              "checkpoint": 117,
+              "ordinary": 365.5
+            },
+            "full_suite": {
+              "checkpoint": 65.25,
+              "ordinary": 228.75
+            },
+            "greedy": {
+              "checkpoint": 125.75,
+              "ordinary": 427
+            },
+            "history_only": {
+              "checkpoint": 88.75,
+              "ordinary": 293.25
+            },
+            "inherited": {
+              "checkpoint": 128.25,
+              "ordinary": 426.5
+            },
+            "random": {
+              "checkpoint": 81,
+              "ordinary": 281.5
+            },
+            "recent": {
+              "checkpoint": 108.75,
+              "ordinary": 375.75
+            },
+            "reclaim_focused": {
+              "checkpoint": 119.75,
+              "ordinary": 390.75
+            },
+            "reclaim_uniform": {
+              "checkpoint": 118.75,
+              "ordinary": 382.25
+            },
+            "selected_only": {
+              "checkpoint": 117.5,
+              "ordinary": 397.5
+            }
+          }
+        }
+      }
+    },
+    "combined": {
+      "overall": {
+        "paired": {
+          "document": {
+            "greedy_vs_reclaim_focused": {
+              "checkpoint": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  0.3333333333333333,
+                  1.4375
+                ],
+                "mean": 0.9166666666666666
+              },
+              "ordinary": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  0.4375,
+                  2.2708333333333335
+                ],
+                "mean": 1.3333333333333333
+              }
+            },
+            "reclaim_focused_vs_fixed_focused": {
+              "checkpoint": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  -0.14583333333333334,
+                  0.16666666666666666
+                ],
+                "mean": 0.0
+              },
+              "ordinary": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  3.4375,
+                  4.479166666666667
+                ],
+                "mean": 3.9166666666666665
+              }
+            },
+            "reclaim_focused_vs_reclaim_uniform": {
+              "checkpoint": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  -0.25,
+                  0.3125
+                ],
+                "mean": 0.020833333333333332
+              },
+              "ordinary": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  0.1875,
+                  1.5833333333333333
+                ],
+                "mean": 0.8333333333333334
+              }
+            },
+            "reclaim_focused_vs_selected_only": {
+              "checkpoint": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  -0.4166666666666667,
+                  0.2916666666666667
+                ],
+                "mean": -0.0625
+              },
+              "ordinary": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  0.75,
+                  2.5208333333333335
+                ],
+                "mean": 1.6458333333333333
+              }
+            },
+            "reclaim_uniform_vs_fixed_uniform": {
+              "checkpoint": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  -0.20833333333333334,
+                  0.375
+                ],
+                "mean": 0.0625
+              },
+              "ordinary": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  3.3541666666666665,
+                  4.5625
+                ],
+                "mean": 3.9791666666666665
+              }
+            },
+            "reclaim_uniform_vs_selected_only": {
+              "checkpoint": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  -0.3125,
+                  0.14583333333333334
+                ],
+                "mean": -0.08333333333333333
+              },
+              "ordinary": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  0.14583333333333334,
+                  1.5
+                ],
+                "mean": 0.8125
+              }
+            }
+          },
+          "monitoring": {
+            "greedy_vs_reclaim_focused": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.3333333333333333,
+                  "june": 0.2916666666666667,
+                  "may": 0.625
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.2222222222222222,
+                  0.625
+                ],
+                "mean": 0.4166666666666667
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 2.5833333333333335,
+                  "june": 1.875,
+                  "may": 2.125
+                },
+                "histories": 18,
+                "interval_95": [
+                  1.5972222222222223,
+                  2.763888888888889
+                ],
+                "mean": 2.1944444444444446
+              }
+            },
+            "reclaim_focused_vs_fixed_focused": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.16666666666666666,
+                  "june": 0.125,
+                  "may": 0.125
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.0,
+                  0.2777777777777778
+                ],
+                "mean": 0.1388888888888889
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 0.7916666666666666,
+                  "june": 1.1666666666666667,
+                  "may": 1.5416666666666667
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.8194444444444444,
+                  1.4864583333333283
+                ],
+                "mean": 1.1666666666666667
+              }
+            },
+            "reclaim_focused_vs_reclaim_uniform": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.08333333333333333,
+                  "june": 0.20833333333333334,
+                  "may": -0.08333333333333333
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.1111111111111111,
+                  0.25
+                ],
+                "mean": 0.06944444444444445
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 0.0,
+                  "june": 0.3333333333333333,
+                  "may": 0.2916666666666667
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.08333333333333333,
+                  0.5
+                ],
+                "mean": 0.20833333333333334
+              }
+            },
+            "reclaim_focused_vs_selected_only": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.2916666666666667,
+                  "june": 0.20833333333333334,
+                  "may": -0.125
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.027777777777777776,
+                  0.2916666666666667
+                ],
+                "mean": 0.125
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": -0.4166666666666667,
+                  "june": -0.041666666666666664,
+                  "may": -0.16666666666666666
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.5138888888888888,
+                  0.1111111111111111
+                ],
+                "mean": -0.20833333333333334
+              }
+            },
+            "reclaim_uniform_vs_fixed_uniform": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.25,
+                  "june": 0.041666666666666664,
+                  "may": 0.0
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.05555555555555555,
+                  0.25
+                ],
+                "mean": 0.09722222222222222
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 0.75,
+                  "june": 1.375,
+                  "may": 1.6666666666666667
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.9305555555555556,
+                  1.6111111111111112
+                ],
+                "mean": 1.2638888888888888
+              }
+            },
+            "reclaim_uniform_vs_selected_only": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.20833333333333334,
+                  "june": 0.0,
+                  "may": -0.041666666666666664
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.1388888888888889,
+                  0.2361111111111111
+                ],
+                "mean": 0.05555555555555555
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": -0.4166666666666667,
+                  "june": -0.375,
+                  "may": -0.4583333333333333
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.8055555555555556,
+                  -0.05555555555555555
+                ],
+                "mean": -0.4166666666666667
+              }
+            }
+          }
+        },
+        "totals_per_repeat": {
+          "document": {
+            "duration": {
+              "checkpoint": 114.75,
+              "ordinary": 381.75
+            },
+            "fixed_focused": {
+              "checkpoint": 118.75,
+              "ordinary": 357.25
+            },
+            "fixed_uniform": {
+              "checkpoint": 117.75,
+              "ordinary": 346.5
+            },
+            "full_suite": {
+              "checkpoint": 105.25,
+              "ordinary": 351
+            },
+            "greedy": {
+              "checkpoint": 129.75,
+              "ordinary": 420.25
+            },
+            "history_only": {
+              "checkpoint": 101,
+              "ordinary": 344.5
+            },
+            "inherited": {
+              "checkpoint": 142.25,
+              "ordinary": 458.75
+            },
+            "random": {
+              "checkpoint": 109.75,
+              "ordinary": 338.75
+            },
+            "recent": {
+              "checkpoint": 112.75,
+              "ordinary": 379.5
+            },
+            "reclaim_focused": {
+              "checkpoint": 118.75,
+              "ordinary": 404.25
+            },
+            "reclaim_uniform": {
+              "checkpoint": 118.5,
+              "ordinary": 394.25
+            },
+            "selected_only": {
+              "checkpoint": 119.5,
+              "ordinary": 384.5
+            }
+          },
+          "monitoring": {
+            "duration": {
+              "checkpoint": 133.25,
+              "ordinary": 431
+            },
+            "fixed_focused": {
+              "checkpoint": 140.25,
+              "ordinary": 433.75
+            },
+            "fixed_uniform": {
+              "checkpoint": 139.75,
+              "ordinary": 428.25
+            },
+            "full_suite": {
+              "checkpoint": 70.25,
+              "ordinary": 248.25
+            },
+            "greedy": {
+              "checkpoint": 150.25,
+              "ordinary": 494.25
+            },
+            "history_only": {
+              "checkpoint": 104.5,
+              "ordinary": 344.25
+            },
+            "inherited": {
+              "checkpoint": 136.25,
+              "ordinary": 453.25
+            },
+            "random": {
+              "checkpoint": 97.75,
+              "ordinary": 338.75
+            },
+            "recent": {
+              "checkpoint": 129.25,
+              "ordinary": 431
+            },
+            "reclaim_focused": {
+              "checkpoint": 142.75,
+              "ordinary": 454.75
+            },
+            "reclaim_uniform": {
+              "checkpoint": 141.5,
+              "ordinary": 451
+            },
+            "selected_only": {
+              "checkpoint": 140.5,
+              "ordinary": 458.5
+            }
+          }
+        }
+      },
+      "phase": {
+        "paired": {
+          "document": {
+            "greedy_vs_reclaim_focused": {
+              "checkpoint": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  0.3333333333333333,
+                  1.4375
+                ],
+                "mean": 0.9166666666666666
+              },
+              "ordinary": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  0.6875,
+                  2.5
+                ],
+                "mean": 1.5833333333333333
+              }
+            },
+            "reclaim_focused_vs_fixed_focused": {
+              "checkpoint": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  -0.14583333333333334,
+                  0.16666666666666666
+                ],
+                "mean": 0.0
+              },
+              "ordinary": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  3.5,
+                  4.5
+                ],
+                "mean": 3.9791666666666665
+              }
+            },
+            "reclaim_focused_vs_reclaim_uniform": {
+              "checkpoint": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  -0.25,
+                  0.3125
+                ],
+                "mean": 0.020833333333333332
+              },
+              "ordinary": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  0.0625,
+                  1.6041666666666667
+                ],
+                "mean": 0.7916666666666666
+              }
+            },
+            "reclaim_focused_vs_selected_only": {
+              "checkpoint": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  -0.4166666666666667,
+                  0.2916666666666667
+                ],
+                "mean": -0.0625
+              },
+              "ordinary": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  0.5,
+                  2.2708333333333335
+                ],
+                "mean": 1.3958333333333333
+              }
+            },
+            "reclaim_uniform_vs_fixed_uniform": {
+              "checkpoint": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  -0.20833333333333334,
+                  0.375
+                ],
+                "mean": 0.0625
+              },
+              "ordinary": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  3.3541666666666665,
+                  4.583333333333333
+                ],
+                "mean": 3.9791666666666665
+              }
+            },
+            "reclaim_uniform_vs_selected_only": {
+              "checkpoint": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  -0.3125,
+                  0.14583333333333334
+                ],
+                "mean": -0.08333333333333333
+              },
+              "ordinary": {
+                "by_cohort": {},
+                "histories": 12,
+                "interval_95": [
+                  -0.125,
+                  1.3541666666666667
+                ],
+                "mean": 0.6041666666666666
+              }
+            }
+          },
+          "monitoring": {
+            "greedy_vs_reclaim_focused": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.3333333333333333,
+                  "june": 0.2916666666666667,
+                  "may": 0.625
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.2222222222222222,
+                  0.625
+                ],
+                "mean": 0.4166666666666667
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 2.9166666666666665,
+                  "june": 2.5,
+                  "may": 2.6666666666666665
+                },
+                "histories": 18,
+                "interval_95": [
+                  2.0555555555555554,
+                  3.319791666666662
+                ],
+                "mean": 2.6944444444444446
+              }
+            },
+            "reclaim_focused_vs_fixed_focused": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.16666666666666666,
+                  "june": 0.125,
+                  "may": 0.125
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.0,
+                  0.2777777777777778
+                ],
+                "mean": 0.1388888888888889
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 1.125,
+                  "june": 0.9583333333333334,
+                  "may": 1.5416666666666667
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.8194444444444444,
+                  1.5694444444444444
+                ],
+                "mean": 1.2083333333333333
+              }
+            },
+            "reclaim_focused_vs_reclaim_uniform": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.08333333333333333,
+                  "june": 0.20833333333333334,
+                  "may": -0.08333333333333333
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.1111111111111111,
+                  0.25
+                ],
+                "mean": 0.06944444444444445
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 0.375,
+                  "june": 0.4166666666666667,
+                  "may": 0.2916666666666667
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.013888888888888888,
+                  0.75
+                ],
+                "mean": 0.3611111111111111
+              }
+            },
+            "reclaim_focused_vs_selected_only": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.2916666666666667,
+                  "june": 0.20833333333333334,
+                  "may": -0.125
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.027777777777777776,
+                  0.2916666666666667
+                ],
+                "mean": 0.125
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": -0.75,
+                  "june": -0.6666666666666666,
+                  "may": -0.7083333333333334
+                },
+                "histories": 18,
+                "interval_95": [
+                  -1.0694444444444444,
+                  -0.3472222222222222
+                ],
+                "mean": -0.7083333333333334
+              }
+            },
+            "reclaim_uniform_vs_fixed_uniform": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.25,
+                  "june": 0.041666666666666664,
+                  "may": 0.0
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.05555555555555555,
+                  0.25
+                ],
+                "mean": 0.09722222222222222
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": 0.375,
+                  "june": 1.0,
+                  "may": 1.5416666666666667
+                },
+                "histories": 18,
+                "interval_95": [
+                  0.5416666666666666,
+                  1.4166666666666667
+                ],
+                "mean": 0.9722222222222222
+              }
+            },
+            "reclaim_uniform_vs_selected_only": {
+              "checkpoint": {
+                "by_cohort": {
+                  "july": 0.20833333333333334,
+                  "june": 0.0,
+                  "may": -0.041666666666666664
+                },
+                "histories": 18,
+                "interval_95": [
+                  -0.1388888888888889,
+                  0.2361111111111111
+                ],
+                "mean": 0.05555555555555555
+              },
+              "ordinary": {
+                "by_cohort": {
+                  "july": -1.125,
+                  "june": -1.0833333333333333,
+                  "may": -1.0
+                },
+                "histories": 18,
+                "interval_95": [
+                  -1.5277777777777777,
+                  -0.6666666666666666
+                ],
+                "mean": -1.0694444444444444
+              }
+            }
+          }
+        },
+        "totals_per_repeat": {
+          "document": {
+            "duration": {
+              "checkpoint": 114.75,
+              "ordinary": 381.75
+            },
+            "fixed_focused": {
+              "checkpoint": 118.75,
+              "ordinary": 353.5
+            },
+            "fixed_uniform": {
+              "checkpoint": 117.75,
+              "ordinary": 344
+            },
+            "full_suite": {
+              "checkpoint": 105.25,
+              "ordinary": 351
+            },
+            "greedy": {
+              "checkpoint": 129.75,
+              "ordinary": 420.25
+            },
+            "history_only": {
+              "checkpoint": 101,
+              "ordinary": 344.5
+            },
+            "inherited": {
+              "checkpoint": 142.25,
+              "ordinary": 458.75
+            },
+            "random": {
+              "checkpoint": 109.75,
+              "ordinary": 338.75
+            },
+            "recent": {
+              "checkpoint": 112.75,
+              "ordinary": 379.5
+            },
+            "reclaim_focused": {
+              "checkpoint": 118.75,
+              "ordinary": 401.25
+            },
+            "reclaim_uniform": {
+              "checkpoint": 118.5,
+              "ordinary": 391.75
+            },
+            "selected_only": {
+              "checkpoint": 119.5,
+              "ordinary": 384.5
+            }
+          },
+          "monitoring": {
+            "duration": {
+              "checkpoint": 133.25,
+              "ordinary": 431
+            },
+            "fixed_focused": {
+              "checkpoint": 140.25,
+              "ordinary": 424
+            },
+            "fixed_uniform": {
+              "checkpoint": 139.75,
+              "ordinary": 421.75
+            },
+            "full_suite": {
+              "checkpoint": 70.25,
+              "ordinary": 248.25
+            },
+            "greedy": {
+              "checkpoint": 150.25,
+              "ordinary": 494.25
+            },
+            "history_only": {
+              "checkpoint": 104.5,
+              "ordinary": 344.25
+            },
+            "inherited": {
+              "checkpoint": 136.25,
+              "ordinary": 453.25
+            },
+            "random": {
+              "checkpoint": 97.75,
+              "ordinary": 338.75
+            },
+            "recent": {
+              "checkpoint": 129.25,
+              "ordinary": 431
+            },
+            "reclaim_focused": {
+              "checkpoint": 142.75,
+              "ordinary": 445.75
+            },
+            "reclaim_uniform": {
+              "checkpoint": 141.5,
+              "ordinary": 439.25
+            },
+            "selected_only": {
+              "checkpoint": 140.5,
+              "ordinary": 458.5
+            }
+          }
+        }
+      }
+    }
+  }
+}

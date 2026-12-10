@@ -1,5 +1,5 @@
 \begin{table}[!htbp]
-\caption{Mean detections per generated history under the fixed costs at the default setting. Alarm and document histories contain 12 and 16 changes, respectively. The ceiling has full current verdicts and zero ranking cost.}
+\caption{Mean distinct defects per change sequence at the default fixed costs. Alarm sequences have 12 changes and document sequences have 16. The fixed-order suite row counts detections by the deadline. The retrospective ceiling uses all current verdicts and charges no ranking cost.}
 \label{tab:modeled}
 \centering
 \small
@@ -14,13 +14,13 @@ Recent failure & 29.19 & 8.69 & 34.33 & 10.38\\
 Greedy artifact coverage & 29.19 & 8.69 & 36.92 & 11.29\\
 Random & 25.14 & 7.33 & 31.79 & 10.25\\
 Duration only & 29.19 & 8.69 & 34.33 & 10.38\\
-Full suite, fixed order & 19.58 & 5.28 & 31.58 & 9.96\\
+Fixed-order suite & 19.58 & 5.28 & 31.58 & 9.96\\
 Historical score only & 25.75 & 7.39 & 31.75 & 9.83\\
-Selected-only feedback & 28.78 & 8.47 & 34.88 & 10.62\\
+Primary-only & 28.78 & 8.47 & 34.88 & 10.62\\
 Uniform, fixed reserve & 27.86 & 8.39 & 33.5 & 10.42\\
 Focused, fixed reserve & 27.86 & 8.39 & 35 & 10.38\\
-Uniform, reclaim & 28.67 & 8.42 & 34.92 & 10.83\\
-Focused, reclaim & 28.67 & 8.42 & 36 & 10.88\\
+Uniform, time returned & 28.67 & 8.42 & 34.92 & 10.83\\
+Focused, time returned & 28.67 & 8.42 & 36 & 10.88\\
 Retrospective ceiling & 29.78 & 8.89 & 39 & 12\\
 \bottomrule
 \end{tabular}

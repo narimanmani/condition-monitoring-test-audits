@@ -50,8 +50,8 @@ def alarm_replay(report, output: Path):
         ylim=(-0.40, 1.42),
         yticks=[1, 0],
         yticklabels=[
-            f"Healthy: {healthy['rule']['field']} ({len(healthy_times)})",
-            f"Changed: {changed['rule']['field']} ({len(changed_times)})",
+            f"Specified software ({len(healthy_times)} onsets)",
+            f"Changed software ({len(changed_times)} onset)",
         ],
         xlabel="Recorded time on 23 May 2020",
     )

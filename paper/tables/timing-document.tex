@@ -1,5 +1,5 @@
 \begin{table}[!htbp]
-\caption{Document queries timing in ordinary runs. Times show the 10th/50th/90th percentiles in ms. Test times pool attempted executions. Tests gives mean planned primary/planned audit/on-time tests.}
+\caption{Ordinary-run timing for document queries. Times give the 10th, 50th, and 90th percentiles in milliseconds. Test times pool attempted executions. Overruns counts stages exceeding the overall deadline. Tests gives mean counts of planned primary, planned audit, and phase-qualified tests.}
 \label{tab:timing-document}
 \begin{adjustwidth}{-\extralength}{0cm}
 \centering
@@ -14,13 +14,13 @@ Recent failure & 0.011/0.013/0.015 & 0.011/0.011/0.014 & 0.233/0.463/0.787 & 13.
 Greedy artifact coverage & 0.066/0.077/0.098 & 0.011/0.012/0.015 & 0.235/0.464/0.781 & 13.661/14.369/14.774 & 98/768 & 31/0/28.6\\
 Random & 0.02/0.023/0.028 & 0.011/0.013/0.016 & 0.234/0.504/0.88 & 13.834/14.569/14.816 & 132/768 & 29.2/0/25.7\\
 Duration only & 0.007/0.01/0.012 & 0.011/0.011/0.014 & 0.235/0.464/0.782 & 13.718/14.321/14.768 & 89/768 & 31/0/28.9\\
-Full suite, fixed order & 0.002/0.004/0.005 & 0.009/0.009/0.012 & 0.237/0.519/0.908 & 17.175/19.834/24.689 & 768/768 & 36/0/26\\
+Fixed-order suite & 0.002/0.004/0.005 & 0.009/0.009/0.012 & 0.237/0.519/0.908 & 17.175/19.834/24.689 & 768/768 & 36/0/26\\
 Historical score only & 0.029/0.033/0.039 & 0.011/0.012/0.014 & 0.234/0.495/0.868 & 13.766/14.53/14.786 & 121/768 & 29.2/0/26\\
-Selected-only feedback & 5.015/5.489/6.994 & 0.028/0.032/0.04 & 0.231/0.446/0.777 & 14.239/14.534/14.797 & 125/768 & 20.9/0/18.2\\
+Primary-only & 5.015/5.489/6.994 & 0.028/0.032/0.04 & 0.231/0.446/0.777 & 14.239/14.534/14.797 & 125/768 & 20.9/0/18.2\\
 Uniform, fixed reserve & 5.012/5.472/6.97 & 0.052/0.068/0.092 & 0.229/0.444/0.835 & 11.59/12.004/12.565 & 4/768 & 13.8/1/12.3\\
 Focused, fixed reserve & 5.011/5.466/6.899 & 0.053/0.068/0.09 & 0.229/0.435/0.81 & 11.526/11.866/12.371 & 6/768 & 13.9/1/12.4\\
-Uniform, reclaim & 5.021/5.477/6.959 & 0.054/0.069/0.091 & 0.23/0.448/0.799 & 14.343/14.597/14.821 & 152/768 & 13.9/1/17.7\\
-Focused, reclaim & 5.007/5.507/6.966 & 0.053/0.069/0.092 & 0.23/0.446/0.795 & 14.326/14.579/14.797 & 115/768 & 13.8/1/17.9\\
+Uniform, time returned & 5.021/5.477/6.959 & 0.054/0.069/0.091 & 0.23/0.448/0.799 & 14.343/14.597/14.821 & 152/768 & 13.9/1/17.7\\
+Focused, time returned & 5.007/5.507/6.966 & 0.053/0.069/0.092 & 0.23/0.446/0.795 & 14.326/14.579/14.797 & 115/768 & 13.8/1/17.9\\
 \bottomrule
 \end{tabular}
 \end{adjustwidth}

@@ -1,17 +1,17 @@
 \begin{table}[!htbp]
-\caption{Seeded replay faults by family. Original and revised columns give full-suite detections out of seeded faults. Alarm counts original faults that changed alarm timestamps or counts. The revised ordinary counts are means over four timing repetitions.}
+\caption{Seeded software defects by family. Combined gives full-suite detections out of all seeded defects. Onset counts defects that changed the alarm onset list. Revised ordinary columns give phase-qualified combined detections averaged over four repetitions. Both audit policies return unused time.}
 \label{tab:faults}
 \centering
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
-\begin{tabular}{@{}lrrr|rrr@{}}
+\begin{tabular}{@{}lrr|rr|rrr@{}}
 \toprule
- & \multicolumn{3}{c|}{Reference} & \multicolumn{3}{c}{Revised ordinary}\\
-Software defect & Original & Alarm & Revised & Selected-only & Uniform & Focused\\
+ & \multicolumn{2}{c|}{Original suite} & \multicolumn{2}{c|}{Revised suite} & \multicolumn{3}{c}{Revised ordinary}\\
+Software defect & Combined & Onset & Combined & Onset & Primary-only & Uniform & Focused\\
 \midrule
-Wrong channel mapping & 24/24 & 24 & 189/189 & 172.5 & 164.75 & 165\\
-Stale scaling & 33/33 & 31 & 183/183 & 161.75 & 153.75 & 156.75\\
-Changed persistence & 30/33 & 30 & 163/168 & 124.25 & 120.75 & 124\\
+Wrong channel mapping & 24/24 & 24 & 189/189 & 189 & 172.5 & 164.75 & 165\\
+Stale scaling & 33/33 & 31 & 183/183 & 167 & 161.75 & 153.75 & 156.75\\
+Changed persistence & 30/33 & 30 & 163/168 & 163 & 124.25 & 120.75 & 124\\
 \bottomrule
 \end{tabular}
 \end{table}
