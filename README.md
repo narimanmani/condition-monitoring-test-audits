@@ -31,6 +31,10 @@ python -m venv .venv
 
 The full runner also rebuilds the MetroPT-3 windows from the frozen download and checks the original archive and 276-row calibration handoff. It matches nine reports and the 13 LaTeX tables. The runner writes the tables, reports, and alarm replay figure to `reproduced/`. Use `--out PATH` to choose a new output directory. Both modes work in temporary copies of the inputs.
 
+## Replay-length calibration check
+
+Run `python -B scripts/check_replay_calibration.py` from the repository root. To run the check from the v1.1.0 reviewer ZIP, copy the companion `check_replay_calibration.py` release asset into the extracted `scripts/` directory first. The check reads the archived timed decisions, counts the alarm detections separately by repeat, and repeats the fixed-cost alarm comparison with comparison-test costs taken from the same-length April event tests. It holds the original deadline and the ranking and planning costs fixed. Use `--out PATH` to save the JSON results.
+
 The checks cover 3,990 saved decisions from the original timed experiment, 24,480 saved decisions from the expanded timed experiment, and 7,680 history-by-setting records from the fixed-cost study. These counts include repeated decisions and settings. The study compares results at the history or version-pair level, as specified in the respective protocols. The alarm walkthrough shows how a seeded software defect changes alarm outputs. Its timings and counts describe software conformance on the replay inputs.
 
 ## Find the evidence
