@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "If you use this artifact, cite the version you used."
 title: "Auditing Skipped Regression Tests in Condition-Monitoring Software: Reproducibility Artifact"
 type: software
-version: 1.2.0
+version: 1.2.1
 date-released: "2026-12-13"
 repository-code: "https://github.com/narimanmani/condition-monitoring-test-audits"
-repository-artifact: "https://github.com/narimanmani/condition-monitoring-test-audits/releases/tag/v1.2.0"
+repository-artifact: "https://github.com/narimanmani/condition-monitoring-test-audits/releases/tag/v1.2.1"
 authors:
   - given-names: Nariman
     family-names: Mani

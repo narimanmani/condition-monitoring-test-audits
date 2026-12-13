@@ -6,7 +6,7 @@ The study measures which seeded software defects deadline-limited regression tes
 
 ## Reviewer verification
 
-Extract `sensors-reviewer-reproducibility-v1.2.0.zip` and run these commands from the extracted directory. The reference environment is Windows 11 with Python 3.13.13.
+Extract `sensors-reviewer-reproducibility-v1.2.1.zip` and run these commands from the extracted directory. The reference environment is Windows 11 with Python 3.13.13.
 
 ~~~powershell
 python -m venv .venv
