@@ -1,0 +1,108 @@
+{
+  "inventory": {
+    "march04/comparison": {
+      "content_sha256": "11780113e62872305c93c25a3791659f4850ee2f4b6bc967df898d973ee024f7",
+      "first": "2020-03-05 00:00:02",
+      "last": "2020-03-05 04:59:55",
+      "planned_range": [
+        "2020-03-05 00:00:00",
+        "2020-03-05 05:00:00"
+      ],
+      "rows": 1816
+    },
+    "march04/recorded": {
+      "content_sha256": "bd1787d22d1a48bf56e16a379210a70dbecca32757fe428c863b3ceee2aa93e4",
+      "first": "2020-03-04 00:00:01",
+      "last": "2020-03-04 04:59:59",
+      "planned_range": [
+        "2020-03-04 00:00:00",
+        "2020-03-04 05:00:00"
+      ],
+      "rows": 1793
+    },
+    "march10/comparison": {
+      "content_sha256": "d784bac187f3b23579982e17512f7a7d554db0f029c53a1cf1977d2abef7acb8",
+      "first": "2020-03-11 00:00:07",
+      "last": "2020-03-11 04:59:58",
+      "planned_range": [
+        "2020-03-11 00:00:00",
+        "2020-03-11 05:00:00"
+      ],
+      "rows": 1816
+    },
+    "march10/recorded": {
+      "content_sha256": "d160332d81d0ab8c4368cea7c3ea3a36925012b9dfa866ee13b1578507da32f2",
+      "first": "2020-03-10 00:36:31",
+      "last": "2020-03-10 04:59:58",
+      "planned_range": [
+        "2020-03-10 00:00:00",
+        "2020-03-10 05:00:00"
+      ],
+      "rows": 1176
+    },
+    "march17/comparison": {
+      "content_sha256": "43ca605f99e7853ba3116a86543783f1ef5842fc32b9b00bf5ed9bd0e30897bf",
+      "first": "2020-03-18 00:00:04",
+      "last": "2020-03-18 04:59:56",
+      "planned_range": [
+        "2020-03-18 00:00:00",
+        "2020-03-18 05:00:00"
+      ],
+      "rows": 1816
+    },
+    "march17/recorded": {
+      "content_sha256": "a3720febad35b20e797d8f5de85da8e412f31cb2442950fcc776b24fe834870a",
+      "first": "2020-03-17 00:00:03",
+      "last": "2020-03-17 04:59:57",
+      "planned_range": [
+        "2020-03-17 00:00:00",
+        "2020-03-17 05:00:00"
+      ],
+      "rows": 1816
+    }
+  },
+  "method": {
+    "alarm_cancel_chunk_rows": 32,
+    "audit_reserve": 0.22,
+    "audit_seed": 6192027,
+    "audit_weight": 0.8,
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 7620134,
+    "checkpoint_stride": 4,
+    "conservative_quantile": 0.95,
+    "development_changes_per_sequence": 10,
+    "development_document_seeds": [
+      42151,
+      42152,
+      42153
+    ],
+    "development_traces": {
+      "march04": [
+        "2020-03-04 00:00:00",
+        "2020-03-05 00:00:00"
+      ],
+      "march10": [
+        "2020-03-10 00:00:00",
+        "2020-03-11 00:00:00"
+      ],
+      "march17": [
+        "2020-03-17 00:00:00",
+        "2020-03-18 00:00:00"
+      ]
+    },
+    "development_window_hours": 5,
+    "guard_floor_ns": 150000,
+    "guard_pad_ns": 75000,
+    "history_prior": 0.25,
+    "order_seed": 9480326,
+    "pilot_samples_per_case": 3,
+    "switch_margin": 0.025,
+    "wall_repetitions": 2
+  },
+  "sha256": {
+    "development-cases.json": "9ec4fa037275ea01ca5b0e3cb5262b9228add184c7d03762ba6c5cc51b286d68",
+    "development-traces.json": "73ca96a0f55685c8389528f078a1d5c79957f22f42cb547cbddcff3ec99d68cd",
+    "forced-stops.json": "8ad89de84524a57ad55eeeb15d574cc0a1c538ea52d5e3f202ec6e991850cef2",
+    "timing.json": "5ec7700993bd6bf6baa63876fc6b72799ddd8a06d6ca1edd923b635ba3c0754b"
+  }
+}

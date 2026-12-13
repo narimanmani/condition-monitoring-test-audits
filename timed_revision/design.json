@@ -1,0 +1,25 @@
+{
+  "development_traces": {
+    "march04": ["2020-03-04 00:00:00", "2020-03-05 00:00:00"],
+    "march10": ["2020-03-10 00:00:00", "2020-03-11 00:00:00"],
+    "march17": ["2020-03-17 00:00:00", "2020-03-18 00:00:00"]
+  },
+  "development_window_hours": 5,
+  "development_document_seeds": [42151, 42152, 42153],
+  "development_changes_per_sequence": 10,
+  "pilot_samples_per_case": 3,
+  "conservative_quantile": 0.95,
+  "guard_floor_ns": 150000,
+  "guard_pad_ns": 75000,
+  "alarm_cancel_chunk_rows": 32,
+  "audit_reserve": 0.22,
+  "audit_weight": 0.8,
+  "history_prior": 0.25,
+  "switch_margin": 0.025,
+  "audit_seed": 6192027,
+  "order_seed": 9480326,
+  "wall_repetitions": 2,
+  "checkpoint_stride": 4,
+  "bootstrap_seed": 7620134,
+  "bootstrap_draws": 10000
+}

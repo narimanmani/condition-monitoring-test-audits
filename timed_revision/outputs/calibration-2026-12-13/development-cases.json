@@ -1,0 +1,2040 @@
+{
+  "document": [
+    [
+      {
+        "affected": [
+          "assetcb",
+          "assetcc",
+          "assetcd",
+          "assetda",
+          "assetdb",
+          "assetdc",
+          "assetdd",
+          "assetde",
+          "assetdf",
+          "assetfa"
+        ],
+        "seeded": [
+          "assetda",
+          "assetdc",
+          "assetdd"
+        ],
+        "sequence": "document-review-42151",
+        "view": {
+          "case": "document-review-42151-01",
+          "declared": [
+            "assetcb",
+            "assetcc",
+            "assetcd",
+            "assetdd",
+            "assetde",
+            "assetfa"
+          ],
+          "group": "g3",
+          "index": 1,
+          "route": "corpus",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetaa",
+          "assetab",
+          "assetac",
+          "assetad",
+          "assetae",
+          "assetaf",
+          "assetbb",
+          "assetdb",
+          "assetef",
+          "assetfe"
+        ],
+        "seeded": [
+          "assetaf",
+          "assetbb",
+          "assetef"
+        ],
+        "sequence": "document-review-42151",
+        "view": {
+          "case": "document-review-42151-02",
+          "declared": [
+            "assetab",
+            "assetac",
+            "assetbb",
+            "assetdb",
+            "assetef",
+            "assetfe"
+          ],
+          "group": "g0",
+          "index": 2,
+          "route": "corpus",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetaa",
+          "assetab",
+          "assetac",
+          "assetad",
+          "assetae",
+          "assetaf",
+          "assetca",
+          "assetdb",
+          "assetea",
+          "assetfe"
+        ],
+        "seeded": [
+          "assetab",
+          "assetad",
+          "assetae"
+        ],
+        "sequence": "document-review-42151",
+        "view": {
+          "case": "document-review-42151-03",
+          "declared": [
+            "assetae",
+            "assetaf",
+            "assetca",
+            "assetdb",
+            "assetea",
+            "assetfe"
+          ],
+          "group": "g0",
+          "index": 3,
+          "route": "contract",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetae",
+          "assetbd",
+          "assetdc",
+          "assetea",
+          "assetfa",
+          "assetfb",
+          "assetfc",
+          "assetfd",
+          "assetfe",
+          "assetff"
+        ],
+        "seeded": [
+          "assetfb",
+          "assetfe",
+          "assetff"
+        ],
+        "sequence": "document-review-42151",
+        "view": {
+          "case": "document-review-42151-04",
+          "declared": [
+            "assetae",
+            "assetbd",
+            "assetdc",
+            "assetea",
+            "assetfa",
+            "assetfe"
+          ],
+          "group": "g5",
+          "index": 4,
+          "route": "contract",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetaa",
+          "assetab",
+          "assetac",
+          "assetad",
+          "assetae",
+          "assetaf",
+          "assetbf",
+          "assetdd",
+          "assetea",
+          "assetee"
+        ],
+        "seeded": [],
+        "sequence": "document-review-42151",
+        "view": {
+          "case": "document-review-42151-05",
+          "declared": [
+            "assetab",
+            "assetae",
+            "assetbf",
+            "assetdd",
+            "assetea",
+            "assetee"
+          ],
+          "group": "g0",
+          "index": 5,
+          "route": "policy",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetaa",
+          "assetba",
+          "assetbb",
+          "assetbc",
+          "assetbd",
+          "assetbe",
+          "assetbf",
+          "assetca",
+          "assetcd",
+          "assetee"
+        ],
+        "seeded": [
+          "assetba",
+          "assetbb",
+          "assetbf"
+        ],
+        "sequence": "document-review-42151",
+        "view": {
+          "case": "document-review-42151-06",
+          "declared": [
+            "assetaa",
+            "assetbc",
+            "assetbf",
+            "assetca",
+            "assetcd",
+            "assetee"
+          ],
+          "group": "g1",
+          "index": 6,
+          "route": "policy",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetaa",
+          "assetab",
+          "assetac",
+          "assetad",
+          "assetae",
+          "assetaf",
+          "assetdf",
+          "assetec",
+          "assetfd",
+          "assetff"
+        ],
+        "seeded": [
+          "assetab",
+          "assetac",
+          "assetaf"
+        ],
+        "sequence": "document-review-42151",
+        "view": {
+          "case": "document-review-42151-07",
+          "declared": [
+            "assetac",
+            "assetad",
+            "assetdf",
+            "assetec",
+            "assetfd",
+            "assetff"
+          ],
+          "group": "g0",
+          "index": 7,
+          "route": "corpus",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetaa",
+          "assetab",
+          "assetac",
+          "assetad",
+          "assetae",
+          "assetaf",
+          "assetbf",
+          "assetda",
+          "assetfb",
+          "assetff"
+        ],
+        "seeded": [
+          "assetac",
+          "assetae",
+          "assetfb"
+        ],
+        "sequence": "document-review-42151",
+        "view": {
+          "case": "document-review-42151-08",
+          "declared": [
+            "assetaa",
+            "assetac",
+            "assetbf",
+            "assetda",
+            "assetfb",
+            "assetff"
+          ],
+          "group": "g0",
+          "index": 8,
+          "route": "corpus",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetac",
+          "assetad",
+          "assetba",
+          "assetcb",
+          "assetea",
+          "asseteb",
+          "assetec",
+          "asseted",
+          "assetee",
+          "assetef"
+        ],
+        "seeded": [
+          "assetcb",
+          "asseteb",
+          "assetec"
+        ],
+        "sequence": "document-review-42151",
+        "view": {
+          "case": "document-review-42151-09",
+          "declared": [
+            "assetac",
+            "assetad",
+            "assetba",
+            "assetcb",
+            "assetee",
+            "assetef"
+          ],
+          "group": "g4",
+          "index": 9,
+          "route": "contract",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetaa",
+          "assetba",
+          "assetbb",
+          "assetbc",
+          "assetbd",
+          "assetbe",
+          "assetbf",
+          "assetda",
+          "assetef",
+          "assetfc"
+        ],
+        "seeded": [],
+        "sequence": "document-review-42151",
+        "view": {
+          "case": "document-review-42151-10",
+          "declared": [
+            "assetaa",
+            "assetba",
+            "assetbc",
+            "assetda",
+            "assetef",
+            "assetfc"
+          ],
+          "group": "g1",
+          "index": 10,
+          "route": "policy",
+          "subject": "document"
+        },
+        "window": null
+      }
+    ],
+    [
+      {
+        "affected": [
+          "assetba",
+          "assetbb",
+          "assetbf",
+          "assetda",
+          "assetdb",
+          "assetdc",
+          "assetdd",
+          "assetde",
+          "assetdf",
+          "assetea"
+        ],
+        "seeded": [
+          "assetdb",
+          "assetdd",
+          "assetdf"
+        ],
+        "sequence": "document-review-42152",
+        "view": {
+          "case": "document-review-42152-01",
+          "declared": [
+            "assetba",
+            "assetbb",
+            "assetbf",
+            "assetdb",
+            "assetdc",
+            "assetea"
+          ],
+          "group": "g3",
+          "index": 1,
+          "route": "corpus",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetbe",
+          "assetca",
+          "assetcf",
+          "assetdb",
+          "assetea",
+          "asseteb",
+          "assetec",
+          "asseted",
+          "assetee",
+          "assetef"
+        ],
+        "seeded": [
+          "assetbe",
+          "assetec",
+          "asseted"
+        ],
+        "sequence": "document-review-42152",
+        "view": {
+          "case": "document-review-42152-02",
+          "declared": [
+            "assetbe",
+            "assetca",
+            "assetcf",
+            "assetdb",
+            "assetea",
+            "assetec"
+          ],
+          "group": "g4",
+          "index": 2,
+          "route": "contract",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetac",
+          "assetba",
+          "assetbb",
+          "assetbc",
+          "assetbd",
+          "assetbe",
+          "assetbf",
+          "assetce",
+          "assetdf",
+          "asseteb"
+        ],
+        "seeded": [
+          "assetac",
+          "assetbd",
+          "assetdf"
+        ],
+        "sequence": "document-review-42152",
+        "view": {
+          "case": "document-review-42152-03",
+          "declared": [
+            "assetac",
+            "assetbb",
+            "assetbd",
+            "assetce",
+            "assetdf",
+            "asseteb"
+          ],
+          "group": "g1",
+          "index": 3,
+          "route": "policy",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetaf",
+          "assetba",
+          "assetbb",
+          "assetbc",
+          "assetbd",
+          "assetbe",
+          "assetbf",
+          "assetde",
+          "assetef",
+          "assetff"
+        ],
+        "seeded": [
+          "assetaf",
+          "assetde",
+          "assetef"
+        ],
+        "sequence": "document-review-42152",
+        "view": {
+          "case": "document-review-42152-04",
+          "declared": [
+            "assetaf",
+            "assetbc",
+            "assetbe",
+            "assetde",
+            "assetef",
+            "assetff"
+          ],
+          "group": "g1",
+          "index": 4,
+          "route": "policy",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetba",
+          "assetbf",
+          "assetcc",
+          "assetea",
+          "asseteb",
+          "assetec",
+          "asseted",
+          "assetee",
+          "assetef",
+          "assetfb"
+        ],
+        "seeded": [],
+        "sequence": "document-review-42152",
+        "view": {
+          "case": "document-review-42152-05",
+          "declared": [
+            "assetba",
+            "assetbf",
+            "assetcc",
+            "assetea",
+            "assetec",
+            "assetfb"
+          ],
+          "group": "g4",
+          "index": 5,
+          "route": "corpus",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetcb",
+          "assetcd",
+          "assetce",
+          "assetda",
+          "assetdb",
+          "assetdc",
+          "assetdd",
+          "assetde",
+          "assetdf",
+          "assetfd"
+        ],
+        "seeded": [
+          "assetcd",
+          "assetdb",
+          "assetde"
+        ],
+        "sequence": "document-review-42152",
+        "view": {
+          "case": "document-review-42152-06",
+          "declared": [
+            "assetcb",
+            "assetcd",
+            "assetce",
+            "assetdc",
+            "assetdf",
+            "assetfd"
+          ],
+          "group": "g3",
+          "index": 6,
+          "route": "corpus",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetad",
+          "assetae",
+          "assetcf",
+          "asseteb",
+          "assetfa",
+          "assetfb",
+          "assetfc",
+          "assetfd",
+          "assetfe",
+          "assetff"
+        ],
+        "seeded": [
+          "asseteb",
+          "assetfb",
+          "assetfe"
+        ],
+        "sequence": "document-review-42152",
+        "view": {
+          "case": "document-review-42152-07",
+          "declared": [
+            "assetad",
+            "assetae",
+            "assetcf",
+            "asseteb",
+            "assetfe",
+            "assetff"
+          ],
+          "group": "g5",
+          "index": 7,
+          "route": "policy",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetab",
+          "assetca",
+          "assetcb",
+          "assetcc",
+          "assetcd",
+          "assetce",
+          "assetcf",
+          "assetea",
+          "assetfc",
+          "assetfd"
+        ],
+        "seeded": [
+          "assetab",
+          "assetca",
+          "assetcc"
+        ],
+        "sequence": "document-review-42152",
+        "view": {
+          "case": "document-review-42152-08",
+          "declared": [
+            "assetab",
+            "assetca",
+            "assetce",
+            "assetea",
+            "assetfc",
+            "assetfd"
+          ],
+          "group": "g2",
+          "index": 8,
+          "route": "contract",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetab",
+          "assetbe",
+          "assetca",
+          "assetcb",
+          "assetcc",
+          "assetcd",
+          "assetce",
+          "assetcf",
+          "assetda",
+          "assetde"
+        ],
+        "seeded": [
+          "assetcd",
+          "assetce",
+          "assetde"
+        ],
+        "sequence": "document-review-42152",
+        "view": {
+          "case": "document-review-42152-09",
+          "declared": [
+            "assetab",
+            "assetbe",
+            "assetcd",
+            "assetce",
+            "assetda",
+            "assetde"
+          ],
+          "group": "g2",
+          "index": 9,
+          "route": "contract",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetca",
+          "assetcf",
+          "assetda",
+          "assetdb",
+          "assetdc",
+          "assetdd",
+          "assetde",
+          "assetdf",
+          "assetea",
+          "asseteb"
+        ],
+        "seeded": [],
+        "sequence": "document-review-42152",
+        "view": {
+          "case": "document-review-42152-10",
+          "declared": [
+            "assetca",
+            "assetcf",
+            "assetdb",
+            "assetdf",
+            "assetea",
+            "asseteb"
+          ],
+          "group": "g3",
+          "index": 10,
+          "route": "corpus",
+          "subject": "document"
+        },
+        "window": null
+      }
+    ],
+    [
+      {
+        "affected": [
+          "assetaa",
+          "assetab",
+          "assetac",
+          "assetad",
+          "assetae",
+          "assetaf",
+          "assetbc",
+          "assetbd",
+          "assetbe",
+          "asseteb"
+        ],
+        "seeded": [
+          "assetaa",
+          "assetac",
+          "assetbd"
+        ],
+        "sequence": "document-review-42153",
+        "view": {
+          "case": "document-review-42153-01",
+          "declared": [
+            "assetab",
+            "assetac",
+            "assetbc",
+            "assetbd",
+            "assetbe",
+            "asseteb"
+          ],
+          "group": "g0",
+          "index": 1,
+          "route": "policy",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetba",
+          "assetbb",
+          "assetbc",
+          "assetbd",
+          "assetbe",
+          "assetbf",
+          "assetcf",
+          "assetda",
+          "assetdf",
+          "assetec"
+        ],
+        "seeded": [
+          "assetbc",
+          "assetbe",
+          "assetcf"
+        ],
+        "sequence": "document-review-42153",
+        "view": {
+          "case": "document-review-42153-02",
+          "declared": [
+            "assetba",
+            "assetbb",
+            "assetcf",
+            "assetda",
+            "assetdf",
+            "assetec"
+          ],
+          "group": "g1",
+          "index": 2,
+          "route": "corpus",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetaa",
+          "assetae",
+          "assetbd",
+          "assetda",
+          "assetdb",
+          "assetdc",
+          "assetdd",
+          "assetde",
+          "assetdf",
+          "assetfb"
+        ],
+        "seeded": [
+          "assetae",
+          "assetdd",
+          "assetfb"
+        ],
+        "sequence": "document-review-42153",
+        "view": {
+          "case": "document-review-42153-03",
+          "declared": [
+            "assetaa",
+            "assetae",
+            "assetbd",
+            "assetdb",
+            "assetdd",
+            "assetfb"
+          ],
+          "group": "g3",
+          "index": 3,
+          "route": "corpus",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetab",
+          "assetad",
+          "assetbc",
+          "assetea",
+          "asseteb",
+          "assetec",
+          "asseted",
+          "assetee",
+          "assetef",
+          "assetfa"
+        ],
+        "seeded": [
+          "assetad",
+          "assetbc",
+          "assetef"
+        ],
+        "sequence": "document-review-42153",
+        "view": {
+          "case": "document-review-42153-04",
+          "declared": [
+            "assetab",
+            "assetad",
+            "assetbc",
+            "asseteb",
+            "assetec",
+            "assetfa"
+          ],
+          "group": "g4",
+          "index": 4,
+          "route": "contract",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetae",
+          "assetbb",
+          "assetcd",
+          "assetda",
+          "assetdb",
+          "assetdc",
+          "assetdd",
+          "assetde",
+          "assetdf",
+          "assetee"
+        ],
+        "seeded": [],
+        "sequence": "document-review-42153",
+        "view": {
+          "case": "document-review-42153-05",
+          "declared": [
+            "assetae",
+            "assetbb",
+            "assetcd",
+            "assetdb",
+            "assetdc",
+            "assetee"
+          ],
+          "group": "g3",
+          "index": 5,
+          "route": "corpus",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetaa",
+          "assetad",
+          "assetbb",
+          "assetdc",
+          "assetfa",
+          "assetfb",
+          "assetfc",
+          "assetfd",
+          "assetfe",
+          "assetff"
+        ],
+        "seeded": [
+          "assetfa",
+          "assetfe",
+          "assetff"
+        ],
+        "sequence": "document-review-42153",
+        "view": {
+          "case": "document-review-42153-06",
+          "declared": [
+            "assetaa",
+            "assetad",
+            "assetbb",
+            "assetdc",
+            "assetfc",
+            "assetff"
+          ],
+          "group": "g5",
+          "index": 6,
+          "route": "corpus",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetaa",
+          "assetab",
+          "assetac",
+          "assetad",
+          "assetae",
+          "assetaf",
+          "assetbf",
+          "assetcc",
+          "assetdc",
+          "assetfd"
+        ],
+        "seeded": [
+          "assetaa",
+          "assetad",
+          "assetdc"
+        ],
+        "sequence": "document-review-42153",
+        "view": {
+          "case": "document-review-42153-07",
+          "declared": [
+            "assetae",
+            "assetaf",
+            "assetbf",
+            "assetcc",
+            "assetdc",
+            "assetfd"
+          ],
+          "group": "g0",
+          "index": 7,
+          "route": "policy",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetaa",
+          "assetab",
+          "assetac",
+          "assetad",
+          "assetae",
+          "assetaf",
+          "assetdd",
+          "assetde",
+          "assetee",
+          "assetfd"
+        ],
+        "seeded": [
+          "assetad",
+          "assetdd",
+          "assetfd"
+        ],
+        "sequence": "document-review-42153",
+        "view": {
+          "case": "document-review-42153-08",
+          "declared": [
+            "assetac",
+            "assetad",
+            "assetdd",
+            "assetde",
+            "assetee",
+            "assetfd"
+          ],
+          "group": "g0",
+          "index": 8,
+          "route": "policy",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetaf",
+          "assetbd",
+          "assetbf",
+          "assetca",
+          "assetcb",
+          "assetcc",
+          "assetcd",
+          "assetce",
+          "assetcf",
+          "assetfa"
+        ],
+        "seeded": [
+          "assetbd",
+          "assetbf",
+          "assetce"
+        ],
+        "sequence": "document-review-42153",
+        "view": {
+          "case": "document-review-42153-09",
+          "declared": [
+            "assetaf",
+            "assetbd",
+            "assetbf",
+            "assetcb",
+            "assetcf",
+            "assetfa"
+          ],
+          "group": "g2",
+          "index": 9,
+          "route": "contract",
+          "subject": "document"
+        },
+        "window": null
+      },
+      {
+        "affected": [
+          "assetae",
+          "assetba",
+          "assetda",
+          "assetdc",
+          "assetea",
+          "asseteb",
+          "assetec",
+          "asseted",
+          "assetee",
+          "assetef"
+        ],
+        "seeded": [],
+        "sequence": "document-review-42153",
+        "view": {
+          "case": "document-review-42153-10",
+          "declared": [
+            "assetae",
+            "assetba",
+            "assetda",
+            "assetdc",
+            "assetea",
+            "assetec"
+          ],
+          "group": "g4",
+          "index": 10,
+          "route": "contract",
+          "subject": "document"
+        },
+        "window": null
+      }
+    ]
+  ],
+  "monitoring": [
+    [
+      {
+        "affected": [
+          "ruleac",
+          "rulecc",
+          "ruledb",
+          "ruledc",
+          "rulefa",
+          "rulefb",
+          "rulefc"
+        ],
+        "seeded": [
+          "rulecc",
+          "ruledc",
+          "rulefa"
+        ],
+        "sequence": "monitoring-review-development-march04",
+        "view": {
+          "case": "monitoring-review-development-march04-01",
+          "declared": [
+            "ruleac",
+            "rulecc",
+            "ruledb",
+            "ruledc",
+            "rulefb",
+            "rulefc"
+          ],
+          "group": "g5",
+          "index": 1,
+          "route": "contract",
+          "subject": "monitoring"
+        },
+        "window": "march04"
+      },
+      {
+        "affected": [
+          "ruleba",
+          "rulebb",
+          "rulebc",
+          "ruleca",
+          "ruleec",
+          "rulefb",
+          "rulefc"
+        ],
+        "seeded": [
+          "ruleba",
+          "ruleca",
+          "rulefc"
+        ],
+        "sequence": "monitoring-review-development-march04",
+        "view": {
+          "case": "monitoring-review-development-march04-02",
+          "declared": [
+            "ruleba",
+            "rulebb",
+            "ruleca",
+            "ruleec",
+            "rulefb",
+            "rulefc"
+          ],
+          "group": "g1",
+          "index": 2,
+          "route": "corpus",
+          "subject": "monitoring"
+        },
+        "window": "march04"
+      },
+      {
+        "affected": [
+          "ruleac",
+          "rulebb",
+          "ruledc",
+          "ruleeb",
+          "rulefa",
+          "rulefb",
+          "rulefc"
+        ],
+        "seeded": [
+          "ruledc",
+          "ruleeb",
+          "rulefc"
+        ],
+        "sequence": "monitoring-review-development-march04",
+        "view": {
+          "case": "monitoring-review-development-march04-03",
+          "declared": [
+            "ruleac",
+            "rulebb",
+            "ruledc",
+            "ruleeb",
+            "rulefb",
+            "rulefc"
+          ],
+          "group": "g5",
+          "index": 3,
+          "route": "contract",
+          "subject": "monitoring"
+        },
+        "window": "march04"
+      },
+      {
+        "affected": [
+          "ruleaa",
+          "ruleab",
+          "ruleac",
+          "rulebb",
+          "ruleca",
+          "rulecb",
+          "rulefb"
+        ],
+        "seeded": [
+          "ruleaa",
+          "rulecb",
+          "rulefb"
+        ],
+        "sequence": "monitoring-review-development-march04",
+        "view": {
+          "case": "monitoring-review-development-march04-04",
+          "declared": [
+            "ruleab",
+            "ruleac",
+            "rulebb",
+            "ruleca",
+            "rulecb",
+            "rulefb"
+          ],
+          "group": "g0",
+          "index": 4,
+          "route": "policy",
+          "subject": "monitoring"
+        },
+        "window": "march04"
+      },
+      {
+        "affected": [
+          "ruleba",
+          "rulebb",
+          "rulebc",
+          "ruleea",
+          "ruleeb",
+          "ruleec",
+          "rulefc"
+        ],
+        "seeded": [],
+        "sequence": "monitoring-review-development-march04",
+        "view": {
+          "case": "monitoring-review-development-march04-05",
+          "declared": [
+            "rulebb",
+            "rulebc",
+            "ruleea",
+            "ruleeb",
+            "ruleec",
+            "rulefc"
+          ],
+          "group": "g1",
+          "index": 5,
+          "route": "corpus",
+          "subject": "monitoring"
+        },
+        "window": "march04"
+      },
+      {
+        "affected": [
+          "ruleab",
+          "rulebb",
+          "ruleda",
+          "ruledb",
+          "ruledc",
+          "ruleea",
+          "rulefb"
+        ],
+        "seeded": [
+          "ruleab",
+          "ruledb",
+          "rulefb"
+        ],
+        "sequence": "monitoring-review-development-march04",
+        "view": {
+          "case": "monitoring-review-development-march04-06",
+          "declared": [
+            "ruleab",
+            "rulebb",
+            "ruleda",
+            "ruledb",
+            "ruleea",
+            "rulefb"
+          ],
+          "group": "g3",
+          "index": 6,
+          "route": "contract",
+          "subject": "monitoring"
+        },
+        "window": "march04"
+      },
+      {
+        "affected": [
+          "ruleba",
+          "rulebc",
+          "ruleca",
+          "rulecb",
+          "rulecc",
+          "ruledc",
+          "ruleec"
+        ],
+        "seeded": [
+          "rulebc",
+          "ruleca",
+          "rulecc"
+        ],
+        "sequence": "monitoring-review-development-march04",
+        "view": {
+          "case": "monitoring-review-development-march04-07",
+          "declared": [
+            "ruleba",
+            "rulebc",
+            "ruleca",
+            "rulecb",
+            "ruledc",
+            "ruleec"
+          ],
+          "group": "g2",
+          "index": 7,
+          "route": "corpus",
+          "subject": "monitoring"
+        },
+        "window": "march04"
+      },
+      {
+        "affected": [
+          "ruleaa",
+          "ruleab",
+          "ruleac",
+          "rulecc",
+          "ruleda",
+          "ruledb",
+          "ruleec"
+        ],
+        "seeded": [
+          "ruleaa",
+          "ruleab",
+          "ruledb"
+        ],
+        "sequence": "monitoring-review-development-march04",
+        "view": {
+          "case": "monitoring-review-development-march04-08",
+          "declared": [
+            "ruleaa",
+            "ruleab",
+            "rulecc",
+            "ruleda",
+            "ruledb",
+            "ruleec"
+          ],
+          "group": "g0",
+          "index": 8,
+          "route": "policy",
+          "subject": "monitoring"
+        },
+        "window": "march04"
+      },
+      {
+        "affected": [
+          "ruleac",
+          "ruleba",
+          "rulebb",
+          "rulebc",
+          "ruleda",
+          "ruleea",
+          "rulefa"
+        ],
+        "seeded": [
+          "ruleac",
+          "ruleba",
+          "rulebc"
+        ],
+        "sequence": "monitoring-review-development-march04",
+        "view": {
+          "case": "monitoring-review-development-march04-09",
+          "declared": [
+            "ruleac",
+            "ruleba",
+            "rulebb",
+            "ruleda",
+            "ruleea",
+            "rulefa"
+          ],
+          "group": "g1",
+          "index": 9,
+          "route": "corpus",
+          "subject": "monitoring"
+        },
+        "window": "march04"
+      },
+      {
+        "affected": [
+          "ruleaa",
+          "ruleab",
+          "ruleac",
+          "ruleba",
+          "rulebc",
+          "ruleea",
+          "rulefa"
+        ],
+        "seeded": [],
+        "sequence": "monitoring-review-development-march04",
+        "view": {
+          "case": "monitoring-review-development-march04-10",
+          "declared": [
+            "ruleab",
+            "ruleac",
+            "ruleba",
+            "rulebc",
+            "ruleea",
+            "rulefa"
+          ],
+          "group": "g0",
+          "index": 10,
+          "route": "policy",
+          "subject": "monitoring"
+        },
+        "window": "march04"
+      }
+    ],
+    [
+      {
+        "affected": [
+          "ruleaa",
+          "rulebb",
+          "rulebc",
+          "ruledc",
+          "rulefa",
+          "rulefb",
+          "rulefc"
+        ],
+        "seeded": [
+          "ruleaa",
+          "rulebb",
+          "rulebc"
+        ],
+        "sequence": "monitoring-review-development-march10",
+        "view": {
+          "case": "monitoring-review-development-march10-01",
+          "declared": [
+            "ruleaa",
+            "rulebb",
+            "rulebc",
+            "ruledc",
+            "rulefa",
+            "rulefc"
+          ],
+          "group": "g5",
+          "index": 1,
+          "route": "corpus",
+          "subject": "monitoring"
+        },
+        "window": "march10"
+      },
+      {
+        "affected": [
+          "ruleaa",
+          "ruleab",
+          "ruleac",
+          "rulebb",
+          "ruledb",
+          "ruledc",
+          "rulefb"
+        ],
+        "seeded": [
+          "ruledb",
+          "ruledc",
+          "rulefb"
+        ],
+        "sequence": "monitoring-review-development-march10",
+        "view": {
+          "case": "monitoring-review-development-march10-02",
+          "declared": [
+            "ruleaa",
+            "ruleab",
+            "rulebb",
+            "ruledb",
+            "ruledc",
+            "rulefb"
+          ],
+          "group": "g0",
+          "index": 2,
+          "route": "policy",
+          "subject": "monitoring"
+        },
+        "window": "march10"
+      },
+      {
+        "affected": [
+          "ruleaa",
+          "ruleab",
+          "ruleac",
+          "rulecb",
+          "rulecc",
+          "ruleda",
+          "ruledb"
+        ],
+        "seeded": [
+          "ruleaa",
+          "ruleda",
+          "ruledb"
+        ],
+        "sequence": "monitoring-review-development-march10",
+        "view": {
+          "case": "monitoring-review-development-march10-03",
+          "declared": [
+            "ruleaa",
+            "ruleac",
+            "rulecb",
+            "rulecc",
+            "ruleda",
+            "ruledb"
+          ],
+          "group": "g0",
+          "index": 3,
+          "route": "contract",
+          "subject": "monitoring"
+        },
+        "window": "march10"
+      },
+      {
+        "affected": [
+          "ruleac",
+          "ruleca",
+          "rulecb",
+          "rulecc",
+          "ruledb",
+          "ruleea",
+          "rulefc"
+        ],
+        "seeded": [
+          "ruleac",
+          "rulecb",
+          "rulefc"
+        ],
+        "sequence": "monitoring-review-development-march10",
+        "view": {
+          "case": "monitoring-review-development-march10-04",
+          "declared": [
+            "ruleac",
+            "ruleca",
+            "rulecc",
+            "ruledb",
+            "ruleea",
+            "rulefc"
+          ],
+          "group": "g2",
+          "index": 4,
+          "route": "policy",
+          "subject": "monitoring"
+        },
+        "window": "march10"
+      },
+      {
+        "affected": [
+          "ruleaa",
+          "ruleba",
+          "rulecc",
+          "ruleec",
+          "rulefa",
+          "rulefb",
+          "rulefc"
+        ],
+        "seeded": [],
+        "sequence": "monitoring-review-development-march10",
+        "view": {
+          "case": "monitoring-review-development-march10-05",
+          "declared": [
+            "ruleaa",
+            "ruleba",
+            "rulecc",
+            "ruleec",
+            "rulefa",
+            "rulefc"
+          ],
+          "group": "g5",
+          "index": 5,
+          "route": "corpus",
+          "subject": "monitoring"
+        },
+        "window": "march10"
+      },
+      {
+        "affected": [
+          "ruleaa",
+          "ruleab",
+          "ruleac",
+          "ruleea",
+          "ruleeb",
+          "rulefa",
+          "rulefc"
+        ],
+        "seeded": [
+          "ruleaa",
+          "ruleac",
+          "rulefc"
+        ],
+        "sequence": "monitoring-review-development-march10",
+        "view": {
+          "case": "monitoring-review-development-march10-06",
+          "declared": [
+            "ruleab",
+            "ruleac",
+            "ruleea",
+            "ruleeb",
+            "rulefa",
+            "rulefc"
+          ],
+          "group": "g0",
+          "index": 6,
+          "route": "contract",
+          "subject": "monitoring"
+        },
+        "window": "march10"
+      },
+      {
+        "affected": [
+          "ruleac",
+          "ruleca",
+          "rulecb",
+          "rulecc",
+          "ruleea",
+          "ruleec",
+          "rulefa"
+        ],
+        "seeded": [
+          "ruleac",
+          "ruleca",
+          "rulecc"
+        ],
+        "sequence": "monitoring-review-development-march10",
+        "view": {
+          "case": "monitoring-review-development-march10-07",
+          "declared": [
+            "ruleac",
+            "rulecb",
+            "rulecc",
+            "ruleea",
+            "ruleec",
+            "rulefa"
+          ],
+          "group": "g2",
+          "index": 7,
+          "route": "policy",
+          "subject": "monitoring"
+        },
+        "window": "march10"
+      },
+      {
+        "affected": [
+          "ruleba",
+          "rulecc",
+          "ruleda",
+          "ruledb",
+          "rulefa",
+          "rulefb",
+          "rulefc"
+        ],
+        "seeded": [
+          "ruleba",
+          "rulefa",
+          "rulefc"
+        ],
+        "sequence": "monitoring-review-development-march10",
+        "view": {
+          "case": "monitoring-review-development-march10-08",
+          "declared": [
+            "ruleba",
+            "rulecc",
+            "ruleda",
+            "ruledb",
+            "rulefa",
+            "rulefc"
+          ],
+          "group": "g5",
+          "index": 8,
+          "route": "corpus",
+          "subject": "monitoring"
+        },
+        "window": "march10"
+      },
+      {
+        "affected": [
+          "ruleca",
+          "rulecb",
+          "rulecc",
+          "ruleea",
+          "ruleeb",
+          "ruleec",
+          "rulefa"
+        ],
+        "seeded": [
+          "rulecb",
+          "ruleeb",
+          "ruleec"
+        ],
+        "sequence": "monitoring-review-development-march10",
+        "view": {
+          "case": "monitoring-review-development-march10-09",
+          "declared": [
+            "ruleca",
+            "rulecb",
+            "rulecc",
+            "ruleeb",
+            "ruleec",
+            "rulefa"
+          ],
+          "group": "g4",
+          "index": 9,
+          "route": "contract",
+          "subject": "monitoring"
+        },
+        "window": "march10"
+      },
+      {
+        "affected": [
+          "rulebb",
+          "rulebc",
+          "ruleda",
+          "ruledb",
+          "rulefa",
+          "rulefb",
+          "rulefc"
+        ],
+        "seeded": [],
+        "sequence": "monitoring-review-development-march10",
+        "view": {
+          "case": "monitoring-review-development-march10-10",
+          "declared": [
+            "rulebb",
+            "rulebc",
+            "ruleda",
+            "ruledb",
+            "rulefa",
+            "rulefc"
+          ],
+          "group": "g5",
+          "index": 10,
+          "route": "corpus",
+          "subject": "monitoring"
+        },
+        "window": "march10"
+      }
+    ],
+    [
+      {
+        "affected": [
+          "ruleaa",
+          "ruleac",
+          "ruleba",
+          "rulebb",
+          "rulebc",
+          "ruleeb",
+          "rulefc"
+        ],
+        "seeded": [
+          "ruleac",
+          "rulebc",
+          "rulefc"
+        ],
+        "sequence": "monitoring-review-development-march17",
+        "view": {
+          "case": "monitoring-review-development-march17-01",
+          "declared": [
+            "ruleaa",
+            "ruleac",
+            "rulebb",
+            "rulebc",
+            "ruleeb",
+            "rulefc"
+          ],
+          "group": "g1",
+          "index": 1,
+          "route": "policy",
+          "subject": "monitoring"
+        },
+        "window": "march17"
+      },
+      {
+        "affected": [
+          "ruleaa",
+          "ruleab",
+          "ruleba",
+          "rulebb",
+          "ruleda",
+          "ruledb",
+          "ruledc"
+        ],
+        "seeded": [
+          "ruleaa",
+          "rulebb",
+          "ruleda"
+        ],
+        "sequence": "monitoring-review-development-march17",
+        "view": {
+          "case": "monitoring-review-development-march17-02",
+          "declared": [
+            "ruleaa",
+            "ruleab",
+            "ruleba",
+            "rulebb",
+            "ruledb",
+            "ruledc"
+          ],
+          "group": "g3",
+          "index": 2,
+          "route": "corpus",
+          "subject": "monitoring"
+        },
+        "window": "march17"
+      },
+      {
+        "affected": [
+          "ruleac",
+          "ruleba",
+          "rulecc",
+          "ruleda",
+          "rulefa",
+          "rulefb",
+          "rulefc"
+        ],
+        "seeded": [
+          "rulecc",
+          "rulefa",
+          "rulefb"
+        ],
+        "sequence": "monitoring-review-development-march17",
+        "view": {
+          "case": "monitoring-review-development-march17-03",
+          "declared": [
+            "ruleac",
+            "ruleba",
+            "rulecc",
+            "ruleda",
+            "rulefa",
+            "rulefb"
+          ],
+          "group": "g5",
+          "index": 3,
+          "route": "policy",
+          "subject": "monitoring"
+        },
+        "window": "march17"
+      },
+      {
+        "affected": [
+          "ruleaa",
+          "ruleab",
+          "ruleac",
+          "rulecb",
+          "ruleea",
+          "rulefa",
+          "rulefb"
+        ],
+        "seeded": [
+          "ruleaa",
+          "ruleab",
+          "ruleac"
+        ],
+        "sequence": "monitoring-review-development-march17",
+        "view": {
+          "case": "monitoring-review-development-march17-04",
+          "declared": [
+            "ruleaa",
+            "ruleac",
+            "rulecb",
+            "ruleea",
+            "rulefa",
+            "rulefb"
+          ],
+          "group": "g0",
+          "index": 4,
+          "route": "contract",
+          "subject": "monitoring"
+        },
+        "window": "march17"
+      },
+      {
+        "affected": [
+          "ruleac",
+          "rulebc",
+          "ruleca",
+          "ruleda",
+          "ruledb",
+          "ruledc",
+          "ruleea"
+        ],
+        "seeded": [],
+        "sequence": "monitoring-review-development-march17",
+        "view": {
+          "case": "monitoring-review-development-march17-05",
+          "declared": [
+            "ruleac",
+            "rulebc",
+            "ruleca",
+            "ruleda",
+            "ruledc",
+            "ruleea"
+          ],
+          "group": "g3",
+          "index": 5,
+          "route": "corpus",
+          "subject": "monitoring"
+        },
+        "window": "march17"
+      },
+      {
+        "affected": [
+          "ruleaa",
+          "rulebc",
+          "rulecc",
+          "ruleda",
+          "rulefa",
+          "rulefb",
+          "rulefc"
+        ],
+        "seeded": [
+          "rulecc",
+          "ruleda",
+          "rulefa"
+        ],
+        "sequence": "monitoring-review-development-march17",
+        "view": {
+          "case": "monitoring-review-development-march17-06",
+          "declared": [
+            "ruleaa",
+            "rulebc",
+            "rulecc",
+            "ruleda",
+            "rulefb",
+            "rulefc"
+          ],
+          "group": "g5",
+          "index": 6,
+          "route": "policy",
+          "subject": "monitoring"
+        },
+        "window": "march17"
+      },
+      {
+        "affected": [
+          "ruleaa",
+          "ruleab",
+          "rulebc",
+          "ruleda",
+          "ruledb",
+          "ruledc",
+          "rulefa"
+        ],
+        "seeded": [
+          "ruleab",
+          "rulebc",
+          "ruleda"
+        ],
+        "sequence": "monitoring-review-development-march17",
+        "view": {
+          "case": "monitoring-review-development-march17-07",
+          "declared": [
+            "ruleaa",
+            "ruleab",
+            "rulebc",
+            "ruledb",
+            "ruledc",
+            "rulefa"
+          ],
+          "group": "g3",
+          "index": 7,
+          "route": "corpus",
+          "subject": "monitoring"
+        },
+        "window": "march17"
+      },
+      {
+        "affected": [
+          "ruleac",
+          "ruleba",
+          "rulebb",
+          "rulebc",
+          "ruledc",
+          "ruleec",
+          "rulefc"
+        ],
+        "seeded": [
+          "ruleac",
+          "ruleba",
+          "rulebc"
+        ],
+        "sequence": "monitoring-review-development-march17",
+        "view": {
+          "case": "monitoring-review-development-march17-08",
+          "declared": [
+            "ruleac",
+            "rulebb",
+            "rulebc",
+            "ruledc",
+            "ruleec",
+            "rulefc"
+          ],
+          "group": "g1",
+          "index": 8,
+          "route": "contract",
+          "subject": "monitoring"
+        },
+        "window": "march17"
+      },
+      {
+        "affected": [
+          "ruleac",
+          "rulebc",
+          "rulecb",
+          "ruleda",
+          "ruledb",
+          "ruledc",
+          "ruleea"
+        ],
+        "seeded": [
+          "rulebc",
+          "ruleda",
+          "ruledb"
+        ],
+        "sequence": "monitoring-review-development-march17",
+        "view": {
+          "case": "monitoring-review-development-march17-09",
+          "declared": [
+            "ruleac",
+            "rulebc",
+            "rulecb",
+            "ruleda",
+            "ruledb",
+            "ruleea"
+          ],
+          "group": "g3",
+          "index": 9,
+          "route": "corpus",
+          "subject": "monitoring"
+        },
+        "window": "march17"
+      },
+      {
+        "affected": [
+          "ruleba",
+          "rulebb",
+          "rulebc",
+          "ruleeb",
+          "rulefa",
+          "rulefb",
+          "rulefc"
+        ],
+        "seeded": [],
+        "sequence": "monitoring-review-development-march17",
+        "view": {
+          "case": "monitoring-review-development-march17-10",
+          "declared": [
+            "rulebb",
+            "rulebc",
+            "ruleeb",
+            "rulefa",
+            "rulefb",
+            "rulefc"
+          ],
+          "group": "g1",
+          "index": 10,
+          "route": "contract",
+          "subject": "monitoring"
+        },
+        "window": "march17"
+      }
+    ]
+  ]
+}

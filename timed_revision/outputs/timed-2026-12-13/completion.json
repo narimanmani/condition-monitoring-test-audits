@@ -1,0 +1,10 @@
+{
+  "decisions": 34680,
+  "finished_utc": "2026-12-13T18:46:24.386060+00:00",
+  "sha256": {
+    "decisions.jsonl.gz": "4e137dae4142c3b873deb6876903e34f34d8dffa4e30a1a52126ee2a5d81a62b",
+    "manifest.json": "b139eb8f7db87aa5751f7f34f12c04619def4bcce07ab26e19774d2f9aed7cba",
+    "oracles.jsonl": "6af3259aa44ca828118a96723bd7244408aeddad1d2ed116c64508a12449e23d"
+  },
+  "unique_changes": 408
+}

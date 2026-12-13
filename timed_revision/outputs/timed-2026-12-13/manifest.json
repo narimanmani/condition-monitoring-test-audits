@@ -1,0 +1,425 @@
+{
+  "calibration_hashes": {
+    "development-cases.json": "9ec4fa037275ea01ca5b0e3cb5262b9228add184c7d03762ba6c5cc51b286d68",
+    "development-traces.json": "73ca96a0f55685c8389528f078a1d5c79957f22f42cb547cbddcff3ec99d68cd",
+    "forced-stops.json": "8ad89de84524a57ad55eeeb15d574cc0a1c538ea52d5e3f202ec6e991850cef2",
+    "timing.json": "5ec7700993bd6bf6baa63876fc6b72799ddd8a06d6ca1edd923b635ba3c0754b"
+  },
+  "conditions": {
+    "document": [
+      [
+        "dual_primary",
+        "absolute",
+        "p95"
+      ],
+      [
+        "dual_uniform",
+        "absolute",
+        "p95"
+      ],
+      [
+        "dual_focused",
+        "absolute",
+        "p95"
+      ],
+      [
+        "dual_phase",
+        "absolute",
+        "p95"
+      ],
+      [
+        "greedy",
+        "absolute",
+        "p95"
+      ],
+      [
+        "greedy_uniform",
+        "absolute",
+        "p95"
+      ],
+      [
+        "greedy_focused",
+        "absolute",
+        "p95"
+      ],
+      [
+        "inherited",
+        "absolute",
+        "p95"
+      ],
+      [
+        "inherited_uniform",
+        "absolute",
+        "p95"
+      ],
+      [
+        "inherited_focused",
+        "absolute",
+        "p95"
+      ],
+      [
+        "retecs",
+        "absolute",
+        "p95"
+      ],
+      [
+        "dual_primary",
+        "absolute",
+        "p50"
+      ],
+      [
+        "dual_focused",
+        "absolute",
+        "p50"
+      ],
+      [
+        "inherited",
+        "absolute",
+        "p50"
+      ],
+      [
+        "inherited_focused",
+        "absolute",
+        "p50"
+      ],
+      [
+        "dual_primary",
+        "absolute",
+        "admission_only"
+      ],
+      [
+        "dual_focused",
+        "absolute",
+        "admission_only"
+      ],
+      [
+        "dual_primary",
+        "relative",
+        "p95"
+      ],
+      [
+        "dual_uniform",
+        "relative",
+        "p95"
+      ],
+      [
+        "dual_focused",
+        "relative",
+        "p95"
+      ],
+      [
+        "dual_phase",
+        "relative",
+        "p95"
+      ],
+      [
+        "greedy",
+        "relative",
+        "p95"
+      ],
+      [
+        "greedy_uniform",
+        "relative",
+        "p95"
+      ],
+      [
+        "greedy_focused",
+        "relative",
+        "p95"
+      ],
+      [
+        "inherited",
+        "relative",
+        "p95"
+      ],
+      [
+        "inherited_uniform",
+        "relative",
+        "p95"
+      ],
+      [
+        "inherited_focused",
+        "relative",
+        "p95"
+      ],
+      [
+        "retecs",
+        "relative",
+        "p95"
+      ],
+      [
+        "dual_primary",
+        "relative",
+        "p50"
+      ],
+      [
+        "dual_focused",
+        "relative",
+        "p50"
+      ],
+      [
+        "inherited",
+        "relative",
+        "p50"
+      ],
+      [
+        "inherited_focused",
+        "relative",
+        "p50"
+      ],
+      [
+        "dual_primary",
+        "relative",
+        "admission_only"
+      ],
+      [
+        "dual_focused",
+        "relative",
+        "admission_only"
+      ]
+    ],
+    "monitoring": [
+      [
+        "dual_primary",
+        "absolute",
+        "p95"
+      ],
+      [
+        "dual_uniform",
+        "absolute",
+        "p95"
+      ],
+      [
+        "dual_focused",
+        "absolute",
+        "p95"
+      ],
+      [
+        "dual_phase",
+        "absolute",
+        "p95"
+      ],
+      [
+        "greedy",
+        "absolute",
+        "p95"
+      ],
+      [
+        "greedy_uniform",
+        "absolute",
+        "p95"
+      ],
+      [
+        "greedy_focused",
+        "absolute",
+        "p95"
+      ],
+      [
+        "inherited",
+        "absolute",
+        "p95"
+      ],
+      [
+        "inherited_uniform",
+        "absolute",
+        "p95"
+      ],
+      [
+        "inherited_focused",
+        "absolute",
+        "p95"
+      ],
+      [
+        "retecs",
+        "absolute",
+        "p95"
+      ],
+      [
+        "dual_primary",
+        "absolute",
+        "p50"
+      ],
+      [
+        "dual_focused",
+        "absolute",
+        "p50"
+      ],
+      [
+        "greedy",
+        "absolute",
+        "p50"
+      ],
+      [
+        "greedy_focused",
+        "absolute",
+        "p50"
+      ],
+      [
+        "dual_primary",
+        "absolute",
+        "admission_only"
+      ],
+      [
+        "dual_focused",
+        "absolute",
+        "admission_only"
+      ],
+      [
+        "dual_primary",
+        "relative",
+        "p95"
+      ],
+      [
+        "dual_uniform",
+        "relative",
+        "p95"
+      ],
+      [
+        "dual_focused",
+        "relative",
+        "p95"
+      ],
+      [
+        "dual_phase",
+        "relative",
+        "p95"
+      ],
+      [
+        "greedy",
+        "relative",
+        "p95"
+      ],
+      [
+        "greedy_uniform",
+        "relative",
+        "p95"
+      ],
+      [
+        "greedy_focused",
+        "relative",
+        "p95"
+      ],
+      [
+        "inherited",
+        "relative",
+        "p95"
+      ],
+      [
+        "inherited_uniform",
+        "relative",
+        "p95"
+      ],
+      [
+        "inherited_focused",
+        "relative",
+        "p95"
+      ],
+      [
+        "retecs",
+        "relative",
+        "p95"
+      ],
+      [
+        "dual_primary",
+        "relative",
+        "p50"
+      ],
+      [
+        "dual_focused",
+        "relative",
+        "p50"
+      ],
+      [
+        "greedy",
+        "relative",
+        "p50"
+      ],
+      [
+        "greedy_focused",
+        "relative",
+        "p50"
+      ],
+      [
+        "dual_primary",
+        "relative",
+        "admission_only"
+      ],
+      [
+        "dual_focused",
+        "relative",
+        "admission_only"
+      ]
+    ]
+  },
+  "control_guard_ns": {
+    "document": 634530,
+    "monitoring": 196484
+  },
+  "deadline_ns": {
+    "document": {
+      "absolute": 14731300,
+      "relative": 14508050
+    },
+    "monitoring": {
+      "absolute": 21300775,
+      "relative": 28542400
+    }
+  },
+  "design": {
+    "alarm_cancel_chunk_rows": 32,
+    "audit_reserve": 0.22,
+    "audit_seed": 6192027,
+    "audit_weight": 0.8,
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 7620134,
+    "checkpoint_stride": 4,
+    "conservative_quantile": 0.95,
+    "development_changes_per_sequence": 10,
+    "development_document_seeds": [
+      42151,
+      42152,
+      42153
+    ],
+    "development_traces": {
+      "march04": [
+        "2020-03-04 00:00:00",
+        "2020-03-05 00:00:00"
+      ],
+      "march10": [
+        "2020-03-10 00:00:00",
+        "2020-03-11 00:00:00"
+      ],
+      "march17": [
+        "2020-03-17 00:00:00",
+        "2020-03-18 00:00:00"
+      ]
+    },
+    "development_window_hours": 5,
+    "guard_floor_ns": 150000,
+    "guard_pad_ns": 75000,
+    "history_prior": 0.25,
+    "order_seed": 9480326,
+    "pilot_samples_per_case": 3,
+    "switch_margin": 0.025,
+    "wall_repetitions": 2
+  },
+  "panel_hash": "31cfb1e22c59088d3fbeb2e3744504d952c46b16769592829ae273f7d659ba30",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "python": "3.13.13",
+  "source_hashes": {
+    "inputs/metropt3-windows.json": "7cd373bba73857b81e2d59a8d931fce7353cafe04f4747df5810a2c90bc25145",
+    "review_revision/design.json": "357874f2ba35d08d50ea5886af68a54aa147c058e8a02d1688ab2822e7cefe1a",
+    "review_revision/revision_data.py": "8ddc517e34e1129c1caac4991bad3a6ed0175866584e6df3c25bf73fa73050db",
+    "review_revision/scheduler.py": "dca9293c9eb5e467176512ed54610ae8700793ad1354cf98bb7bd9b92e9200d4",
+    "src/common.py": "e2ed1757fa92bae3ae06ca8f93dbcaab54dacfce2a8cf6bd9a7914d1b236cb9f",
+    "src/policies.py": "2eef7344c5eedaa2d366c070429836e5315fae716ae24859d2715fa9e66f2379",
+    "src/subjects.py": "9985b626b3b6260a2b6e367d44e2149eeb7172cc3c29cd741aad7db2d9f6b3dc",
+    "timed_revision/PROTOCOL.md": "213c750d13c82b44890f1f584cfd50dd51f71ac37caf0399c3c10ed3671747cb",
+    "timed_revision/deadline_runner.py": "e9790b3088f66923b8ee978f4ab7c9e2504ddeea84c44f88cfd8838ecb24dd65",
+    "timed_revision/design.json": "a2ef90ef5e888bf9930da70a6115bcfadbc71a8b0c1ebe373bde5f41f578e038",
+    "timed_revision/prioritization.py": "769de1219845c2db6d96952c6fdf42b874919f72ae8d35a20c1da7f046bec39a",
+    "timed_revision/run_experiment.py": "aa02427d3709ec005995e999ede6df408efada5b88c02a83c5768e30acae9322"
+  },
+  "started_utc": "2026-12-13T18:34:22.506063+00:00"
+}

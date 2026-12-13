@@ -4,19 +4,39 @@ Reproducibility artifact for the *Sensors* manuscript by Nariman Mani, Xiaozhou 
 
 The study measures which seeded software defects deadline-limited regression tests detect when the scheduler audits some skipped tests. It compares immediate detections with detections at later checkpoints that use only primary tests. The alarm workflow replays recorded MetroPT-3 compressor readings. The document-query subject uses generated requirement changes and a reused local backend.
 
-## Reviewer reconstruction
+## Reviewer verification
 
-Extract `sensors-reviewer-artifact-v1.1.0.zip` and run these commands from the extracted directory. The reference environment is Windows 11 with Python 3.13.13.
+Extract `sensors-reviewer-reproducibility-v1.2.0.zip` and run these commands from the extracted directory. The reference environment is Windows 11 with Python 3.13.13.
 
 ~~~powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -B scripts/reproduce.py --reviewer
+.\.venv\Scripts\python.exe -B verify.py --out reproduced-values.json
 ~~~
 
-The archive includes the retained MetroPT-3 replay windows, saved execution decisions, oracle verdicts, the historical ranking code used by the study, and the revised analyses. It needs no GitHub account or legacy archive. The runner reconstructs the deadline availability analysis, alarm-onset and gap checks, feedback calibration, fixed-cost results, all 13 manuscript tables, and the alarm replay figure. It checks the frozen inputs and saved decision hashes and matches five reports against the versioned results. It reconstructs from archived runs. See [provenance and terms](PROVENANCE.md) for the files distributed to reviewers.
+The ZIP contains the inputs for verifying the new timed results and the earlier sensitivity analyses. It includes the development timing samples, the recorded evaluation with its oracle verdicts and histories, the retained replay readings, and the numerical reference values. The verifier works from the extracted files and reproduces the values in the manuscript's numerical tables and illustrated alarm-onset case.
 
-## Full reconstruction
+## Independently calibrated timed study
+
+The evaluation covers two repeats of 408 generated changes and captures the scheduled phases, completed verdicts, stop signals, and stage return times. [Timed protocol](timed_revision/PROTOCOL.md) · [Development measurements](timed_revision/outputs/calibration-2026-12-13/) · [Evaluation records](timed_revision/outputs/timed-2026-12-13/)
+
+The numerical report gives the paired effects and timing trade-offs. The command below recomputes it from the saved data. [Verified numerical report](timed_revision/outputs/timed-results-2026-12-13.json)
+
+~~~powershell
+python -B timed_revision/verify_timed.py timed_revision/outputs/timed-2026-12-13 timed_revision/outputs/calibration-2026-12-13 --expected timed_revision/outputs/timed-results-2026-12-13.json
+~~~
+
+### Retiming on a new machine
+
+Install the repository dependencies and obtain the original inputs as described below. These commands write new outputs under `runs/` and measure times on the local machine.
+
+~~~powershell
+python -B timed_revision/run_experiment.py calibrate --output runs/full-length-calibration
+python -B timed_revision/run_experiment.py evaluate --calibration runs/full-length-calibration --output runs/full-length-timed
+python -B timed_revision/verify_timed.py runs/full-length-timed runs/full-length-calibration --output runs/full-length-results.json
+~~~
+
+## Reconstruction of the earlier study
 
 The reference environment is Windows 11 with Python 3.13.13. Use GitHub CLI authenticated as an account with access to this repository. Run the following in PowerShell.
 
@@ -41,7 +61,8 @@ The checks cover 3,990 saved decisions from the original timed experiment, 24,48
 
 | Manuscript evidence | Saved evidence | Analysis |
 | --- | --- | --- |
-| Ordinary runs, audit-free checkpoints, and measured timing | [Revised timed decisions, commitments, and oracle verdicts](review_revision/outputs/wall/) | [Paired estimates](review_revision/outputs/review_results.json), [timing CSV](review_revision/outputs/wall_timing.csv), and [checkpoint contrasts](review_revision/outputs/rq_feedback_diagnostics.json) |
+| Independently calibrated timed detection, stage return, and checkpoint feedback | [Development calibration](timed_revision/outputs/calibration-2026-12-13/) and [recorded executions](timed_revision/outputs/timed-2026-12-13/) | [Timed results](timed_revision/outputs/timed-results-2026-12-13.json) and [verifier](timed_revision/verify_timed.py) |
+| Earlier ordinary runs, checkpoints, and measured timing | [Saved decisions, commitments, and oracle verdicts](review_revision/outputs/wall/) | [Paired estimates](review_revision/outputs/review_results.json), [timing CSV](review_revision/outputs/wall_timing.csv), and [checkpoint contrasts](review_revision/outputs/rq_feedback_diagnostics.json) |
 | Phase and overall cutoffs, alarm-onset endpoint, and gaps | [Revised executions and oracle verdicts](review_revision/outputs/wall/) and [retained windows](inputs/metropt3-windows.json) | [Deadline and gap sensitivity](review_revision/outputs/deadline_sensitivity.json) and [reconstruction](review_revision/analyze_deadlines.py) |
 | Audit failure yield, unique detections, and changes in ranking | [Original executions](outputs/evaluation/) and [revised executions](review_revision/outputs/wall/) | [Original audit and calibration diagnostics](review_revision/outputs/archive_diagnosis.json) and [expanded audit diagnostics](review_revision/outputs/rq_feedback_diagnostics.json) |
 | Fixed-cost default and sensitivity analyses | [Modeled decisions and per-history results](review_revision/outputs/model/) | [Fixed-cost results](review_revision/outputs/review_results.json) |
