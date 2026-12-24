@@ -1,0 +1,468 @@
+{
+  "ABB": {
+    "iofrol": {
+      "max": {
+        "cycles": 320,
+        "recent": {
+          "focused": 3365.967625,
+          "focused_audit_fail": 34.723159,
+          "focused_gained": 45.353966,
+          "focused_lost": 35.386341,
+          "focused_net": 9.967625,
+          "plain": 3356,
+          "uniform": 3366.394953,
+          "uniform_audit_fail": 36.676623,
+          "uniform_gained": 50.363658,
+          "uniform_lost": 39.968705,
+          "uniform_net": 10.394953,
+          "with_focus": 166,
+          "with_pool": 183
+        },
+        "retained": 27664,
+        "rows": 32260,
+        "shortest": {
+          "focused": 2901.724162,
+          "focused_audit_fail": 61.095365,
+          "focused_gained": 44.471281,
+          "focused_lost": 37.747118,
+          "focused_net": 6.724162,
+          "plain": 2895,
+          "uniform": 2889.39643,
+          "uniform_audit_fail": 45.263433,
+          "uniform_gained": 33.07492,
+          "uniform_lost": 38.678491,
+          "uniform_net": -5.60357,
+          "with_focus": 161,
+          "with_pool": 179
+        }
+      },
+      "min": {
+        "cycles": 320,
+        "recent": {
+          "focused": 4183.408218,
+          "focused_audit_fail": 59.210091,
+          "focused_gained": 88.057355,
+          "focused_lost": 50.649137,
+          "focused_net": 37.408218,
+          "plain": 4146,
+          "uniform": 4179.8668,
+          "uniform_audit_fail": 62.197716,
+          "uniform_gained": 98.105124,
+          "uniform_lost": 64.238324,
+          "uniform_net": 33.8668,
+          "with_focus": 164,
+          "with_pool": 184
+        },
+        "retained": 27664,
+        "rows": 32260,
+        "shortest": {
+          "focused": 4022.239375,
+          "focused_audit_fail": 81.032123,
+          "focused_gained": 57.791871,
+          "focused_lost": 64.552495,
+          "focused_net": -6.760625,
+          "plain": 4029,
+          "uniform": 4019.990233,
+          "uniform_audit_fail": 68.651505,
+          "uniform_gained": 51.867388,
+          "uniform_lost": 60.877155,
+          "uniform_net": -9.009767,
+          "with_focus": 158,
+          "with_pool": 179
+        }
+      }
+    },
+    "paintcontrol": {
+      "max": {
+        "cycles": 352,
+        "recent": {
+          "focused": 2419.561948,
+          "focused_audit_fail": 33.975298,
+          "focused_gained": 58.922195,
+          "focused_lost": 45.360247,
+          "focused_net": 13.561948,
+          "plain": 2406,
+          "uniform": 2415.254147,
+          "uniform_audit_fail": 40.099435,
+          "uniform_gained": 64.410825,
+          "uniform_lost": 55.156678,
+          "uniform_net": 9.254147,
+          "with_focus": 307,
+          "with_pool": 330
+        },
+        "retained": 22260,
+        "rows": 25594,
+        "shortest": {
+          "focused": 2305.634453,
+          "focused_audit_fail": 75.178531,
+          "focused_gained": 53.718256,
+          "focused_lost": 28.083803,
+          "focused_net": 25.634453,
+          "plain": 2280,
+          "uniform": 2281.456272,
+          "uniform_audit_fail": 51.279789,
+          "uniform_gained": 41.77543,
+          "uniform_lost": 40.319158,
+          "uniform_net": 1.456272,
+          "with_focus": 306,
+          "with_pool": 329
+        }
+      },
+      "min": {
+        "cycles": 352,
+        "recent": {
+          "focused": 2353.572015,
+          "focused_audit_fail": 31.544686,
+          "focused_gained": 46.710714,
+          "focused_lost": 45.138698,
+          "focused_net": 1.572015,
+          "plain": 2352,
+          "uniform": 2350.073018,
+          "uniform_audit_fail": 38.242818,
+          "uniform_gained": 54.586037,
+          "uniform_lost": 56.513019,
+          "uniform_net": -1.926982,
+          "with_focus": 300,
+          "with_pool": 329
+        },
+        "retained": 22260,
+        "rows": 25594,
+        "shortest": {
+          "focused": 2209.822546,
+          "focused_audit_fail": 68.90611,
+          "focused_gained": 48.553064,
+          "focused_lost": 25.730518,
+          "focused_net": 22.822546,
+          "plain": 2187,
+          "uniform": 2192.952202,
+          "uniform_audit_fail": 51.072421,
+          "uniform_gained": 41.810153,
+          "uniform_lost": 35.857951,
+          "uniform_net": 5.952202,
+          "with_focus": 300,
+          "with_pool": 329
+        }
+      }
+    }
+  },
+  "Defects4J": {
+    "Chart": {
+      "bugs": 26,
+      "multiple": 10,
+      "over_two": 7,
+      "single": 16,
+      "triggers": 92
+    },
+    "Cli": {
+      "bugs": 39,
+      "multiple": 13,
+      "over_two": 4,
+      "single": 26,
+      "triggers": 66
+    },
+    "Closure": {
+      "bugs": 174,
+      "multiple": 86,
+      "over_two": 53,
+      "single": 88,
+      "triggers": 545
+    },
+    "Codec": {
+      "bugs": 18,
+      "multiple": 9,
+      "over_two": 3,
+      "single": 9,
+      "triggers": 43
+    },
+    "Collections": {
+      "bugs": 28,
+      "multiple": 6,
+      "over_two": 3,
+      "single": 22,
+      "triggers": 38
+    },
+    "Compress": {
+      "bugs": 47,
+      "multiple": 9,
+      "over_two": 4,
+      "single": 38,
+      "triggers": 72
+    },
+    "Csv": {
+      "bugs": 16,
+      "multiple": 3,
+      "over_two": 2,
+      "single": 13,
+      "triggers": 24
+    },
+    "Gson": {
+      "bugs": 18,
+      "multiple": 9,
+      "over_two": 3,
+      "single": 9,
+      "triggers": 34
+    },
+    "JacksonCore": {
+      "bugs": 26,
+      "multiple": 8,
+      "over_two": 4,
+      "single": 18,
+      "triggers": 53
+    },
+    "JacksonDatabind": {
+      "bugs": 110,
+      "multiple": 14,
+      "over_two": 5,
+      "single": 96,
+      "triggers": 130
+    },
+    "JacksonXml": {
+      "bugs": 6,
+      "multiple": 2,
+      "over_two": 2,
+      "single": 4,
+      "triggers": 12
+    },
+    "Jsoup": {
+      "bugs": 93,
+      "multiple": 29,
+      "over_two": 11,
+      "single": 64,
+      "triggers": 145
+    },
+    "JxPath": {
+      "bugs": 22,
+      "multiple": 9,
+      "over_two": 2,
+      "single": 13,
+      "triggers": 37
+    },
+    "Lang": {
+      "bugs": 61,
+      "multiple": 17,
+      "over_two": 3,
+      "single": 44,
+      "triggers": 120
+    },
+    "Math": {
+      "bugs": 106,
+      "multiple": 28,
+      "over_two": 8,
+      "single": 78,
+      "triggers": 176
+    },
+    "Mockito": {
+      "bugs": 38,
+      "multiple": 18,
+      "over_two": 11,
+      "single": 20,
+      "triggers": 118
+    },
+    "Time": {
+      "bugs": 26,
+      "multiple": 12,
+      "over_two": 9,
+      "single": 14,
+      "triggers": 74
+    },
+    "all": {
+      "bugs": 854,
+      "multiple": 282,
+      "over_two": 134,
+      "single": 572,
+      "triggers": 1779
+    }
+  },
+  "timed": {
+    "max_P95_ns": {
+      "document": 1459065,
+      "monitoring": 2575940
+    },
+    "paired": {
+      "document/absolute/dual_primary": {
+        "total": {
+          "both": 721,
+          "gained": 100,
+          "lost": 60
+        }
+      },
+      "document/absolute/greedy": {
+        "total": {
+          "both": 686,
+          "gained": 9,
+          "lost": 147
+        }
+      },
+      "document/absolute/inherited": {
+        "total": {
+          "both": 864,
+          "gained": 28,
+          "lost": 32
+        }
+      },
+      "document/relative/dual_primary": {
+        "total": {
+          "both": 737,
+          "gained": 73,
+          "lost": 62
+        }
+      },
+      "document/relative/greedy": {
+        "total": {
+          "both": 703,
+          "gained": 3,
+          "lost": 123
+        }
+      },
+      "document/relative/inherited": {
+        "total": {
+          "both": 886,
+          "gained": 18,
+          "lost": 21
+        }
+      },
+      "monitoring/absolute/dual_primary": {
+        "mapping": {
+          "both": 334,
+          "gained": 9,
+          "lost": 8
+        },
+        "persistence": {
+          "both": 238,
+          "gained": 13,
+          "lost": 22
+        },
+        "scaling": {
+          "both": 305,
+          "gained": 12,
+          "lost": 18
+        },
+        "total": {
+          "both": 877,
+          "gained": 34,
+          "lost": 48
+        }
+      },
+      "monitoring/absolute/greedy": {
+        "mapping": {
+          "both": 350,
+          "gained": 0,
+          "lost": 9
+        },
+        "persistence": {
+          "both": 248,
+          "gained": 7,
+          "lost": 18
+        },
+        "scaling": {
+          "both": 326,
+          "gained": 0,
+          "lost": 20
+        },
+        "total": {
+          "both": 924,
+          "gained": 7,
+          "lost": 47
+        }
+      },
+      "monitoring/absolute/inherited": {
+        "mapping": {
+          "both": 320,
+          "gained": 23,
+          "lost": 15
+        },
+        "persistence": {
+          "both": 244,
+          "gained": 9,
+          "lost": 27
+        },
+        "scaling": {
+          "both": 312,
+          "gained": 10,
+          "lost": 13
+        },
+        "total": {
+          "both": 876,
+          "gained": 42,
+          "lost": 55
+        }
+      },
+      "monitoring/relative/dual_primary": {
+        "mapping": {
+          "both": 354,
+          "gained": 7,
+          "lost": 10
+        },
+        "persistence": {
+          "both": 283,
+          "gained": 14,
+          "lost": 11
+        },
+        "scaling": {
+          "both": 341,
+          "gained": 4,
+          "lost": 9
+        },
+        "total": {
+          "both": 978,
+          "gained": 25,
+          "lost": 30
+        }
+      },
+      "monitoring/relative/greedy": {
+        "mapping": {
+          "both": 358,
+          "gained": 0,
+          "lost": 8
+        },
+        "persistence": {
+          "both": 266,
+          "gained": 4,
+          "lost": 22
+        },
+        "scaling": {
+          "both": 346,
+          "gained": 0,
+          "lost": 11
+        },
+        "total": {
+          "both": 970,
+          "gained": 4,
+          "lost": 41
+        }
+      },
+      "monitoring/relative/inherited": {
+        "mapping": {
+          "both": 360,
+          "gained": 9,
+          "lost": 7
+        },
+        "persistence": {
+          "both": 309,
+          "gained": 7,
+          "lost": 8
+        },
+        "scaling": {
+          "both": 351,
+          "gained": 6,
+          "lost": 6
+        },
+        "total": {
+          "both": 1020,
+          "gained": 22,
+          "lost": 21
+        }
+      }
+    },
+    "test_counts": {
+      "document": {
+        "1": 468
+      },
+      "monitoring": {
+        "0": 5,
+        "1": 83,
+        "2": 452
+      }
+    }
+  }
+}

@@ -1,5 +1,9 @@
 # Data and code provenance
 
+## Additional analyses in v1.3.0
+
+The package retains the exact v1.2.1 archive. The added analyses use its saved records and two independent sources of evidence. `validation/bug-counts.csv` lists counts derived from active Defects4J v3.0.1 bugs. The compressed ABB Paint Control and IOF/ROL files contain five fields from the original histories. The [MIT notice](validation/ABB-LICENSE.txt) accompanies the ABB data. The [verification guide](validation/README.md) links the pinned public sources and describes how to reconstruct these inputs. The ABB analysis measures expected failing tests. It cannot identify distinct defects or measure deadline overruns.
+
 ## MetroPT-3
 
 Narjes Davari, Bruno Veloso, Rita Ribeiro, and João Gama made MetroPT-3 available through the UCI Machine Learning Repository under Creative Commons Attribution 4.0 International. The experiment extracts time windows from the original compressor data and retains their recorded timestamps. The archived windows are available in `inputs/metropt3-windows.json`. Alarm requirements and software defects are defined by this study. [UCI dataset and citation](https://doi.org/10.24432/C5VW3R). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

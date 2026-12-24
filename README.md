@@ -4,9 +4,19 @@ Reproducibility artifact for the *Sensors* manuscript by Nariman Mani, Xiaozhou 
 
 The study measures which seeded software defects deadline-limited regression tests detect when the scheduler audits some skipped tests. It compares immediate detections with detections at later checkpoints that use only primary tests. The alarm workflow replays recorded MetroPT-3 compressor readings. The document-query subject uses generated requirement changes and a reused local backend.
 
-## Reviewer verification
+## Reproduce the results
 
-Extract `sensors-reviewer-reproducibility-v1.2.1.zip` and run these commands from the extracted directory. The reference environment is Windows 11 with Python 3.13.13.
+[Download the v1.3.0 package](https://github.com/narimanmani/condition-monitoring-test-audits/releases/download/v1.3.0/condition-monitoring-test-audits-v1.3.0.zip) and check its [SHA-256 checksum](https://github.com/narimanmani/condition-monitoring-test-audits/releases/download/v1.3.0/condition-monitoring-test-audits-v1.3.0.zip.sha256). Choose the named package under Assets. GitHub's automatic source archives omit the nested v1.2.1 ZIP.
+
+Extract the package and leave the nested ZIP in place. Run the following command in the extracted directory with Python 3.10 or later. It uses only the standard library.
+
+~~~text
+python -B validation/validate.py --out checked-additions.json
+~~~
+
+This checks the intervals in Figure 2, paired detections, defect multiplicity, Defects4J trigger counts and two industrial replays. The [verification guide](validation/README.md) maps checks to the paper and explains how to compare the bundled inputs with the original public records.
+
+To verify the original 18 numerical tables and the illustrated alarm onset in Figure 1, extract `sensors-reviewer-reproducibility-v1.2.1.zip` into a separate directory and run these commands there. The reference environment is Windows 11 with Python 3.13.13.
 
 ~~~powershell
 python -m venv .venv
@@ -14,7 +24,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -B verify.py --out reproduced-values.json
 ~~~
 
-The ZIP contains the inputs for verifying the new timed results and the earlier sensitivity analyses. It includes the development timing samples, the recorded evaluation with its oracle verdicts and histories, the retained replay readings, and the numerical reference values. The verifier works from the extracted files and reproduces the values in the manuscript's numerical tables and illustrated alarm-onset case.
+To rebuild the package from the v1.3.0 source tree, download the [v1.2.1 ZIP](https://github.com/narimanmani/condition-monitoring-test-audits/releases/download/v1.2.1/sensors-reviewer-reproducibility-v1.2.1.zip) into the repository root and run `python -B scripts/build_package.py sensors-reviewer-reproducibility-v1.2.1.zip --dest runs`. The builder verifies the original archive's digest before including it.
 
 ## Independently calibrated timed study
 
@@ -38,7 +48,7 @@ python -B timed_revision/verify_timed.py runs/full-length-timed runs/full-length
 
 ## Reconstruction of the earlier study
 
-The reference environment is Windows 11 with Python 3.13.13. Use GitHub CLI authenticated as an account with access to this repository. Run the following in PowerShell.
+The reference environment is Windows 11 with Python 3.13.13. The following commands use the GitHub CLI. Run the following in PowerShell.
 
 ```powershell
 gh repo clone narimanmani/condition-monitoring-test-audits -- --branch v1.1.0
